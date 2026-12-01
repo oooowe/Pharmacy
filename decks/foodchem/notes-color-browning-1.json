@@ -1,0 +1,151 @@
+{
+ "deckId": "foodchem-notes-color-browning-1",
+ "subject": "식품화학",
+ "title": "B · 노트 빈칸 색·갈변 1 (p.65–67)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[식품의 색 · Chlorophyll (엽록소) · p.65] ( ? )에 들어갈 말은?\n\n· Chlorophyll (엽록소)\n▶ （ ? ）색소",
+   "answer": [
+    "지용성"
+   ],
+   "explanation": "정답: 지용성\n\n노트 문장:\n「지용성」색소\n\n근거: 강의노트 p.65 (교수님 빈칸)"
+  },
+  {
+   "id": 2,
+   "question": "[식품의 색 · Chlorophyll (엽록소) · p.65] ( ? )에 들어갈 말은?\n\n· Chlorophyll (엽록소)\n· 알칼리와의 반응\n▶ →（ ? ）(선명한 녹색) + phytol",
+   "answer": [
+    "클로로필리드"
+   ],
+   "explanation": "정답: 클로로필리드\n\n노트 문장:\n→「클로로필리드」(선명한 녹색) + phytol\n\n근거: 강의노트 p.65 (교수님 빈칸)"
+  },
+  {
+   "id": 3,
+   "question": "[식품의 색 · Chlorophyll (엽록소) · p.65] ( ? )에 들어갈 말은?\n\n· Chlorophyll (엽록소)\n· 알칼리와의 반응\n▶ →（ ? ）(chlorophylline, 선명한 녹색)",
+   "answer": [
+    "클로로필린"
+   ],
+   "explanation": "정답: 클로로필린\n\n노트 문장:\n→「클로로필린」(chlorophylline, 선명한 녹색)\n\n근거: 강의노트 p.65 (교수님 빈칸)"
+  },
+  {
+   "id": 4,
+   "question": "[식품의 색 · Chlorophyll (엽록소) · p.65] ①에 들어갈 말은?\n\n· Chlorophyll (엽록소)\n· 알칼리와의 반응\n▶ →（①）(（②）, 가용성)",
+   "answer": [
+    "클로로필 염"
+   ],
+   "explanation": "정답: 클로로필 염\n\n노트 문장:\n→「클로로필 염」(「청녹색」, 가용성)\n\n근거: 강의노트 p.65 (교수님 빈칸)"
+  },
+  {
+   "id": 5,
+   "question": "[식품의 색 · Chlorophyll (엽록소) · p.65] ②에 들어갈 말은?\n\n· Chlorophyll (엽록소)\n· 알칼리와의 반응\n▶ →（①）(（②）, 가용성)",
+   "answer": [
+    "청녹색"
+   ],
+   "explanation": "정답: 청녹색\n\n노트 문장:\n→「클로로필 염」(「청녹색」, 가용성)\n\n근거: 강의노트 p.65 (교수님 빈칸)"
+  },
+  {
+   "id": 6,
+   "question": "[식품의 색 · Chlorophyll (엽록소) · p.65] ( ? )에 들어갈 말은?\n\n· Chlorophyll (엽록소)\n▶ （ ? ）(chlorophyllide, 선명한 녹색, 수용성)",
+   "answer": [
+    "클로로필리드"
+   ],
+   "explanation": "정답: 클로로필리드\n\n노트 문장:\n「클로로필리드」(chlorophyllide, 선명한 녹색, 수용성)\n\n근거: 강의노트 p.65 (교수님 빈칸)"
+  },
+  {
+   "id": 7,
+   "question": "[식품의 색 · Chlorophyll (엽록소) · p.65] ( ? )에 들어갈 말은?\n\n· Chlorophyll (엽록소)\n▶ →（ ? ）",
+   "answer": [
+    "클로로필린"
+   ],
+   "explanation": "정답: 클로로필린\n\n노트 문장:\n→「클로로필린」\n\n근거: 강의노트 p.65 (교수님 빈칸)"
+  },
+  {
+   "id": 8,
+   "question": "[식품의 색 · Chlorophyll (엽록소) · p.65] ( ? )에 들어갈 말은?\n\n· Chlorophyll (엽록소)\n▶ （ ? ）(데치기)\n   · 가열: 클로로필 →（　　）(갈색)\n   · 60~80°C 촉진\n   · 100°C 짧은 시간 데치기 → 선명한 색 유지",
+   "answer": [
+    "Blanching"
+   ],
+   "explanation": "정답: Blanching\n\n노트 문장:\n「Blanching」(데치기)\n\n근거: 강의노트 p.65 (교수님 빈칸)"
+  },
+  {
+   "id": 9,
+   "question": "[식품의 색 · Chlorophyll (엽록소) · p.65] ( ? )에 들어갈 말은?\n\n· Chlorophyll (엽록소)\n· （　　）(데치기)\n▶ 가열: 클로로필 →（ ? ）(갈색)",
+   "answer": [
+    "페오피틴"
+   ],
+   "explanation": "정답: 페오피틴\n\n노트 문장:\n가열: 클로로필 →「페오피틴」(갈색)\n\n근거: 강의노트 p.65 (교수님 빈칸)"
+  },
+  {
+   "id": 10,
+   "question": "[식품의 색 · Carotenoid · p.66] ( ? )에 들어갈 말은?\n\n· Carotenoid\n▶ 녹황색, 오렌지색, 붉은색을 띠는（ ? ）",
+   "answer": [
+    "지용성 식물 색소"
+   ],
+   "explanation": "정답: 지용성 식물 색소\n\n노트 문장:\n녹황색, 오렌지색, 붉은색을 띠는「지용성 식물 색소」\n\n근거: 강의노트 p.66 (교수님 빈칸)"
+  },
+  {
+   "id": 11,
+   "question": "[식품의 색 · Carotenoid · p.66] ( ? )에 들어갈 말은?\n\n· Carotenoid\n· 분류\n▶ （ ? ）: 탄화수소로만 이루어짐 (hydrocarbon)",
+   "answer": [
+    "Carotenes"
+   ],
+   "explanation": "정답: Carotenes\n\n노트 문장:\n「Carotenes」: 탄화수소로만 이루어짐 (hydrocarbon)\n\n근거: 강의노트 p.66 (교수님 빈칸)"
+  },
+  {
+   "id": 12,
+   "question": "[식품의 색 · Carotenoid · p.66] ( ? )에 들어갈 말은?\n\n· Carotenoid\n· 분류\n▶ （ ? ）: 산소 함유하는 carotene의 유도체",
+   "answer": [
+    "Xanthophylls"
+   ],
+   "explanation": "정답: Xanthophylls\n\n노트 문장:\n「Xanthophylls」: 산소 함유하는 carotene의 유도체\n\n근거: 강의노트 p.66 (교수님 빈칸)"
+  },
+  {
+   "id": 13,
+   "question": "[식품의 색 · Flavonoid · p.67] ( ? )에 들어갈 말은?\n\n· Flavonoid\n· Tannin\n▶ 탄닌의 산화 생성물 →（ ? ）",
+   "answer": [
+    "짙은 갈색, 흑색, 홍색"
+   ],
+   "explanation": "정답: 짙은 갈색, 흑색, 홍색\n\n노트 문장:\n탄닌의 산화 생성물 →「짙은 갈색, 흑색, 홍색」\n\n근거: 강의노트 p.67 (교수님 빈칸)"
+  },
+  {
+   "id": 14,
+   "question": "[식품의 색 · Flavonoid · p.67] ( ? )에 들어갈 말은?\n\n· Flavonoid\n· Tannin\n▶ （ ? ）등의 금속이온과 반응하여 복합체 형성",
+   "answer": [
+    "철"
+   ],
+   "explanation": "정답: 철\n\n노트 문장:\n「철」등의 금속이온과 반응하여 복합체 형성\n\n근거: 강의노트 p.67 (교수님 빈칸)"
+  },
+  {
+   "id": 15,
+   "question": "[식품의 색 · Myoglobin · p.67] ①에 들어갈 말은?\n\n· Myoglobin\n▶ （①）을 함유하고 있는（②）유도체인（③）을 가진 색소 단백질",
+   "answer": [
+    "Fe"
+   ],
+   "explanation": "정답: Fe\n\n노트 문장:\n「Fe」을 함유하고 있는「porphyrin ring」유도체인「heme」을 가진 색소 단백질\n\n근거: 강의노트 p.67 (교수님 빈칸)"
+  },
+  {
+   "id": 16,
+   "question": "[식품의 색 · Myoglobin · p.67] ②에 들어갈 말은?\n\n· Myoglobin\n▶ （①）을 함유하고 있는（②）유도체인（③）을 가진 색소 단백질",
+   "answer": [
+    "porphyrin ring"
+   ],
+   "explanation": "정답: porphyrin ring\n\n노트 문장:\n「Fe」을 함유하고 있는「porphyrin ring」유도체인「heme」을 가진 색소 단백질\n\n근거: 강의노트 p.67 (교수님 빈칸)"
+  },
+  {
+   "id": 17,
+   "question": "[식품의 색 · Myoglobin · p.67] ③에 들어갈 말은?\n\n· Myoglobin\n▶ （①）을 함유하고 있는（②）유도체인（③）을 가진 색소 단백질",
+   "answer": [
+    "heme"
+   ],
+   "explanation": "정답: heme\n\n노트 문장:\n「Fe」을 함유하고 있는「porphyrin ring」유도체인「heme」을 가진 색소 단백질\n\n근거: 강의노트 p.67 (교수님 빈칸)"
+  },
+  {
+   "id": 18,
+   "question": "[식품의 색 · Myoglobin · p.67] ( ? )에 들어갈 말은?\n\n· Myoglobin\n▶ hemoglobin에 의해 운반된（ ? ）",
+   "answer": [
+    "산소를 저장"
+   ],
+   "explanation": "정답: 산소를 저장\n\n노트 문장:\nhemoglobin에 의해 운반된「산소를 저장」\n\n근거: 강의노트 p.67 (교수님 빈칸)"
+  }
+ ]
+}

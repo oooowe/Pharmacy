@@ -1,0 +1,143 @@
+{
+ "deckId": "foodchem-notes-color-browning-2",
+ "subject": "식품화학",
+ "title": "B · 노트 빈칸 색·갈변 2 (p.67–70)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[식품의 색 · Hemoglobin · p.67] ①에 들어갈 말은?\n\n· Hemoglobin\n▶ （①）+（②）",
+   "answer": [
+    "4 분자 heme"
+   ],
+   "explanation": "정답: 4 분자 heme\n\n노트 문장:\n「4 분자 heme」+「1 분자 globin」\n\n근거: 강의노트 p.67 (교수님 빈칸)"
+  },
+  {
+   "id": 2,
+   "question": "[식품의 색 · Hemoglobin · p.67] ②에 들어갈 말은?\n\n· Hemoglobin\n▶ （①）+（②）",
+   "answer": [
+    "1 분자 globin"
+   ],
+   "explanation": "정답: 1 분자 globin\n\n노트 문장:\n「4 분자 heme」+「1 분자 globin」\n\n근거: 강의노트 p.67 (교수님 빈칸)"
+  },
+  {
+   "id": 3,
+   "question": "[갈변 · 기타 · p.68] ( ? )에 들어갈 말은?\n\n· 9. 식품의 갈변반응\n▶ （ ? ）(Browning)\n   · – 가공 식품의 색깔이 가공, 저장 중에 갈색 또는 흑갈색으로 변화하는 과정",
+   "answer": [
+    "갈변"
+   ],
+   "explanation": "정답: 갈변\n\n노트 문장:\n「갈변」(Browning)\n\n근거: 강의노트 p.68 (교수님 빈칸)"
+  },
+  {
+   "id": 4,
+   "question": "[갈변 · 기타 · p.68] ( ? )에 들어갈 말은?\n\n· 9. 식품의 갈변반응\n· 갈변 반응 (Browning Reaction)\n▶ – 식품의（ ? ）에 영향",
+   "answer": [
+    "냄새와 맛"
+   ],
+   "explanation": "정답: 냄새와 맛\n\n노트 문장:\n– 식품의「냄새와 맛」에 영향\n\n근거: 강의노트 p.68 (교수님 빈칸)"
+  },
+  {
+   "id": 5,
+   "question": "[갈변 · 기타 · p.68] ( ? )에 들어갈 말은?\n\n· 9. 식품의 갈변반응\n▶ （ ? ）Browning",
+   "answer": [
+    "Enzymatic"
+   ],
+   "explanation": "정답: Enzymatic\n\n노트 문장:\n「Enzymatic」Browning\n\n근거: 강의노트 p.68 (교수님 빈칸)"
+  },
+  {
+   "id": 6,
+   "question": "[갈변 · 기타 · p.68] ( ? )에 들어갈 말은?\n\n· 9. 식품의 갈변반응\n▶ （ ? ）Browning: Maillard Reaction, Caramelization",
+   "answer": [
+    "Non-Enzymatic"
+   ],
+   "explanation": "정답: Non-Enzymatic\n\n노트 문장:\n「Non-Enzymatic」Browning: Maillard Reaction, Caramelization\n\n근거: 강의노트 p.68 (교수님 빈칸)"
+  },
+  {
+   "id": 7,
+   "question": "[갈변 · Enzymatic Browning · p.68] ( ? )에 들어갈 말은?\n\n· Enzymatic Browning\n▶ （ ? ）(PPO)에 의한 갈변 반응",
+   "answer": [
+    "Polyphenol oxidase"
+   ],
+   "explanation": "정답: Polyphenol oxidase\n\n노트 문장:\n「Polyphenol oxidase」(PPO)에 의한 갈변 반응\n\n근거: 강의노트 p.68 (교수님 빈칸)"
+  },
+  {
+   "id": 8,
+   "question": "[갈변 · Enzymatic Browning · p.68] ( ? )에 들어갈 말은?\n\n· Enzymatic Browning\n· Browning Reaction by Tyrosinase\n▶ 채소나 과실류, 특히（ ? ）의 갈변 원인",
+   "answer": [
+    "감자"
+   ],
+   "explanation": "정답: 감자\n\n노트 문장:\n채소나 과실류, 특히「감자」의 갈변 원인\n\n근거: 강의노트 p.68 (교수님 빈칸)"
+  },
+  {
+   "id": 9,
+   "question": "[갈변 · Enzymatic Browning · p.68] ( ? )에 들어갈 말은?\n\n· Enzymatic Browning\n· Browning Reaction by Tyrosinase\n▶ Tyrosine → DOPA → DOPA quinone →（ ? ）",
+   "answer": [
+    "Melanin"
+   ],
+   "explanation": "정답: Melanin\n\n노트 문장:\nTyrosine → DOPA → DOPA quinone →「Melanin」\n\n근거: 강의노트 p.68 (교수님 빈칸)"
+  },
+  {
+   "id": 10,
+   "question": "[갈변 · Maillard Reaction 영향 요인 · p.69] ( ? )에 들어갈 말은?\n\n· Maillard Reaction 영향 요인\n· (3) 수분활성도\n▶ • Aw（ ? ）에서 최대, Aw 0.8~1에서 반응 저하",
+   "answer": [
+    "0.6~0.7"
+   ],
+   "explanation": "정답: 0.6~0.7\n\n노트 문장:\n• Aw「0.6~0.7」에서 최대, Aw 0.8~1에서 반응 저하\n\n근거: 강의노트 p.69 (교수님 빈칸)"
+  },
+  {
+   "id": 11,
+   "question": "[갈변 · Maillard Reaction 영향 요인 · p.69] ①에 들어갈 말은?\n\n· Maillard Reaction 영향 요인\n· (5) 아미노산의 종류\n▶ •（①）아미노산 (（②）)",
+   "answer": [
+    "염기성"
+   ],
+   "explanation": "정답: 염기성\n\n노트 문장:\n•「염기성」아미노산 (「lysine, arginine」)\n\n근거: 강의노트 p.69 (교수님 빈칸)"
+  },
+  {
+   "id": 12,
+   "question": "[갈변 · Maillard Reaction 영향 요인 · p.69] ②에 들어갈 말은?\n\n· Maillard Reaction 영향 요인\n· (5) 아미노산의 종류\n▶ •（①）아미노산 (（②）)",
+   "answer": [
+    "lysine, arginine"
+   ],
+   "explanation": "정답: lysine, arginine\n\n노트 문장:\n•「염기성」아미노산 (「lysine, arginine」)\n\n근거: 강의노트 p.69 (교수님 빈칸)"
+  },
+  {
+   "id": 13,
+   "question": "[갈변 · Maillard Reaction 영향 요인 · p.69] ( ? )에 들어갈 말은?\n\n· Maillard Reaction 영향 요인\n· (6) 금속이온\n▶ •（ ? ）→ 반응촉진",
+   "answer": [
+    "구리, 철"
+   ],
+   "explanation": "정답: 구리, 철\n\n노트 문장:\n•「구리, 철」→ 반응촉진\n\n근거: 강의노트 p.69 (교수님 빈칸)"
+  },
+  {
+   "id": 14,
+   "question": "[갈변 · Caramelization · p.70] ①에 들어갈 말은?\n\n· Caramelization\n· 초기단계\n▶ –（①）+（②）→ aldose형의 환원당 → ketose형",
+   "answer": [
+    "환원당"
+   ],
+   "explanation": "정답: 환원당\n\n노트 문장:\n–「환원당」+「가열」→ aldose형의 환원당 → ketose형\n\n근거: 강의노트 p.70 (교수님 빈칸)"
+  },
+  {
+   "id": 15,
+   "question": "[갈변 · Caramelization · p.70] ②에 들어갈 말은?\n\n· Caramelization\n· 초기단계\n▶ –（①）+（②）→ aldose형의 환원당 → ketose형",
+   "answer": [
+    "가열"
+   ],
+   "explanation": "정답: 가열\n\n노트 문장:\n–「환원당」+「가열」→ aldose형의 환원당 → ketose형\n\n근거: 강의노트 p.70 (교수님 빈칸)"
+  },
+  {
+   "id": 16,
+   "question": "[갈변 · Ascorbic Acid Oxidation · p.70] ①에 들어갈 말은?\n\n· Ascorbic Acid Oxidation\n▶ （①）→（②）",
+   "answer": [
+    "Ascorbic acid + 산소"
+   ],
+   "explanation": "정답: Ascorbic acid + 산소\n\n노트 문장:\n「Ascorbic acid + 산소」→「Dehydroascorbic acid」\n\n근거: 강의노트 p.70 (교수님 빈칸)"
+  },
+  {
+   "id": 17,
+   "question": "[갈변 · Ascorbic Acid Oxidation · p.70] ②에 들어갈 말은?\n\n· Ascorbic Acid Oxidation\n▶ （①）→（②）",
+   "answer": [
+    "Dehydroascorbic acid"
+   ],
+   "explanation": "정답: Dehydroascorbic acid\n\n노트 문장:\n「Ascorbic acid + 산소」→「Dehydroascorbic acid」\n\n근거: 강의노트 p.70 (교수님 빈칸)"
+  }
+ ]
+}

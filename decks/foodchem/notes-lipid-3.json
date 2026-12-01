@@ -1,0 +1,248 @@
+{
+ "deckId": "foodchem-notes-lipid-3",
+ "subject": "식품화학",
+ "title": "B · 노트 빈칸 지방질 3 (p.45–48)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[지방질 · 유지의 산패 · p.45] ( ? )에 들어갈 말은?\n\n· 유지의 산패\n▶ （ ? ）: 유지의 품질 저하 현상\n   · （　　）산패 (oxidative rancidity)\n   · （　　）산화형 산패 (non-enzymatic)\n   · （　　）산화형 산패 (enzymatic)",
+   "answer": [
+    "산패 (rancidity)",
+    "산패",
+    "rancidity",
+    "산패rancidity"
+   ],
+   "explanation": "정답: 산패 (rancidity)\n\n노트 문장:\n「산패 (rancidity)」: 유지의 품질 저하 현상\n\n근거: 강의노트 p.45 (교수님 빈칸)"
+  },
+  {
+   "id": 2,
+   "question": "[지방질 · 유지의 산패 · p.45] ( ? )에 들어갈 말은?\n\n· 유지의 산패\n· （　　）: 유지의 품질 저하 현상\n▶ （ ? ）산패 (oxidative rancidity)\n   · （　　）산화형 산패 (non-enzymatic)\n   · （　　）산화형 산패 (enzymatic)",
+   "answer": [
+    "산화형"
+   ],
+   "explanation": "정답: 산화형\n\n노트 문장:\n「산화형」산패 (oxidative rancidity)\n\n근거: 강의노트 p.45 (교수님 빈칸)"
+  },
+  {
+   "id": 3,
+   "question": "[지방질 · 유지의 산패 · p.45] ( ? )에 들어갈 말은?\n\n· （　　）: 유지의 품질 저하 현상\n· （　　）산패 (oxidative rancidity)\n▶ （ ? ）산화형 산패 (non-enzymatic)",
+   "answer": [
+    "비효소적"
+   ],
+   "explanation": "정답: 비효소적\n\n노트 문장:\n「비효소적」산화형 산패 (non-enzymatic)\n\n근거: 강의노트 p.45 (교수님 빈칸)"
+  },
+  {
+   "id": 4,
+   "question": "[지방질 · 유지의 산패 · p.45] ( ? )에 들어갈 말은?\n\n· （　　）: 유지의 품질 저하 현상\n· （　　）산패 (oxidative rancidity)\n▶ （ ? ）산화형 산패 (enzymatic)",
+   "answer": [
+    "효소적"
+   ],
+   "explanation": "정답: 효소적\n\n노트 문장:\n「효소적」산화형 산패 (enzymatic)\n\n근거: 강의노트 p.45 (교수님 빈칸)"
+  },
+  {
+   "id": 5,
+   "question": "[지방질 · 산화형 산패 (oxidative) · p.45] ( ? )에 들어갈 말은?\n\n· 산화형 산패 (oxidative)\n▶ 비효소적 산화형 산패:（ ? ）\n   · （　　）의 3단계로 진행",
+   "answer": [
+    "자동산화 (Autoxidation)",
+    "자동산화",
+    "Autoxidation",
+    "자동산화Autoxidation"
+   ],
+   "explanation": "정답: 자동산화 (Autoxidation)\n\n노트 문장:\n비효소적 산화형 산패:「자동산화 (Autoxidation)」\n\n근거: 강의노트 p.45 (교수님 빈칸)"
+  },
+  {
+   "id": 6,
+   "question": "[지방질 · 산화형 산패 (oxidative) · p.45] ( ? )에 들어갈 말은?\n\n· 산화형 산패 (oxidative)\n· 비효소적 산화형 산패:（　　）\n▶ （ ? ）의 3단계로 진행",
+   "answer": [
+    "개요, 전파, 종결"
+   ],
+   "explanation": "정답: 개요, 전파, 종결\n\n노트 문장:\n「개요, 전파, 종결」의 3단계로 진행\n\n근거: 강의노트 p.45 (교수님 빈칸)"
+  },
+  {
+   "id": 7,
+   "question": "[지방질 · 산화형 산패 (oxidative) · p.45] ( ? )에 들어갈 말은?\n\n· 산화형 산패 (oxidative)\n· 자동산화\n▶ （ ? ）(induction period)\n   · 유지를 저장하여 산패가 발생하기 직전까지의 기간",
+   "answer": [
+    "유도기간"
+   ],
+   "explanation": "정답: 유도기간\n\n노트 문장:\n「유도기간」(induction period)\n\n근거: 강의노트 p.45 (교수님 빈칸)"
+  },
+  {
+   "id": 8,
+   "question": "[지방질 · 산화형 산패 (oxidative) · p.45] ( ? )에 들어갈 말은?\n\n· 산화형 산패 (oxidative)\n· 자동산화\n▶ 유지 산화 →（ ? ）축적",
+   "answer": [
+    "과산화물 (peroxide, 초기 생성물)",
+    "과산화물",
+    "peroxide, 초기 생성물",
+    "과산화물peroxide, 초기 생성물"
+   ],
+   "explanation": "정답: 과산화물 (peroxide, 초기 생성물)\n\n노트 문장:\n유지 산화 →「과산화물 (peroxide, 초기 생성물)」축적\n\n근거: 강의노트 p.45 (교수님 빈칸)"
+  },
+  {
+   "id": 9,
+   "question": "[지방질 · 산화형 산패 (oxidative) · p.45] ( ? )에 들어갈 말은?\n\n· 자동산화 (Autoxidation)\n· 효소적 산화형 산패\n▶ （ ? ）\n   · 불포화 지방산을 산화 → hydroperoxide (과산화물) 생성 반응을 촉매",
+   "answer": [
+    "Lipoxygenase"
+   ],
+   "explanation": "정답: Lipoxygenase\n\n노트 문장:\n「Lipoxygenase」\n\n근거: 강의노트 p.45 (교수님 빈칸)"
+  },
+  {
+   "id": 10,
+   "question": "[지방질 · 유지의 산패 측정 방법 · p.46] ( ? )에 들어갈 말은?\n\n· 유지의 산패 측정 방법\n▶ （ ? ）측정법\n   · 이중결합 2개 이상인 다가불포화지방산 함유 지방질의 초기 산화정도 측정\n   · 자외선 분광광도법 (UV spectrophotometry)\n   · 비공액 이중결합 흡광 @ 190 nm",
+   "answer": [
+    "CDA (conjugated dienoic acid)",
+    "CDA",
+    "conjugated dienoic acid",
+    "CDAconjugated dienoic acid"
+   ],
+   "explanation": "정답: CDA (conjugated dienoic acid)\n\n노트 문장:\n「CDA (conjugated dienoic acid)」측정법\n\n근거: 강의노트 p.46 (교수님 빈칸)"
+  },
+  {
+   "id": 11,
+   "question": "[지방질 · 유지의 산패 측정 방법 · p.46] ( ? )에 들어갈 말은?\n\n· 유지의 산패 측정 방법\n▶ （ ? ）소거법\n   · 외부의 공기가 출입하지 못하도록 밀폐된 시료병에서 headspace의 산소량을 측정\n   · 산화가 진행될수록 산소 감소",
+   "answer": [
+    "Headspace oxygen"
+   ],
+   "explanation": "정답: Headspace oxygen\n\n노트 문장:\n「Headspace oxygen」소거법\n\n근거: 강의노트 p.46 (교수님 빈칸)"
+  },
+  {
+   "id": 12,
+   "question": "[지방질 · 유지의 산패 측정 방법 · p.46] ( ? )에 들어갈 말은?\n\n· 유지의 산패 측정 방법\n▶ （ ? ）(peroxide value)\n   · 지방산화의 1차 생성물인 과산화물 (hydroperoxide)을 측정\n   · 유지의 산패 정도와 유도기간 측정시 이용\n   · 유지 1 kg에 함유된 과산화물의 mmol, meq 수",
+   "answer": [
+    "과산화물가"
+   ],
+   "explanation": "정답: 과산화물가\n\n노트 문장:\n「과산화물가」(peroxide value)\n\n근거: 강의노트 p.46 (교수님 빈칸)"
+  },
+  {
+   "id": 13,
+   "question": "[지방질 · 유지의 산패 측정 방법 · p.46] ( ? )에 들어갈 말은?\n\n· 유지의 산패 측정 방법\n▶ （ ? ）가\n   · 2차 지방생성물질 측정\n   · 유지 산패가 진행됨에 따라 생성되는 carbonyl 화합물 중 malonaldehyde 측정\n   · Malonaldehyde + thiobabituric acid →（　　）형성 →（　　）@ 538 nm",
+   "answer": [
+    "TBA (Thiobabituric acid)",
+    "TBA",
+    "Thiobabituric acid",
+    "TBAThiobabituric acid"
+   ],
+   "explanation": "정답: TBA (Thiobabituric acid)\n\n노트 문장:\n「TBA (Thiobabituric acid)」가\n\n근거: 강의노트 p.46 (교수님 빈칸)"
+  },
+  {
+   "id": 14,
+   "question": "[지방질 · 유지의 산패 측정 방법 · p.46] ①에 들어갈 말은?\n\n· 유지의 산패 측정 방법\n· （　　）가\n▶ Malonaldehyde + thiobabituric acid →（①）형성 →（②）@ 538 nm",
+   "answer": [
+    "적자색 복합체"
+   ],
+   "explanation": "정답: 적자색 복합체\n\n노트 문장:\nMalonaldehyde + thiobabituric acid →「적자색 복합체」형성 →「흡광도」@ 538 nm\n\n근거: 강의노트 p.46 (교수님 빈칸)"
+  },
+  {
+   "id": 15,
+   "question": "[지방질 · 유지의 산패 측정 방법 · p.46] ②에 들어갈 말은?\n\n· 유지의 산패 측정 방법\n· （　　）가\n▶ Malonaldehyde + thiobabituric acid →（①）형성 →（②）@ 538 nm",
+   "answer": [
+    "흡광도"
+   ],
+   "explanation": "정답: 흡광도\n\n노트 문장:\nMalonaldehyde + thiobabituric acid →「적자색 복합체」형성 →「흡광도」@ 538 nm\n\n근거: 강의노트 p.46 (교수님 빈칸)"
+  },
+  {
+   "id": 16,
+   "question": "[지방질 · 유지의 산패 측정 방법 · p.47] ( ? )에 들어갈 말은?\n\n· 유지의 산패 측정 방법\n· 총 카르보닐(carbonyl) 화합물 측정\n▶ （ ? ）측정",
+   "answer": [
+    "2차 지방생성물질"
+   ],
+   "explanation": "정답: 2차 지방생성물질\n\n노트 문장:\n「2차 지방생성물질」측정\n\n근거: 강의노트 p.47 (교수님 빈칸)"
+  },
+  {
+   "id": 17,
+   "question": "[지방질 · 유지의 산패 측정 방법 · p.47] ( ? )에 들어갈 말은?\n\n▶ （ ? ）(active oxygen method) 법\n   · 시료 유지에 일정한 속도로 공기를 주입, 자동산화 촉진시켜 시간에 따른 PV측정, 유도\n   · 기간 조사\n   · （　　）법",
+   "answer": [
+    "AOM"
+   ],
+   "explanation": "정답: AOM\n\n노트 문장:\n「AOM」(active oxygen method) 법\n\n근거: 강의노트 p.47 (교수님 빈칸)"
+  },
+  {
+   "id": 18,
+   "question": "[지방질 · 유지의 산패 측정 방법 · p.47] ( ? )에 들어갈 말은?\n\n· （　　）(active oxygen method) 법\n▶ （ ? ）법\n   · 식용 유지나 지방질 식품을 오븐에 넣어 60°C로 유지하면서 냄새와 맛에 대한 관능검사\n   · 를 통해 유지 산패 측정",
+   "answer": [
+    "Oven 시험"
+   ],
+   "explanation": "정답: Oven 시험\n\n노트 문장:\n「Oven 시험」법\n\n근거: 강의노트 p.47 (교수님 빈칸)"
+  },
+  {
+   "id": 19,
+   "question": "[지방질 · 유지의 산패에 영향을 미치는 인자 · p.47] ( ? )에 들어갈 말은?\n\n· 유지의 산패에 영향을 미치는 인자\n▶ （ ? ）(Prooxidants)\n   · 온도\n   · 온도가 높을수록 산화촉진\n   · 동결시 0°C이하에서 촉진",
+   "answer": [
+    "산화촉진제"
+   ],
+   "explanation": "정답: 산화촉진제\n\n노트 문장:\n「산화촉진제」(Prooxidants)\n\n근거: 강의노트 p.47 (교수님 빈칸)"
+  },
+  {
+   "id": 20,
+   "question": "[지방질 · 유지의 산패에 영향을 미치는 인자 · p.47] ( ? )에 들어갈 말은?\n\n· （　　）(Prooxidants)\n· 광선\n▶ 파장이 짧을수록 산화 촉진（ ? ）",
+   "answer": [
+    "(자외선)",
+    "자외선"
+   ],
+   "explanation": "정답: (자외선)\n\n노트 문장:\n파장이 짧을수록 산화 촉진「(자외선)」\n\n근거: 강의노트 p.47 (교수님 빈칸)"
+  },
+  {
+   "id": 21,
+   "question": "[지방질 · 유지의 산패에 영향을 미치는 인자 · p.47] ( ? )에 들어갈 말은?\n\n· 유지의 산패에 영향을 미치는 인자\n▶ （ ? ）(Antioxidant)\n   · 유지의 산패 진행을 억제하여 주는 물질\n   · 유도기간을 연장시켜주는 물질\n   · 천연 항산화제",
+   "answer": [
+    "항산화제"
+   ],
+   "explanation": "정답: 항산화제\n\n노트 문장:\n「항산화제」(Antioxidant)\n\n근거: 강의노트 p.47 (교수님 빈칸)"
+  },
+  {
+   "id": 22,
+   "question": "[지방질 · 유지의 산패에 영향을 미치는 인자 · p.47] ①에 들어갈 말은?\n\n· （　　）(Antioxidant)\n· 천연 항산화제\n▶ （①）(（②）)\n   · 식물성유에 함량이 많음, a-, b-, g-, d-tocopherol",
+   "answer": [
+    "토코페롤"
+   ],
+   "explanation": "정답: 토코페롤\n\n노트 문장:\n「토코페롤」(「tocopherol」)\n\n근거: 강의노트 p.47 (교수님 빈칸)"
+  },
+  {
+   "id": 23,
+   "question": "[지방질 · 유지의 산패에 영향을 미치는 인자 · p.47] ②에 들어갈 말은?\n\n· （　　）(Antioxidant)\n· 천연 항산화제\n▶ （①）(（②）)\n   · 식물성유에 함량이 많음, a-, b-, g-, d-tocopherol",
+   "answer": [
+    "tocopherol"
+   ],
+   "explanation": "정답: tocopherol\n\n노트 문장:\n「토코페롤」(「tocopherol」)\n\n근거: 강의노트 p.47 (교수님 빈칸)"
+  },
+  {
+   "id": 24,
+   "question": "[지방질 · 유지의 산패에 영향을 미치는 인자 · p.47] ( ? )에 들어갈 말은?\n\n· （　　）(Antioxidant)\n· 천연 항산화제\n▶ （ ? ）\n   · 참기름에 존재\n   · 배당체인 sesamolin과 sesamin의 형태로 존재",
+   "answer": [
+    "세사몰 (sesamol)",
+    "세사몰",
+    "sesamol",
+    "세사몰sesamol"
+   ],
+   "explanation": "정답: 세사몰 (sesamol)\n\n노트 문장:\n「세사몰 (sesamol)」\n\n근거: 강의노트 p.47 (교수님 빈칸)"
+  },
+  {
+   "id": 25,
+   "question": "[지방질 · 유지의 산패에 영향을 미치는 인자 · p.48] ( ? )에 들어갈 말은?\n\n· （　　）(Antioxidant)\n· 천연 항산화제\n▶ （ ? ）\n   · 면실유 (cottonseed oil)에 존재\n   · 독성이 강한 물질이므로 정제 시 제거됨",
+   "answer": [
+    "고시폴 (Gossypol)",
+    "고시폴",
+    "Gossypol",
+    "고시폴Gossypol"
+   ],
+   "explanation": "정답: 고시폴 (Gossypol)\n\n노트 문장:\n「고시폴 (Gossypol)」\n\n근거: 강의노트 p.48 (교수님 빈칸)"
+  },
+  {
+   "id": 26,
+   "question": "[지방질 · 유지의 산패에 영향을 미치는 인자 · p.48] ( ? )에 들어갈 말은?\n\n· （　　）(Antioxidant)\n· 합성 항산화제\n▶ 유지에 녹기 쉽고,（ ? ）",
+   "answer": [
+    "가격 저렴"
+   ],
+   "explanation": "정답: 가격 저렴\n\n노트 문장:\n유지에 녹기 쉽고,「가격 저렴」\n\n근거: 강의노트 p.48 (교수님 빈칸)"
+  },
+  {
+   "id": 27,
+   "question": "[지방질 · 유지의 산패에 영향을 미치는 인자 · p.48] ( ? )에 들어갈 말은?\n\n▶ 유지의（ ? ）\n   · 변향, 냄새의 복귀현상 (flavor reversion)\n   · 정제한 대두유에서 잘못된 저장으로 산패가 시작되기도 전에 원래의 풀냄새 또는 콩\n   · 비린내가 다시 나는 현상",
+   "answer": [
+    "변향 (flavor reversion)",
+    "변향",
+    "flavor reversion",
+    "변향flavor reversion"
+   ],
+   "explanation": "정답: 변향 (flavor reversion)\n\n노트 문장:\n유지의「변향 (flavor reversion)」\n\n근거: 강의노트 p.48 (교수님 빈칸)"
+  }
+ ]
+}

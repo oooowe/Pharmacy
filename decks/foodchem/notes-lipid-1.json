@@ -1,0 +1,240 @@
+{
+ "deckId": "foodchem-notes-lipid-1",
+ "subject": "식품화학",
+ "title": "B · 노트 빈칸 지방질 1 (p.37–40)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[지방질 · p.37] ( ? )에 들어갈 말은?\n\n· 지방질\n▶ 물과 같은 극성 용매에는 거의 녹지 않으나 비극성인 유기용매(（ ? ）) 에 녹는 물질",
+   "answer": [
+    "ether, chloroform, acetone, benzene"
+   ],
+   "explanation": "정답: ether, chloroform, acetone, benzene\n\n노트 문장:\n물과 같은 극성 용매에는 거의 녹지 않으나 비극성인 유기용매(「ether, chloroform, acetone, benzene」) 에 녹는 물질\n\n근거: 강의노트 p.37 (교수님 빈칸)"
+  },
+  {
+   "id": 2,
+   "question": "[지방질 · 지방질의 분류 – 구조 · p.37] ( ? )에 들어갈 말은?\n\n· 지방질의 분류 – 구조\n▶ （ ? ）(simple lipids): 지방산+알코올의 에스테르 화합물",
+   "answer": [
+    "단순지방질"
+   ],
+   "explanation": "정답: 단순지방질\n\n노트 문장:\n「단순지방질」(simple lipids): 지방산+알코올의 에스테르 화합물\n\n근거: 강의노트 p.37 (교수님 빈칸)"
+  },
+  {
+   "id": 3,
+   "question": "[지방질 · 지방질의 분류 – 구조 · p.37] ( ? )에 들어갈 말은?\n\n· 지방질의 분류 – 구조\n▶ （ ? ）(compound lipids): 단순지방질 +다른 원자단이 결합된 화합물",
+   "answer": [
+    "복합지방질"
+   ],
+   "explanation": "정답: 복합지방질\n\n노트 문장:\n「복합지방질」(compound lipids): 단순지방질 +다른 원자단이 결합된 화합물\n\n근거: 강의노트 p.37 (교수님 빈칸)"
+  },
+  {
+   "id": 4,
+   "question": "[지방질 · 지방질의 분류 – 구조 · p.37] ( ? )에 들어갈 말은?\n\n· 지방질의 분류 – 구조\n▶ （ ? ）(derived lipids): 단순지방질이나 복합지방질의 가수분해로 얻어지는 것",
+   "answer": [
+    "유도지방질"
+   ],
+   "explanation": "정답: 유도지방질\n\n노트 문장:\n「유도지방질」(derived lipids): 단순지방질이나 복합지방질의 가수분해로 얻어지는 것\n\n근거: 강의노트 p.37 (교수님 빈칸)"
+  },
+  {
+   "id": 5,
+   "question": "[지방질 · 지방질의 분류 – 검화(비누화) · p.37] ①에 들어갈 말은?\n\n· 지방질의 분류 – 검화(비누화)\n▶ （①）:（②）에 의한 ester의 가수분해 → 지방산을 알칼리로 중화하는",
+   "answer": [
+    "검화/비누화 (Saponification)",
+    "검화/비누화",
+    "Saponification",
+    "검화/비누화Saponification"
+   ],
+   "explanation": "정답: 검화/비누화 (Saponification)\n\n노트 문장:\n「검화/비누화 (Saponification)」:「알칼리」에 의한 ester의 가수분해 → 지방산을 알칼리로 중화하는\n\n근거: 강의노트 p.37 (교수님 빈칸)"
+  },
+  {
+   "id": 6,
+   "question": "[지방질 · 지방질의 분류 – 검화(비누화) · p.37] ②에 들어갈 말은?\n\n· 지방질의 분류 – 검화(비누화)\n▶ （①）:（②）에 의한 ester의 가수분해 → 지방산을 알칼리로 중화하는",
+   "answer": [
+    "알칼리"
+   ],
+   "explanation": "정답: 알칼리\n\n노트 문장:\n「검화/비누화 (Saponification)」:「알칼리」에 의한 ester의 가수분해 → 지방산을 알칼리로 중화하는\n\n근거: 강의노트 p.37 (교수님 빈칸)"
+  },
+  {
+   "id": 7,
+   "question": "[지방질 · 지방질의 분류 – 물리적 성상 · p.37] ( ? )에 들어갈 말은?\n\n· 지방질의 분류 – 물리적 성상\n▶ （ ? ）\n   · （　　）",
+   "answer": [
+    "기름 (Oil)",
+    "기름",
+    "Oil",
+    "기름Oil"
+   ],
+   "explanation": "정답: 기름 (Oil)\n\n노트 문장:\n「기름 (Oil)」\n\n근거: 강의노트 p.37 (교수님 빈칸)"
+  },
+  {
+   "id": 8,
+   "question": "[지방질 · 지방질의 분류 – 물리적 성상 · p.37] ( ? )에 들어갈 말은?\n\n· 지방질의 분류 – 물리적 성상\n· （　　）\n▶ （ ? ）",
+   "answer": [
+    "지방 (Fat)",
+    "지방",
+    "Fat",
+    "지방Fat"
+   ],
+   "explanation": "정답: 지방 (Fat)\n\n노트 문장:\n「지방 (Fat)」\n\n근거: 강의노트 p.37 (교수님 빈칸)"
+  },
+  {
+   "id": 9,
+   "question": "[지방질 · 지방질의 구성 · p.37] ①에 들어갈 말은?\n\n· 지방질의 구성\n▶ （①）=（②）+（③）(FA)",
+   "answer": [
+    "Triglyceride"
+   ],
+   "explanation": "정답: Triglyceride\n\n노트 문장:\n「Triglyceride」=「1 Glycerol」+「3 Fatty acids」(FA)\n\n근거: 강의노트 p.37 (교수님 빈칸)"
+  },
+  {
+   "id": 10,
+   "question": "[지방질 · 지방질의 구성 · p.37] ②에 들어갈 말은?\n\n· 지방질의 구성\n▶ （①）=（②）+（③）(FA)",
+   "answer": [
+    "1 Glycerol"
+   ],
+   "explanation": "정답: 1 Glycerol\n\n노트 문장:\n「Triglyceride」=「1 Glycerol」+「3 Fatty acids」(FA)\n\n근거: 강의노트 p.37 (교수님 빈칸)"
+  },
+  {
+   "id": 11,
+   "question": "[지방질 · 지방질의 구성 · p.37] ③에 들어갈 말은?\n\n· 지방질의 구성\n▶ （①）=（②）+（③）(FA)",
+   "answer": [
+    "3 Fatty acids"
+   ],
+   "explanation": "정답: 3 Fatty acids\n\n노트 문장:\n「Triglyceride」=「1 Glycerol」+「3 Fatty acids」(FA)\n\n근거: 강의노트 p.37 (교수님 빈칸)"
+  },
+  {
+   "id": 12,
+   "question": "[지방질 · Fatty Acids (지방산) · p.38] ( ? )에 들어갈 말은?\n\n· Fatty Acids (지방산)\n▶ 다수의 탄소사슬 +（ ? ）(-COOH)",
+   "answer": [
+    "carboxyl기"
+   ],
+   "explanation": "정답: carboxyl기\n\n노트 문장:\n다수의 탄소사슬 +「carboxyl기」(-COOH)\n\n근거: 강의노트 p.38 (교수님 빈칸)"
+  },
+  {
+   "id": 13,
+   "question": "[지방질 · Fatty Acids (지방산) · p.38] ( ? )에 들어갈 말은?\n\n· Fatty Acids (지방산)\n· 지방산의 분류\n▶ （ ? ）(saturated fatty acids): 분자 내에 이중결합을 가지고 있지 않음",
+   "answer": [
+    "포화지방산"
+   ],
+   "explanation": "정답: 포화지방산\n\n노트 문장:\n「포화지방산」(saturated fatty acids): 분자 내에 이중결합을 가지고 있지 않음\n\n근거: 강의노트 p.38 (교수님 빈칸)"
+  },
+  {
+   "id": 14,
+   "question": "[지방질 · Fatty Acids (지방산) · p.38] ( ? )에 들어갈 말은?\n\n· Fatty Acids (지방산)\n· 지방산의 분류\n▶ （ ? ）(unsaturated fatty acids): 분자 내에 이중결합을 가지고 있음",
+   "answer": [
+    "불포화지방산"
+   ],
+   "explanation": "정답: 불포화지방산\n\n노트 문장:\n「불포화지방산」(unsaturated fatty acids): 분자 내에 이중결합을 가지고 있음\n\n근거: 강의노트 p.38 (교수님 빈칸)"
+  },
+  {
+   "id": 15,
+   "question": "[지방질 · CH₃(CH₂)₁₆COOH hexanoic acid · p.39] ①에 들어갈 말은?\n\n· (3) 2 double bonds, hexanoic acid → hexadienoic acid\n· Trivial Name (관용명, 일반명)\n▶ （①）(delta, Δ)방식 vs.（②）(omega, ω)방식",
+   "answer": [
+    "델타"
+   ],
+   "explanation": "정답: 델타\n\n노트 문장:\n「델타」(delta, Δ)방식 vs.「오메가」(omega, ω)방식\n\n근거: 강의노트 p.39 (교수님 빈칸)"
+  },
+  {
+   "id": 16,
+   "question": "[지방질 · CH₃(CH₂)₁₆COOH hexanoic acid · p.39] ②에 들어갈 말은?\n\n· (3) 2 double bonds, hexanoic acid → hexadienoic acid\n· Trivial Name (관용명, 일반명)\n▶ （①）(delta, Δ)방식 vs.（②）(omega, ω)방식",
+   "answer": [
+    "오메가"
+   ],
+   "explanation": "정답: 오메가\n\n노트 문장:\n「델타」(delta, Δ)방식 vs.「오메가」(omega, ω)방식\n\n근거: 강의노트 p.39 (교수님 빈칸)"
+  },
+  {
+   "id": 17,
+   "question": "[지방질 · CH₃(CH₂)₁₆COOH hexanoic acid · p.39] ( ? )에 들어갈 말은?\n\n· (3) 2 double bonds, hexanoic acid → hexadienoic acid\n· CH (CH ) COOH\n▶ （ ? ）",
+   "answer": [
+    "C18:0"
+   ],
+   "explanation": "정답: C18:0\n\n노트 문장:\n「C18:0」\n\n근거: 강의노트 p.39 (교수님 빈칸)"
+  },
+  {
+   "id": 18,
+   "question": "[지방질 · CH₃(CH₂)₁₆COOH hexanoic acid · p.39] ( ? )에 들어갈 말은?\n\n· (3) 2 double bonds, hexanoic acid → hexadienoic acid\n· CH (CH ) COOH\n▶ 계통명:Octadecane → （ ? ）",
+   "answer": [
+    "Octadecanoic acid"
+   ],
+   "explanation": "정답: Octadecanoic acid\n\n노트 문장:\n계통명:Octadecane → 「Octadecanoic acid」\n\n근거: 강의노트 p.39 (교수님 빈칸)"
+  },
+  {
+   "id": 19,
+   "question": "[지방질 · CH₃(CH₂)₁₆COOH hexanoic acid · p.39] ( ? )에 들어갈 말은?\n\n· (3) 2 double bonds, hexanoic acid → hexadienoic acid\n· CH₃-(CH₂)₄-CH=CH-CH₂-CH=CH-(CH₂)₇COOH\n▶ 계통명:（ ? ）",
+   "answer": [
+    "9,12-octadecadienoic acid"
+   ],
+   "explanation": "정답: 9,12-octadecadienoic acid\n\n노트 문장:\n계통명:「9,12-octadecadienoic acid」\n\n근거: 강의노트 p.39 (교수님 빈칸)"
+  },
+  {
+   "id": 20,
+   "question": "[지방질 · CH₃(CH₂)₁₆COOH hexanoic acid · p.39] ( ? )에 들어갈 말은?\n\n· (3) 2 double bonds, hexanoic acid → hexadienoic acid\n· CH₃-(CH₂)₄-CH=CH-CH₂-CH=CH-(CH₂)₇COOH\n▶ 관용명:（ ? ）",
+   "answer": [
+    "Linoleic acid"
+   ],
+   "explanation": "정답: Linoleic acid\n\n노트 문장:\n관용명:「Linoleic acid」\n\n근거: 강의노트 p.39 (교수님 빈칸)"
+  },
+  {
+   "id": 21,
+   "question": "[지방질 · CH₃(CH₂)₁₆COOH hexanoic acid · p.39] ( ? )에 들어갈 말은?\n\n· (3) 2 double bonds, hexanoic acid → hexadienoic acid\n· 지방산 표기법: 탄소 수와 이중결합의 수를 이용 (탄소 수:이중결합 수)\n▶ EPA (（ ? ）)",
+   "answer": [
+    "Eicosapentaenoic acid"
+   ],
+   "explanation": "정답: Eicosapentaenoic acid\n\n노트 문장:\nEPA (「Eicosapentaenoic acid」)\n\n근거: 강의노트 p.39 (교수님 빈칸)"
+  },
+  {
+   "id": 22,
+   "question": "[지방질 · CH₃(CH₂)₁₆COOH hexanoic acid · p.39] ( ? )에 들어갈 말은?\n\n· (3) 2 double bonds, hexanoic acid → hexadienoic acid\n· ω-3, all-cis-5,8,11,14,17-eicosapentaenoic acid\n▶ DHA (（ ? ）)",
+   "answer": [
+    "Docosahexaenoic acid"
+   ],
+   "explanation": "정답: Docosahexaenoic acid\n\n노트 문장:\nDHA (「Docosahexaenoic acid」)\n\n근거: 강의노트 p.39 (교수님 빈칸)"
+  },
+  {
+   "id": 23,
+   "question": "[지방질 · 지방질의 구성 · p.40] ( ? )에 들어갈 말은?\n\n· 지방질의 구성\n▶ （ ? ）= 1 Glycerol + 3 Fatty acids (FA)",
+   "answer": [
+    "Triglyceride"
+   ],
+   "explanation": "정답: Triglyceride\n\n노트 문장:\n「Triglyceride」= 1 Glycerol + 3 Fatty acids (FA)\n\n근거: 강의노트 p.40 (교수님 빈칸)"
+  },
+  {
+   "id": 24,
+   "question": "[지방질 · 단순지방질: 왁스류 (Waxes) · p.40] ①에 들어갈 말은?\n\n· 단순지방질: 왁스류 (Waxes)\n▶ （①）+（②）→（③）",
+   "answer": [
+    "고급 1가 알코올"
+   ],
+   "explanation": "정답: 고급 1가 알코올\n\n노트 문장:\n「고급 1가 알코올」+「고급 지방산」→「에스테르화」\n\n근거: 강의노트 p.40 (교수님 빈칸)"
+  },
+  {
+   "id": 25,
+   "question": "[지방질 · 단순지방질: 왁스류 (Waxes) · p.40] ②에 들어갈 말은?\n\n· 단순지방질: 왁스류 (Waxes)\n▶ （①）+（②）→（③）",
+   "answer": [
+    "고급 지방산"
+   ],
+   "explanation": "정답: 고급 지방산\n\n노트 문장:\n「고급 1가 알코올」+「고급 지방산」→「에스테르화」\n\n근거: 강의노트 p.40 (교수님 빈칸)"
+  },
+  {
+   "id": 26,
+   "question": "[지방질 · 단순지방질: 왁스류 (Waxes) · p.40] ③에 들어갈 말은?\n\n· 단순지방질: 왁스류 (Waxes)\n▶ （①）+（②）→（③）",
+   "answer": [
+    "에스테르화"
+   ],
+   "explanation": "정답: 에스테르화\n\n노트 문장:\n「고급 1가 알코올」+「고급 지방산」→「에스테르화」\n\n근거: 강의노트 p.40 (교수님 빈칸)"
+  },
+  {
+   "id": 27,
+   "question": "[지방질 · p.40] ( ? )에 들어갈 말은?\n\n▶ 복합지방질:（ ? ）\n   · 동, 식물 및 미생물의 세포막이나 미토콘드리아 막의 중요성분\n   · 뇌, 심장, 신장, 난황 등에 존재, 콩에 많이 함유",
+   "answer": [
+    "인지방질"
+   ],
+   "explanation": "정답: 인지방질\n\n노트 문장:\n복합지방질:「인지방질」\n\n근거: 강의노트 p.40 (교수님 빈칸)"
+  },
+  {
+   "id": 28,
+   "question": "[지방질 · 복합지방질:（　　） · p.40] ( ? )에 들어갈 말은?\n\n▶ (1)（ ? ）(Glycerophospholipid)\n   · 레시틴 (Lecithin)\n   · Phosphatidyl choline\n   · 동물의 뇌, 신경계, 간장, 심장, 난황 및 두류",
+   "answer": [
+    "글리세로인지방질"
+   ],
+   "explanation": "정답: 글리세로인지방질\n\n노트 문장:\n(1)「글리세로인지방질」(Glycerophospholipid)\n\n근거: 강의노트 p.40 (교수님 빈칸)"
+  }
+ ]
+}

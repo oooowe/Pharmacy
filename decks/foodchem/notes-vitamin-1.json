@@ -1,0 +1,190 @@
+{
+ "deckId": "foodchem-notes-vitamin-1",
+ "subject": "식품화학",
+ "title": "B · 노트 빈칸 비타민 1 (p.49–50)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[비타민 · 프로비타민 (Provitamin) · p.49] ①에 들어갈 말은?\n\n· 프로비타민 (Provitamin)\n▶ Provitamin A（①）→ Vitamin A（②）",
+   "answer": [
+    "(carotenoid)",
+    "carotenoid"
+   ],
+   "explanation": "정답: (carotenoid)\n\n노트 문장:\nProvitamin A「(carotenoid)」→ Vitamin A「(retinol)」\n\n근거: 강의노트 p.49 (교수님 빈칸)"
+  },
+  {
+   "id": 2,
+   "question": "[비타민 · 프로비타민 (Provitamin) · p.49] ②에 들어갈 말은?\n\n· 프로비타민 (Provitamin)\n▶ Provitamin A（①）→ Vitamin A（②）",
+   "answer": [
+    "(retinol)",
+    "retinol"
+   ],
+   "explanation": "정답: (retinol)\n\n노트 문장:\nProvitamin A「(carotenoid)」→ Vitamin A「(retinol)」\n\n근거: 강의노트 p.49 (교수님 빈칸)"
+  },
+  {
+   "id": 3,
+   "question": "[비타민 · 프로비타민 (Provitamin) · p.49] ①에 들어갈 말은?\n\n· 프로비타민 (Provitamin)\n▶ Provitamin D₂（①）→ Vitamin D₂（②）",
+   "answer": [
+    "(ergosterol)",
+    "ergosterol"
+   ],
+   "explanation": "정답: (ergosterol)\n\n노트 문장:\nProvitamin D₂「(ergosterol)」→ Vitamin D₂「(ergocalciferol)」\n\n근거: 강의노트 p.49 (교수님 빈칸)"
+  },
+  {
+   "id": 4,
+   "question": "[비타민 · 프로비타민 (Provitamin) · p.49] ②에 들어갈 말은?\n\n· 프로비타민 (Provitamin)\n▶ Provitamin D₂（①）→ Vitamin D₂（②）",
+   "answer": [
+    "(ergocalciferol)",
+    "ergocalciferol"
+   ],
+   "explanation": "정답: (ergocalciferol)\n\n노트 문장:\nProvitamin D₂「(ergosterol)」→ Vitamin D₂「(ergocalciferol)」\n\n근거: 강의노트 p.49 (교수님 빈칸)"
+  },
+  {
+   "id": 5,
+   "question": "[비타민 · 프로비타민 (Provitamin) · p.49] ①에 들어갈 말은?\n\n· 프로비타민 (Provitamin)\n▶ Provitamin D₃（①）→ Vitamin D₃（②）",
+   "answer": [
+    "(cholesterol)",
+    "cholesterol"
+   ],
+   "explanation": "정답: (cholesterol)\n\n노트 문장:\nProvitamin D₃「(cholesterol)」→ Vitamin D₃「(cholecalciferol)」\n\n근거: 강의노트 p.49 (교수님 빈칸)"
+  },
+  {
+   "id": 6,
+   "question": "[비타민 · 프로비타민 (Provitamin) · p.49] ②에 들어갈 말은?\n\n· 프로비타민 (Provitamin)\n▶ Provitamin D₃（①）→ Vitamin D₃（②）",
+   "answer": [
+    "(cholecalciferol)",
+    "cholecalciferol"
+   ],
+   "explanation": "정답: (cholecalciferol)\n\n노트 문장:\nProvitamin D₃「(cholesterol)」→ Vitamin D₃「(cholecalciferol)」\n\n근거: 강의노트 p.49 (교수님 빈칸)"
+  },
+  {
+   "id": 7,
+   "question": "[비타민 · 프로비타민 (Provitamin) · p.49] ①에 들어갈 말은?\n\n· 프로비타민 (Provitamin)\n▶ （①）→（②）",
+   "answer": [
+    "Tryptophan"
+   ],
+   "explanation": "정답: Tryptophan\n\n노트 문장:\n「Tryptophan」→「Niacin」\n\n근거: 강의노트 p.49 (교수님 빈칸)"
+  },
+  {
+   "id": 8,
+   "question": "[비타민 · 프로비타민 (Provitamin) · p.49] ②에 들어갈 말은?\n\n· 프로비타민 (Provitamin)\n▶ （①）→（②）",
+   "answer": [
+    "Niacin"
+   ],
+   "explanation": "정답: Niacin\n\n노트 문장:\n「Tryptophan」→「Niacin」\n\n근거: 강의노트 p.49 (교수님 빈칸)"
+  },
+  {
+   "id": 9,
+   "question": "[비타민 · 비타민의 분류 · p.49] ( ? )에 들어갈 말은?\n\n· 비타민의 분류\n▶ 비타민의（ ? ）에 따라 지용성 비타민 vs. 수용성 비타민으로 분류",
+   "answer": [
+    "용해도"
+   ],
+   "explanation": "정답: 용해도\n\n노트 문장:\n비타민의「용해도」에 따라 지용성 비타민 vs. 수용성 비타민으로 분류\n\n근거: 강의노트 p.49 (교수님 빈칸)"
+  },
+  {
+   "id": 10,
+   "question": "[비타민 · 비타민 A · p.49] ①에 들어갈 말은?\n\n· : 비타민 A₁ (레티놀, retinol), 비타민 A₂ (3-dehydroretinol)\n▶ （①）과（②）로 구성",
+   "answer": [
+    "β-ionone"
+   ],
+   "explanation": "정답: β-ionone\n\n노트 문장:\n「β-ionone」과「isoprenoids」로 구성\n\n근거: 강의노트 p.49 (교수님 빈칸)"
+  },
+  {
+   "id": 11,
+   "question": "[비타민 · 비타민 A · p.49] ②에 들어갈 말은?\n\n· : 비타민 A₁ (레티놀, retinol), 비타민 A₂ (3-dehydroretinol)\n▶ （①）과（②）로 구성",
+   "answer": [
+    "isoprenoids"
+   ],
+   "explanation": "정답: isoprenoids\n\n노트 문장:\n「β-ionone」과「isoprenoids」로 구성\n\n근거: 강의노트 p.49 (교수님 빈칸)"
+  },
+  {
+   "id": 12,
+   "question": "[비타민 · 비타민 A · p.49] ①에 들어갈 말은?\n\n· : 비타민 A₁ (레티놀, retinol), 비타민 A₂ (3-dehydroretinol)\n▶ 동물성 식품:（①）, 식물성 식품:（②）",
+   "answer": [
+    "retinoids"
+   ],
+   "explanation": "정답: retinoids\n\n노트 문장:\n동물성 식품:「retinoids」, 식물성 식품:「carotenoids」\n\n근거: 강의노트 p.49 (교수님 빈칸)"
+  },
+  {
+   "id": 13,
+   "question": "[비타민 · 비타민 A · p.49] ②에 들어갈 말은?\n\n· : 비타민 A₁ (레티놀, retinol), 비타민 A₂ (3-dehydroretinol)\n▶ 동물성 식품:（①）, 식물성 식품:（②）",
+   "answer": [
+    "carotenoids"
+   ],
+   "explanation": "정답: carotenoids\n\n노트 문장:\n동물성 식품:「retinoids」, 식물성 식품:「carotenoids」\n\n근거: 강의노트 p.49 (교수님 빈칸)"
+  },
+  {
+   "id": 14,
+   "question": "[비타민 · 비타민 A · p.50] ( ? )에 들어갈 말은?\n\n· 2) 프로비타민 A\n▶ α-carotene,（ ? ）, γ-carotene, β-cryptoxanthin",
+   "answer": [
+    "β-carotene"
+   ],
+   "explanation": "정답: β-carotene\n\n노트 문장:\nα-carotene,「β-carotene」, γ-carotene, β-cryptoxanthin\n\n근거: 강의노트 p.50 (교수님 빈칸)"
+  },
+  {
+   "id": 15,
+   "question": "[비타민 · = 12 μg b-carotene from foods · p.50] ( ? )에 들어갈 말은?\n\n· 5) 안정성\n▶ （ ? ）에는 비교적 안정",
+   "answer": [
+    "열"
+   ],
+   "explanation": "정답: 열\n\n노트 문장:\n「열」에는 비교적 안정\n\n근거: 강의노트 p.50 (교수님 빈칸)"
+  },
+  {
+   "id": 16,
+   "question": "[비타민 · = 12 μg b-carotene from foods · p.50] ①에 들어갈 말은?\n\n· 5) 안정성\n▶ 가공, 저장 중에（①）이나（②）에 의해 산화",
+   "answer": [
+    "빛"
+   ],
+   "explanation": "정답: 빛\n\n노트 문장:\n가공, 저장 중에「빛」이나「산소」에 의해 산화\n\n근거: 강의노트 p.50 (교수님 빈칸)"
+  },
+  {
+   "id": 17,
+   "question": "[비타민 · = 12 μg b-carotene from foods · p.50] ②에 들어갈 말은?\n\n· 5) 안정성\n▶ 가공, 저장 중에（①）이나（②）에 의해 산화",
+   "answer": [
+    "산소"
+   ],
+   "explanation": "정답: 산소\n\n노트 문장:\n가공, 저장 중에「빛」이나「산소」에 의해 산화\n\n근거: 강의노트 p.50 (교수님 빈칸)"
+  },
+  {
+   "id": 18,
+   "question": "[비타민 · 비타민 D · p.50] ( ? )에 들어갈 말은?\n\n· 1) 화학 구조 및 특성\n▶ （ ? ）의 전구체: erogosterol",
+   "answer": [
+    "Vitamin D₂ (ergocalciferol)",
+    "Vitamin D₂",
+    "ergocalciferol",
+    "Vitamin D₂ergocalciferol"
+   ],
+   "explanation": "정답: Vitamin D₂ (ergocalciferol)\n\n노트 문장:\n「Vitamin D₂ (ergocalciferol)」의 전구체: erogosterol\n\n근거: 강의노트 p.50 (교수님 빈칸)"
+  },
+  {
+   "id": 19,
+   "question": "[비타민 · 비타민 D · p.50] ( ? )에 들어갈 말은?\n\n· 1) 화학 구조 및 특성\n· （　　）의 전구체: erogosterol\n▶ （ ? ）의 전구체: 7-dehydrocholesterol",
+   "answer": [
+    "Vitamin D₃ (cholecalciferol)",
+    "Vitamin D₃",
+    "cholecalciferol",
+    "Vitamin D₃cholecalciferol"
+   ],
+   "explanation": "정답: Vitamin D₃ (cholecalciferol)\n\n노트 문장:\n「Vitamin D₃ (cholecalciferol)」의 전구체: 7-dehydrocholesterol\n\n근거: 강의노트 p.50 (교수님 빈칸)"
+  },
+  {
+   "id": 20,
+   "question": "[비타민 · 비타민 D · p.50] ( ? )에 들어갈 말은?\n\n· 1) 화학 구조 및 특성\n▶ 전구체에（ ? ）을 조사하면 비타민 D로 전환됨",
+   "answer": [
+    "자외선"
+   ],
+   "explanation": "정답: 자외선\n\n노트 문장:\n전구체에「자외선」을 조사하면 비타민 D로 전환됨\n\n근거: 강의노트 p.50 (교수님 빈칸)"
+  },
+  {
+   "id": 21,
+   "question": "[비타민 · 비타민 D · p.50] ( ? )에 들어갈 말은?\n\n· 2) 생리적 기능\n▶ 칼시페롤:（ ? ）와 관계",
+   "answer": [
+    "석회화 (calcification)",
+    "석회화",
+    "calcification",
+    "석회화calcification"
+   ],
+   "explanation": "정답: 석회화 (calcification)\n\n노트 문장:\n칼시페롤:「석회화 (calcification)」와 관계\n\n근거: 강의노트 p.50 (교수님 빈칸)"
+  }
+ ]
+}

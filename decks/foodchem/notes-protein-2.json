@@ -1,0 +1,216 @@
+{
+ "deckId": "foodchem-notes-protein-2",
+ "subject": "식품화학",
+ "title": "B · 노트 빈칸 단백질 2 (p.29–31)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[단백질 · 단백질의 성질 · p.29] ①에 들어갈 말은?\n\n· (5) 전기영동\n▶ 용액 중의 단백질은 등전점보다 산성 쪽에서는（①）으로, 알칼리성에서는（②）으로 하전됨",
+   "answer": [
+    "양(+)",
+    "양",
+    "양+"
+   ],
+   "explanation": "정답: 양(+)\n\n노트 문장:\n용액 중의 단백질은 등전점보다 산성 쪽에서는「양(+)」으로, 알칼리성에서는「음(-)」으로 하전됨\n\n근거: 강의노트 p.29 (교수님 빈칸)"
+  },
+  {
+   "id": 2,
+   "question": "[단백질 · 단백질의 성질 · p.29] ②에 들어갈 말은?\n\n· (5) 전기영동\n▶ 용액 중의 단백질은 등전점보다 산성 쪽에서는（①）으로, 알칼리성에서는（②）으로 하전됨",
+   "answer": [
+    "음(-)",
+    "음",
+    "-",
+    "음-"
+   ],
+   "explanation": "정답: 음(-)\n\n노트 문장:\n용액 중의 단백질은 등전점보다 산성 쪽에서는「양(+)」으로, 알칼리성에서는「음(-)」으로 하전됨\n\n근거: 강의노트 p.29 (교수님 빈칸)"
+  },
+  {
+   "id": 3,
+   "question": "[단백질 · 단백질의 성질 · p.29] ①에 들어갈 말은?\n\n▶ → 각각（①）과（②）으로 이동, 등전점에서는 이동x",
+   "answer": [
+    "음극"
+   ],
+   "explanation": "정답: 음극\n\n노트 문장:\n→ 각각「음극」과「양극」으로 이동, 등전점에서는 이동x\n\n근거: 강의노트 p.29 (교수님 빈칸)"
+  },
+  {
+   "id": 4,
+   "question": "[단백질 · 단백질의 성질 · p.29] ②에 들어갈 말은?\n\n▶ → 각각（①）과（②）으로 이동, 등전점에서는 이동x",
+   "answer": [
+    "양극"
+   ],
+   "explanation": "정답: 양극\n\n노트 문장:\n→ 각각「음극」과「양극」으로 이동, 등전점에서는 이동x\n\n근거: 강의노트 p.29 (교수님 빈칸)"
+  },
+  {
+   "id": 5,
+   "question": "[단백질 · → 각각（　　）과（　　）으로 이동, 등전점에서는 이동x · p.29] ( ? )에 들어갈 말은?\n\n▶ →（ ? ）(electrophoresis)\n   · 전기영동 이동정도는 전하의 대소, 분자의 크기, 모양, 수화 등에 관계\n   · 단백질의 등전점 측정, 단백질 분리, 정제, 순도 검정에 이용\n   · (6) 염 형성",
+   "answer": [
+    "전기영동"
+   ],
+   "explanation": "정답: 전기영동\n\n노트 문장:\n→「전기영동」(electrophoresis)\n\n근거: 강의노트 p.29 (교수님 빈칸)"
+  },
+  {
+   "id": 6,
+   "question": "[단백질 · →（　　）(electrophoresis) · p.30] ( ? )에 들어갈 말은?\n\n· (8) 단백질의 정색 반응\n▶ 뷰렛 (Biuret)（ ? ）단백질, polypeptides",
+   "answer": [
+    "적자색"
+   ],
+   "explanation": "정답: 적자색\n\n노트 문장:\n뷰렛 (Biuret)「적자색」단백질, polypeptides\n\n근거: 강의노트 p.30 (교수님 빈칸)"
+  },
+  {
+   "id": 7,
+   "question": "[단백질 · →（　　）(electrophoresis) · p.30] ( ? )에 들어갈 말은?\n\n· (8) 단백질의 정색 반응\n· 닌히드린 단백질용액 + 1% 닌히드린시약 α-아미노산(펩티드, 단백\n▶ （ ? ）",
+   "answer": [
+    "적자색"
+   ],
+   "explanation": "정답: 적자색\n\n노트 문장:\n「적자색」\n\n근거: 강의노트 p.30 (교수님 빈칸)"
+  },
+  {
+   "id": 8,
+   "question": "[단백질 · 단백질의 분류 · p.31] ( ? )에 들어갈 말은?\n\n· 단백질의 분류\n▶ （ ? ）에 따라\n   · 단순 단백질\n   · 복합 단백질\n   · 유도 단백질",
+   "answer": [
+    "이화학적 성질"
+   ],
+   "explanation": "정답: 이화학적 성질\n\n노트 문장:\n「이화학적 성질」에 따라\n\n근거: 강의노트 p.31 (교수님 빈칸)"
+  },
+  {
+   "id": 9,
+   "question": "[단백질 · 단백질의 분류 · p.31] ( ? )에 들어갈 말은?\n\n· 단백질의 분류\n▶ （ ? ）에 따라\n   · 섬유상 단백질\n   · 구상 단백질",
+   "answer": [
+    "구조"
+   ],
+   "explanation": "정답: 구조\n\n노트 문장:\n「구조」에 따라\n\n근거: 강의노트 p.31 (교수님 빈칸)"
+  },
+  {
+   "id": 10,
+   "question": "[단백질 · 단백질의 분류 · p.31] ( ? )에 들어갈 말은?\n\n· 단백질의 분류\n▶ （ ? ）에 따라\n   · 식물성 단백질\n   · 동물성 단백질",
+   "answer": [
+    "출처"
+   ],
+   "explanation": "정답: 출처\n\n노트 문장:\n「출처」에 따라\n\n근거: 강의노트 p.31 (교수님 빈칸)"
+  },
+  {
+   "id": 11,
+   "question": "[단백질 · 단순단백질: 아미노산으로만 구성 · p.31] ( ? )에 들어갈 말은?\n\n▶ (1)（ ? ）\n   · 물, 염류용액, 묽은 산/알칼리에 잘 녹음\n   · 가열에 의해 응고, 포화 황산암모늄 ((NH )) SO 에 침전\n   · 동물성:（　　）(난백),（　　）(우유),（　　）(혈청),（　　）(근육)",
+   "answer": [
+    "알부민 (albumin)",
+    "알부민",
+    "albumin",
+    "알부민albumin"
+   ],
+   "explanation": "정답: 알부민 (albumin)\n\n노트 문장:\n(1)「알부민 (albumin)」\n\n근거: 강의노트 p.31 (교수님 빈칸)"
+  },
+  {
+   "id": 12,
+   "question": "[단백질 · 단순단백질: 아미노산으로만 구성 · p.31] ①에 들어갈 말은?\n\n· (1)（　　）\n▶ 동물성:（①）(난백),（②）(우유),（③）(혈청),（④）(근육)",
+   "answer": [
+    "ovalbumin"
+   ],
+   "explanation": "정답: ovalbumin\n\n노트 문장:\n동물성:「ovalbumin」(난백),「lactalbumin」(우유),「serumalbumin」(혈청),「myogen」(근육)\n\n근거: 강의노트 p.31 (교수님 빈칸)"
+  },
+  {
+   "id": 13,
+   "question": "[단백질 · 단순단백질: 아미노산으로만 구성 · p.31] ②에 들어갈 말은?\n\n· (1)（　　）\n▶ 동물성:（①）(난백),（②）(우유),（③）(혈청),（④）(근육)",
+   "answer": [
+    "lactalbumin"
+   ],
+   "explanation": "정답: lactalbumin\n\n노트 문장:\n동물성:「ovalbumin」(난백),「lactalbumin」(우유),「serumalbumin」(혈청),「myogen」(근육)\n\n근거: 강의노트 p.31 (교수님 빈칸)"
+  },
+  {
+   "id": 14,
+   "question": "[단백질 · 단순단백질: 아미노산으로만 구성 · p.31] ③에 들어갈 말은?\n\n· (1)（　　）\n▶ 동물성:（①）(난백),（②）(우유),（③）(혈청),（④）(근육)",
+   "answer": [
+    "serumalbumin"
+   ],
+   "explanation": "정답: serumalbumin\n\n노트 문장:\n동물성:「ovalbumin」(난백),「lactalbumin」(우유),「serumalbumin」(혈청),「myogen」(근육)\n\n근거: 강의노트 p.31 (교수님 빈칸)"
+  },
+  {
+   "id": 15,
+   "question": "[단백질 · 단순단백질: 아미노산으로만 구성 · p.31] ④에 들어갈 말은?\n\n· (1)（　　）\n▶ 동물성:（①）(난백),（②）(우유),（③）(혈청),（④）(근육)",
+   "answer": [
+    "myogen"
+   ],
+   "explanation": "정답: myogen\n\n노트 문장:\n동물성:「ovalbumin」(난백),「lactalbumin」(우유),「serumalbumin」(혈청),「myogen」(근육)\n\n근거: 강의노트 p.31 (교수님 빈칸)"
+  },
+  {
+   "id": 16,
+   "question": "[단백질 · 단순단백질: 아미노산으로만 구성 · p.31] ( ? )에 들어갈 말은?\n\n▶ (2)（ ? ）\n   · （　　）에 잘 녹지 않음, 염류용액, 묽은 산/알칼리에 녹음\n   · 가열에 응고, 반포화 황산암모늄 ((NH )) SO 에 침전\n   · 알부민과 공존하는 경우가 많음",
+   "answer": [
+    "글로블린 (globulin)",
+    "글로블린",
+    "globulin",
+    "글로블린globulin"
+   ],
+   "explanation": "정답: 글로블린 (globulin)\n\n노트 문장:\n(2)「글로블린 (globulin)」\n\n근거: 강의노트 p.31 (교수님 빈칸)"
+  },
+  {
+   "id": 17,
+   "question": "[단백질 · 단순단백질: 아미노산으로만 구성 · p.31] ( ? )에 들어갈 말은?\n\n· (2)（　　）\n▶ （ ? ）에 잘 녹지 않음, 염류용액, 묽은 산/알칼리에 녹음",
+   "answer": [
+    "물"
+   ],
+   "explanation": "정답: 물\n\n노트 문장:\n「물」에 잘 녹지 않음, 염류용액, 묽은 산/알칼리에 녹음\n\n근거: 강의노트 p.31 (교수님 빈칸)"
+  },
+  {
+   "id": 18,
+   "question": "[단백질 · 단순단백질: 아미노산으로만 구성 · p.31] ①에 들어갈 말은?\n\n· (2)（　　）\n▶ 동물성:（①）(난백), livetin (난황),（②）(우유),（③）(혈청),（④）",
+   "answer": [
+    "ovoglubulin"
+   ],
+   "explanation": "정답: ovoglubulin\n\n노트 문장:\n동물성:「ovoglubulin」(난백), livetin (난황),「lactoglobulin」(우유),「serumglobulin」(혈청),「myosin」\n\n근거: 강의노트 p.31 (교수님 빈칸)"
+  },
+  {
+   "id": 19,
+   "question": "[단백질 · 단순단백질: 아미노산으로만 구성 · p.31] ②에 들어갈 말은?\n\n· (2)（　　）\n▶ 동물성:（①）(난백), livetin (난황),（②）(우유),（③）(혈청),（④）",
+   "answer": [
+    "lactoglobulin"
+   ],
+   "explanation": "정답: lactoglobulin\n\n노트 문장:\n동물성:「ovoglubulin」(난백), livetin (난황),「lactoglobulin」(우유),「serumglobulin」(혈청),「myosin」\n\n근거: 강의노트 p.31 (교수님 빈칸)"
+  },
+  {
+   "id": 20,
+   "question": "[단백질 · 단순단백질: 아미노산으로만 구성 · p.31] ③에 들어갈 말은?\n\n· (2)（　　）\n▶ 동물성:（①）(난백), livetin (난황),（②）(우유),（③）(혈청),（④）",
+   "answer": [
+    "serumglobulin"
+   ],
+   "explanation": "정답: serumglobulin\n\n노트 문장:\n동물성:「ovoglubulin」(난백), livetin (난황),「lactoglobulin」(우유),「serumglobulin」(혈청),「myosin」\n\n근거: 강의노트 p.31 (교수님 빈칸)"
+  },
+  {
+   "id": 21,
+   "question": "[단백질 · 단순단백질: 아미노산으로만 구성 · p.31] ④에 들어갈 말은?\n\n· (2)（　　）\n▶ 동물성:（①）(난백), livetin (난황),（②）(우유),（③）(혈청),（④）",
+   "answer": [
+    "myosin"
+   ],
+   "explanation": "정답: myosin\n\n노트 문장:\n동물성:「ovoglubulin」(난백), livetin (난황),「lactoglobulin」(우유),「serumglobulin」(혈청),「myosin」\n\n근거: 강의노트 p.31 (교수님 빈칸)"
+  },
+  {
+   "id": 22,
+   "question": "[단백질 · 단순단백질: 아미노산으로만 구성 · p.31] ( ? )에 들어갈 말은?\n\n· (2)（　　）\n▶ 식물성:（ ? ）(대두), legumin (완두), arachin (땅콩), edestin (대마), tuberin (감자), maysin",
+   "answer": [
+    "glycinin"
+   ],
+   "explanation": "정답: glycinin\n\n노트 문장:\n식물성:「glycinin」(대두), legumin (완두), arachin (땅콩), edestin (대마), tuberin (감자), maysin\n\n근거: 강의노트 p.31 (교수님 빈칸)"
+  },
+  {
+   "id": 23,
+   "question": "[단백질 · 단순단백질: 아미노산으로만 구성 · p.31] ( ? )에 들어갈 말은?\n\n▶ (3)（ ? ）\n   · 물, 염류용액에 잘 녹지 않음\n   · 묽은 산/알칼리에 잘 녹음, 가열에 의해 응고되지 않음\n   · 주 아미노산: glycine, glutamic acid",
+   "answer": [
+    "글루테린 (glutelin)",
+    "글루테린",
+    "glutelin",
+    "글루테린glutelin"
+   ],
+   "explanation": "정답: 글루테린 (glutelin)\n\n노트 문장:\n(3)「글루테린 (glutelin)」\n\n근거: 강의노트 p.31 (교수님 빈칸)"
+  },
+  {
+   "id": 24,
+   "question": "[단백질 · 단순단백질: 아미노산으로만 구성 · p.31] ( ? )에 들어갈 말은?\n\n▶ (4)（ ? ）\n   · 글루테린과 용해성이 비슷\n   · 70~80% 알코올에 녹음 (글루테린 알코올에 불용성)\n   · 주 아미노산: proline, glutamic acid",
+   "answer": [
+    "프롤라민 (Prolimine)",
+    "프롤라민",
+    "Prolimine",
+    "프롤라민Prolimine"
+   ],
+   "explanation": "정답: 프롤라민 (Prolimine)\n\n노트 문장:\n(4)「프롤라민 (Prolimine)」\n\n근거: 강의노트 p.31 (교수님 빈칸)"
+  }
+ ]
+}
