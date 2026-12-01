@@ -18,25 +18,28 @@
    "id": 2,
    "question": "[지방질 · 유지의 산패 · p.45] ( ? )에 들어갈 말은?\n\n· 유지의 산패\n· 산패 (rancidity): 유지의 품질 저하 현상\n▶ （ ? ）산패 (oxidative rancidity)\n   · 비효소적산화형 산패 (non-enzymatic)\n   · 효소적산화형 산패 (enzymatic)",
    "answer": [
-    "산화형"
+    "산화형",
+    "산화"
    ],
-   "explanation": "정답: 산화형\n\n노트 원문 (빈칸 채움):\n· 유지의 산패\n· 산패 (rancidity): 유지의 품질 저하 현상\n▶ 「산화형」산패 (oxidative rancidity)\n   · 비효소적산화형 산패 (non-enzymatic)\n   · 효소적산화형 산패 (enzymatic)\n\n근거: 강의노트 p.45 (교수님 빈칸)"
+   "explanation": "정답: 산화형\n인정하는 답: 산화형 / 산화\n\n노트 원문 (빈칸 채움):\n· 유지의 산패\n· 산패 (rancidity): 유지의 품질 저하 현상\n▶ 「산화형」산패 (oxidative rancidity)\n   · 비효소적산화형 산패 (non-enzymatic)\n   · 효소적산화형 산패 (enzymatic)\n\n근거: 강의노트 p.45 (교수님 빈칸)"
   },
   {
    "id": 3,
    "question": "[지방질 · 유지의 산패 · p.45] ( ? )에 들어갈 말은?\n\n· 산패 (rancidity): 유지의 품질 저하 현상\n· 산화형산패 (oxidative rancidity)\n▶ （ ? ）산화형 산패 (non-enzymatic)",
    "answer": [
-    "비효소적"
+    "비효소적",
+    "비효소"
    ],
-   "explanation": "정답: 비효소적\n\n노트 원문 (빈칸 채움):\n· 산패 (rancidity): 유지의 품질 저하 현상\n· 산화형산패 (oxidative rancidity)\n▶ 「비효소적」산화형 산패 (non-enzymatic)\n\n근거: 강의노트 p.45 (교수님 빈칸)"
+   "explanation": "정답: 비효소적\n인정하는 답: 비효소적 / 비효소\n\n노트 원문 (빈칸 채움):\n· 산패 (rancidity): 유지의 품질 저하 현상\n· 산화형산패 (oxidative rancidity)\n▶ 「비효소적」산화형 산패 (non-enzymatic)\n\n근거: 강의노트 p.45 (교수님 빈칸)"
   },
   {
    "id": 4,
    "question": "[지방질 · 유지의 산패 · p.45] ( ? )에 들어갈 말은?\n\n· 산패 (rancidity): 유지의 품질 저하 현상\n· 산화형산패 (oxidative rancidity)\n▶ （ ? ）산화형 산패 (enzymatic)",
    "answer": [
-    "효소적"
+    "효소적",
+    "효소"
    ],
-   "explanation": "정답: 효소적\n\n노트 원문 (빈칸 채움):\n· 산패 (rancidity): 유지의 품질 저하 현상\n· 산화형산패 (oxidative rancidity)\n▶ 「효소적」산화형 산패 (enzymatic)\n\n근거: 강의노트 p.45 (교수님 빈칸)"
+   "explanation": "정답: 효소적\n인정하는 답: 효소적 / 효소\n\n노트 원문 (빈칸 채움):\n· 산패 (rancidity): 유지의 품질 저하 현상\n· 산화형산패 (oxidative rancidity)\n▶ 「효소적」산화형 산패 (enzymatic)\n\n근거: 강의노트 p.45 (교수님 빈칸)"
   },
   {
    "id": 5,
@@ -53,9 +56,14 @@
    "id": 6,
    "question": "[지방질 · 산화형 산패 (oxidative) · p.45] ( ? )에 들어갈 말은?\n\n· 산화형 산패 (oxidative)\n· 비효소적 산화형 산패:자동산화 (Autoxidation)\n▶ （ ? ）의 3단계로 진행",
    "answer": [
-    "개요, 전파, 종결"
+    "개요, 전파, 종결",
+    "개요, 종결, 전파",
+    "전파, 개요, 종결",
+    "전파, 종결, 개요",
+    "종결, 개요, 전파",
+    "종결, 전파, 개요"
    ],
-   "explanation": "정답: 개요, 전파, 종결\n\n노트 원문 (빈칸 채움):\n· 산화형 산패 (oxidative)\n· 비효소적 산화형 산패:자동산화 (Autoxidation)\n▶ 「개요, 전파, 종결」의 3단계로 진행\n\n근거: 강의노트 p.45 (교수님 빈칸)"
+   "explanation": "정답: 개요, 전파, 종결\n인정하는 답: 개요, 전파, 종결 / 개요, 종결, 전파 / 전파, 개요, 종결 / 전파, 종결, 개요 / 종결, 개요, 전파 / 종결, 전파, 개요\n\n노트 원문 (빈칸 채움):\n· 산화형 산패 (oxidative)\n· 비효소적 산화형 산패:자동산화 (Autoxidation)\n▶ 「개요, 전파, 종결」의 3단계로 진행\n\n근거: 강의노트 p.45 (교수님 빈칸)"
   },
   {
    "id": 7,
@@ -72,9 +80,12 @@
     "과산화물 (peroxide, 초기 생성물)",
     "과산화물",
     "peroxide, 초기 생성물",
-    "과산화물peroxide, 초기 생성물"
+    "과산화물peroxide, 초기 생성물",
+    "초기 생성물), 과산화물 (peroxide",
+    "초기 생성물, peroxide",
+    "초기 생성물, 과산화물peroxide"
    ],
-   "explanation": "정답: 과산화물 (peroxide, 초기 생성물)\n인정하는 답: 과산화물 (peroxide, 초기 생성물) / 과산화물 / peroxide, 초기 생성물\n\n노트 원문 (빈칸 채움):\n· 산화형 산패 (oxidative)\n· 자동산화\n▶ 유지 산화 →「과산화물 (peroxide, 초기 생성물)」축적\n   · → 과산화물 분해 또는 중합\n   · → 저분자의 알데히드류, 케톤류 (나쁜 맛, 냄새) 또는 중합물 형성\n\n근거: 강의노트 p.45 (교수님 빈칸)"
+   "explanation": "정답: 과산화물 (peroxide, 초기 생성물)\n인정하는 답: 과산화물 (peroxide, 초기 생성물) / 과산화물 / peroxide, 초기 생성물 / 초기 생성물), 과산화물 (peroxide / 초기 생성물, peroxide\n\n노트 원문 (빈칸 채움):\n· 산화형 산패 (oxidative)\n· 자동산화\n▶ 유지 산화 →「과산화물 (peroxide, 초기 생성물)」축적\n   · → 과산화물 분해 또는 중합\n   · → 저분자의 알데히드류, 케톤류 (나쁜 맛, 냄새) 또는 중합물 형성\n\n근거: 강의노트 p.45 (교수님 빈칸)"
   },
   {
    "id": 9,

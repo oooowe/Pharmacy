@@ -15,9 +15,32 @@
    "id": 2,
    "question": "[무기질 · 비타민 C · p.56] ( ? )에 들어갈 말은?\n\n· 무기질의 정의\n▶ （ ? ）을 제외한 나머지 원소",
    "answer": [
-    "C, H, O, N"
+    "C, H, O, N",
+    "C, H, N, O",
+    "C, O, H, N",
+    "C, O, N, H",
+    "C, N, H, O",
+    "C, N, O, H",
+    "H, C, O, N",
+    "H, C, N, O",
+    "H, O, C, N",
+    "H, O, N, C",
+    "H, N, C, O",
+    "H, N, O, C",
+    "O, C, H, N",
+    "O, C, N, H",
+    "O, H, C, N",
+    "O, H, N, C",
+    "O, N, C, H",
+    "O, N, H, C",
+    "N, C, H, O",
+    "N, C, O, H",
+    "N, H, C, O",
+    "N, H, O, C",
+    "N, O, C, H",
+    "N, O, H, C"
    ],
-   "explanation": "정답: C, H, O, N\n\n노트 원문 (빈칸 채움):\n· 무기질의 정의\n▶ 「C, H, O, N」을 제외한 나머지 원소\n\n근거: 강의노트 p.56 (교수님 빈칸)"
+   "explanation": "정답: C, H, O, N\n인정하는 답: C, H, O, N / C, H, N, O / C, O, H, N / C, O, N, H / C, N, H, O / C, N, O, H / H, C, O, N / H, C, N, O 등\n\n노트 원문 (빈칸 채움):\n· 무기질의 정의\n▶ 「C, H, O, N」을 제외한 나머지 원소\n\n근거: 강의노트 p.56 (교수님 빈칸)"
   },
   {
    "id": 3,
@@ -45,9 +68,14 @@
     "Fe, I, Mn (망간), Cu, Zn, Co, F (불소), Se (셀레늄)",
     "Fe, I, Mn",
     "망간), Cu, Zn, Co, F (불소), Se (셀레늄",
-    "Fe, I, Mn망간), Cu, Zn, Co, F (불소), Se (셀레늄"
+    "Fe, I, Mn망간), Cu, Zn, Co, F (불소), Se (셀레늄",
+    "Fe, Mn, I",
+    "I, Fe, Mn",
+    "I, Mn, Fe",
+    "Mn, Fe, I",
+    "Mn, I, Fe"
    ],
-   "explanation": "정답: Fe, I, Mn (망간), Cu, Zn, Co, F (불소), Se (셀레늄)\n인정하는 답: Fe, I, Mn (망간), Cu, Zn, Co, F (불소), Se (셀레늄) / Fe, I, Mn / 망간), Cu, Zn, Co, F (불소), Se (셀레늄\n\n노트 원문 (빈칸 채움):\n· 무기질의 분류\n· 미량 무기질 (micromineral)\n▶ 「Fe, I, Mn (망간), Cu, Zn, Co, F (불소), Se (셀레늄)」등\n\n근거: 강의노트 p.56 (교수님 빈칸)"
+   "explanation": "정답: Fe, I, Mn (망간), Cu, Zn, Co, F (불소), Se (셀레늄)\n인정하는 답: Fe, I, Mn (망간), Cu, Zn, Co, F (불소), Se (셀레늄) / Fe, I, Mn / 망간), Cu, Zn, Co, F (불소), Se (셀레늄 / Fe, Mn, I / I, Fe, Mn / I, Mn, Fe / Mn, Fe, I / Mn, I, Fe\n\n노트 원문 (빈칸 채움):\n· 무기질의 분류\n· 미량 무기질 (micromineral)\n▶ 「Fe, I, Mn (망간), Cu, Zn, Co, F (불소), Se (셀레늄)」등\n\n근거: 강의노트 p.56 (교수님 빈칸)"
   },
   {
    "id": 6,
@@ -61,9 +89,12 @@
    "id": 7,
    "question": "[무기질 · 무기질의 역할 · p.56] ( ? )에 들어갈 말은?\n\n▶ (1)（ ? ）\n   · 체액에 녹아 이온형태로 존재\n   · 산 또는 알칼리 형성\n   · 양이온을 형성하는 무기질: 알칼리 생성 원소",
    "answer": [
-    "산, 알칼리 균형"
+    "산, 알칼리 균형",
+    "산, 염기 균형",
+    "알칼리 균형, 산",
+    "염기 균형, 산"
    ],
-   "explanation": "정답: 산, 알칼리 균형\n\n노트 원문 (빈칸 채움):\n▶ (1)「산, 알칼리 균형」\n   · 체액에 녹아 이온형태로 존재\n   · 산 또는 알칼리 형성\n   · 양이온을 형성하는 무기질: 알칼리 생성 원소\n\n근거: 강의노트 p.56 (교수님 빈칸)"
+   "explanation": "정답: 산, 알칼리 균형\n인정하는 답: 산, 알칼리 균형 / 산, 염기 균형 / 알칼리 균형, 산 / 염기 균형, 산\n\n노트 원문 (빈칸 채움):\n▶ (1)「산, 알칼리 균형」\n   · 체액에 녹아 이온형태로 존재\n   · 산 또는 알칼리 형성\n   · 양이온을 형성하는 무기질: 알칼리 생성 원소\n\n근거: 강의노트 p.56 (교수님 빈칸)"
   },
   {
    "id": 8,
@@ -94,9 +125,10 @@
    "question": "[무기질 · p.57] ( ? )에 들어갈 말은?\n\n▶ 칼슘 (（ ? ）)\n   · 1) 분포\n   · 인체에 가장 함량이 높은 무기질\n   · 99%는뼈와 치아에인산염(Ca₃(PO₄)₂) 또는탄산염(CaCO₃)의 형태로 존재",
    "answer": [
     "Calcium, Ca",
+    "Ca, Calcium",
     "칼슘"
    ],
-   "explanation": "정답: Calcium, Ca (칼슘)\n인정하는 답: Calcium, Ca / 칼슘\n\n노트 원문 (빈칸 채움):\n▶ 칼슘 (「Calcium, Ca」)\n   · 1) 분포\n   · 인체에 가장 함량이 높은 무기질\n   · 99%는뼈와 치아에인산염(Ca₃(PO₄)₂) 또는탄산염(CaCO₃)의 형태로 존재\n\n근거: 강의노트 p.57 (교수님 빈칸)"
+   "explanation": "정답: Calcium, Ca (칼슘)\n인정하는 답: Calcium, Ca / Ca, Calcium / 칼슘\n\n노트 원문 (빈칸 채움):\n▶ 칼슘 (「Calcium, Ca」)\n   · 1) 분포\n   · 인체에 가장 함량이 높은 무기질\n   · 99%는뼈와 치아에인산염(Ca₃(PO₄)₂) 또는탄산염(CaCO₃)의 형태로 존재\n\n근거: 강의노트 p.57 (교수님 빈칸)"
   },
   {
    "id": 12,
@@ -165,27 +197,30 @@
    "question": "[무기질 · p.58] ①에 들어갈 말은?\n\n▶ 나트륨 (（①）) & 염소 (（②）)\n   · 1) 분포\n   · Na: 인체 내에서 약 50g 함유\n   · 전해질로 체액에 이온으로 존재",
    "answer": [
     "Sodium, Na",
+    "Na, Sodium",
     "나트륨"
    ],
-   "explanation": "정답: Sodium, Na (나트륨)\n인정하는 답: Sodium, Na / 나트륨\n같은 줄 빈칸 정답: ① Sodium, Na (나트륨), ② Chlorine, Cl (염소)\n\n노트 원문 (빈칸 채움):\n▶ 나트륨 (「Sodium, Na」) & 염소 (「Chlorine, Cl」)\n   · 1) 분포\n   · Na: 인체 내에서 약 50g 함유\n   · 전해질로 체액에 이온으로 존재\n\n근거: 강의노트 p.58 (교수님 빈칸)"
+   "explanation": "정답: Sodium, Na (나트륨)\n인정하는 답: Sodium, Na / Na, Sodium / 나트륨\n같은 줄 빈칸 정답: ① Sodium, Na (나트륨), ② Chlorine, Cl (염소)\n\n노트 원문 (빈칸 채움):\n▶ 나트륨 (「Sodium, Na」) & 염소 (「Chlorine, Cl」)\n   · 1) 분포\n   · Na: 인체 내에서 약 50g 함유\n   · 전해질로 체액에 이온으로 존재\n\n근거: 강의노트 p.58 (교수님 빈칸)"
   },
   {
    "id": 20,
    "question": "[무기질 · p.58] ②에 들어갈 말은?\n\n▶ 나트륨 (（①）) & 염소 (（②）)\n   · 1) 분포\n   · Na: 인체 내에서 약 50g 함유\n   · 전해질로 체액에 이온으로 존재",
    "answer": [
     "Chlorine, Cl",
+    "Cl, Chlorine",
     "염소"
    ],
-   "explanation": "정답: Chlorine, Cl (염소)\n인정하는 답: Chlorine, Cl / 염소\n같은 줄 빈칸 정답: ① Sodium, Na (나트륨), ② Chlorine, Cl (염소)\n\n노트 원문 (빈칸 채움):\n▶ 나트륨 (「Sodium, Na」) & 염소 (「Chlorine, Cl」)\n   · 1) 분포\n   · Na: 인체 내에서 약 50g 함유\n   · 전해질로 체액에 이온으로 존재\n\n근거: 강의노트 p.58 (교수님 빈칸)"
+   "explanation": "정답: Chlorine, Cl (염소)\n인정하는 답: Chlorine, Cl / Cl, Chlorine / 염소\n같은 줄 빈칸 정답: ① Sodium, Na (나트륨), ② Chlorine, Cl (염소)\n\n노트 원문 (빈칸 채움):\n▶ 나트륨 (「Sodium, Na」) & 염소 (「Chlorine, Cl」)\n   · 1) 분포\n   · Na: 인체 내에서 약 50g 함유\n   · 전해질로 체액에 이온으로 존재\n\n근거: 강의노트 p.58 (교수님 빈칸)"
   },
   {
    "id": 21,
    "question": "[무기질 · p.58] ( ? )에 들어갈 말은?\n\n▶ 칼륨 (（ ? ）)\n   · 1) 분포\n   · 인체 내에 약 100g 함유\n   · 97%가 세포내액에서 염화물 (KCl), 인산염 (K HPO ), 탄산염 (K CO , KHCO )의 형태로 존",
    "answer": [
     "Potassium, K",
+    "K, Potassium",
     "칼륨"
    ],
-   "explanation": "정답: Potassium, K (칼륨)\n인정하는 답: Potassium, K / 칼륨\n\n노트 원문 (빈칸 채움):\n▶ 칼륨 (「Potassium, K」)\n   · 1) 분포\n   · 인체 내에 약 100g 함유\n   · 97%가 세포내액에서 염화물 (KCl), 인산염 (K HPO ), 탄산염 (K CO , KHCO )의 형태로 존\n\n근거: 강의노트 p.58 (교수님 빈칸)"
+   "explanation": "정답: Potassium, K (칼륨)\n인정하는 답: Potassium, K / K, Potassium / 칼륨\n\n노트 원문 (빈칸 채움):\n▶ 칼륨 (「Potassium, K」)\n   · 1) 분포\n   · 인체 내에 약 100g 함유\n   · 97%가 세포내액에서 염화물 (KCl), 인산염 (K HPO ), 탄산염 (K CO , KHCO )의 형태로 존\n\n근거: 강의노트 p.58 (교수님 빈칸)"
   },
   {
    "id": 22,

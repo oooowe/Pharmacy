@@ -94,27 +94,30 @@
    "id": 11,
    "question": "[갈변 · Maillard Reaction 영향 요인 · p.69] ①에 들어갈 말은?\n\n· Maillard Reaction 영향 요인\n· (5) 아미노산의 종류\n▶ •（①）아미노산 (（②）)",
    "answer": [
-    "염기성"
+    "염기성",
+    "염기"
    ],
-   "explanation": "정답: 염기성\n같은 줄 빈칸 정답: ① 염기성, ② lysine, arginine (라이신, 아르기닌)\n\n노트 원문 (빈칸 채움):\n· Maillard Reaction 영향 요인\n· (5) 아미노산의 종류\n▶ •「염기성」아미노산 (「lysine, arginine」)\n\n근거: 강의노트 p.69 (교수님 빈칸)"
+   "explanation": "정답: 염기성\n인정하는 답: 염기성 / 염기\n같은 줄 빈칸 정답: ① 염기성, ② lysine, arginine (라이신, 아르기닌)\n\n노트 원문 (빈칸 채움):\n· Maillard Reaction 영향 요인\n· (5) 아미노산의 종류\n▶ •「염기성」아미노산 (「lysine, arginine」)\n\n근거: 강의노트 p.69 (교수님 빈칸)"
   },
   {
    "id": 12,
    "question": "[갈변 · Maillard Reaction 영향 요인 · p.69] ②에 들어갈 말은?\n\n· Maillard Reaction 영향 요인\n· (5) 아미노산의 종류\n▶ •（①）아미노산 (（②）)",
    "answer": [
     "lysine, arginine",
-    "라이신",
-    "아르기닌"
+    "arginine, lysine",
+    "라이신, 아르기닌",
+    "아르기닌, 라이신"
    ],
-   "explanation": "정답: lysine, arginine (라이신, 아르기닌)\n인정하는 답: lysine, arginine / 라이신 / 아르기닌\n같은 줄 빈칸 정답: ① 염기성, ② lysine, arginine (라이신, 아르기닌)\n\n노트 원문 (빈칸 채움):\n· Maillard Reaction 영향 요인\n· (5) 아미노산의 종류\n▶ •「염기성」아미노산 (「lysine, arginine」)\n\n근거: 강의노트 p.69 (교수님 빈칸)"
+   "explanation": "정답: lysine, arginine (라이신, 아르기닌)\n인정하는 답: lysine, arginine / arginine, lysine / 라이신, 아르기닌 / 아르기닌, 라이신\n같은 줄 빈칸 정답: ① 염기성, ② lysine, arginine (라이신, 아르기닌)\n\n노트 원문 (빈칸 채움):\n· Maillard Reaction 영향 요인\n· (5) 아미노산의 종류\n▶ •「염기성」아미노산 (「lysine, arginine」)\n\n근거: 강의노트 p.69 (교수님 빈칸)"
   },
   {
    "id": 13,
    "question": "[갈변 · Maillard Reaction 영향 요인 · p.69] ( ? )에 들어갈 말은?\n\n· Maillard Reaction 영향 요인\n· (6) 금속이온\n▶ •（ ? ）→ 반응촉진",
    "answer": [
-    "구리, 철"
+    "구리, 철",
+    "철, 구리"
    ],
-   "explanation": "정답: 구리, 철\n\n노트 원문 (빈칸 채움):\n· Maillard Reaction 영향 요인\n· (6) 금속이온\n▶ •「구리, 철」→ 반응촉진\n\n근거: 강의노트 p.69 (교수님 빈칸)"
+   "explanation": "정답: 구리, 철\n인정하는 답: 구리, 철 / 철, 구리\n\n노트 원문 (빈칸 채움):\n· Maillard Reaction 영향 요인\n· (6) 금속이온\n▶ •「구리, 철」→ 반응촉진\n\n근거: 강의노트 p.69 (교수님 빈칸)"
   },
   {
    "id": 14,

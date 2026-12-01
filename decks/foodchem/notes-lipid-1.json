@@ -8,12 +8,55 @@
    "question": "[지방질 · p.37] ( ? )에 들어갈 말은?\n\n· 지방질\n▶ 물과 같은 극성 용매에는 거의 녹지 않으나 비극성인 유기용매(（ ? ）) 에 녹는 물질",
    "answer": [
     "ether, chloroform, acetone, benzene",
-    "에테르",
-    "클로로포름",
-    "아세톤",
-    "벤젠"
+    "ether, chloroform, benzene, acetone",
+    "ether, acetone, chloroform, benzene",
+    "ether, acetone, benzene, chloroform",
+    "ether, benzene, chloroform, acetone",
+    "ether, benzene, acetone, chloroform",
+    "chloroform, ether, acetone, benzene",
+    "chloroform, ether, benzene, acetone",
+    "chloroform, acetone, ether, benzene",
+    "chloroform, acetone, benzene, ether",
+    "chloroform, benzene, ether, acetone",
+    "chloroform, benzene, acetone, ether",
+    "acetone, ether, chloroform, benzene",
+    "acetone, ether, benzene, chloroform",
+    "acetone, chloroform, ether, benzene",
+    "acetone, chloroform, benzene, ether",
+    "acetone, benzene, ether, chloroform",
+    "acetone, benzene, chloroform, ether",
+    "benzene, ether, chloroform, acetone",
+    "benzene, ether, acetone, chloroform",
+    "benzene, chloroform, ether, acetone",
+    "benzene, chloroform, acetone, ether",
+    "benzene, acetone, ether, chloroform",
+    "benzene, acetone, chloroform, ether",
+    "에테르, 클로로포름, 아세톤, 벤젠",
+    "에테르, 클로로포름, 벤젠, 아세톤",
+    "에테르, 아세톤, 클로로포름, 벤젠",
+    "에테르, 아세톤, 벤젠, 클로로포름",
+    "에테르, 벤젠, 클로로포름, 아세톤",
+    "에테르, 벤젠, 아세톤, 클로로포름",
+    "클로로포름, 에테르, 아세톤, 벤젠",
+    "클로로포름, 에테르, 벤젠, 아세톤",
+    "클로로포름, 아세톤, 에테르, 벤젠",
+    "클로로포름, 아세톤, 벤젠, 에테르",
+    "클로로포름, 벤젠, 에테르, 아세톤",
+    "클로로포름, 벤젠, 아세톤, 에테르",
+    "아세톤, 에테르, 클로로포름, 벤젠",
+    "아세톤, 에테르, 벤젠, 클로로포름",
+    "아세톤, 클로로포름, 에테르, 벤젠",
+    "아세톤, 클로로포름, 벤젠, 에테르",
+    "아세톤, 벤젠, 에테르, 클로로포름",
+    "아세톤, 벤젠, 클로로포름, 에테르",
+    "벤젠, 에테르, 클로로포름, 아세톤",
+    "벤젠, 에테르, 아세톤, 클로로포름",
+    "벤젠, 클로로포름, 에테르, 아세톤",
+    "벤젠, 클로로포름, 아세톤, 에테르",
+    "벤젠, 아세톤, 에테르, 클로로포름",
+    "벤젠, 아세톤, 클로로포름, 에테르"
    ],
-   "explanation": "정답: ether, chloroform, acetone, benzene (에테르, 클로로포름, 아세톤, 벤젠)\n인정하는 답: ether, chloroform, acetone, benzene / 에테르 / 클로로포름 / 아세톤 / 벤젠\n\n노트 원문 (빈칸 채움):\n· 지방질\n▶ 물과 같은 극성 용매에는 거의 녹지 않으나 비극성인 유기용매(「ether, chloroform, acetone, benzene」) 에 녹는 물질\n\n근거: 강의노트 p.37 (교수님 빈칸)"
+   "explanation": "정답: ether, chloroform, acetone, benzene (에테르, 클로로포름, 아세톤, 벤젠)\n인정하는 답: ether, chloroform, acetone, benzene / ether, chloroform, benzene, acetone / ether, acetone, chloroform, benzene / ether, acetone, benzene, chloroform / ether, benzene, chloroform, acetone / ether, benzene, acetone, chloroform / chloroform, ether, acetone, benzene / chloroform, ether, benzene, acetone 등\n\n노트 원문 (빈칸 채움):\n· 지방질\n▶ 물과 같은 극성 용매에는 거의 녹지 않으나 비극성인 유기용매(「ether, chloroform, acetone, benzene」) 에 녹는 물질\n\n근거: 강의노트 p.37 (교수님 빈칸)"
   },
   {
    "id": 2,
@@ -54,9 +97,10 @@
    "id": 6,
    "question": "[지방질 · 지방질의 분류 – 검화(비누화) · p.37] ②에 들어갈 말은?\n\n· 지방질의 분류 – 검화(비누화)\n▶ （①）:（②）에 의한 ester의 가수분해 → 지방산을 알칼리로 중화하는 반응\n   · 검화유: 알칼리에 의해서 가수분해\n   · 유지류, 왁스류, 인지방질, 당지방질\n   · 비검화유: 알칼리에 의해서 가수분해되지 않음",
    "answer": [
-    "알칼리"
+    "알칼리",
+    "염기"
    ],
-   "explanation": "정답: 알칼리\n같은 줄 빈칸 정답: ① 검화/비누화 (Saponification), ② 알칼리\n\n노트 원문 (빈칸 채움):\n· 지방질의 분류 – 검화(비누화)\n▶ 「검화/비누화 (Saponification)」:「알칼리」에 의한 ester의 가수분해 → 지방산을 알칼리로 중화하는 반응\n   · 검화유: 알칼리에 의해서 가수분해\n   · 유지류, 왁스류, 인지방질, 당지방질\n   · 비검화유: 알칼리에 의해서 가수분해되지 않음\n\n근거: 강의노트 p.37 (교수님 빈칸)"
+   "explanation": "정답: 알칼리\n인정하는 답: 알칼리 / 염기\n같은 줄 빈칸 정답: ① 검화/비누화 (Saponification), ② 알칼리\n\n노트 원문 (빈칸 채움):\n· 지방질의 분류 – 검화(비누화)\n▶ 「검화/비누화 (Saponification)」:「알칼리」에 의한 ester의 가수분해 → 지방산을 알칼리로 중화하는 반응\n   · 검화유: 알칼리에 의해서 가수분해\n   · 유지류, 왁스류, 인지방질, 당지방질\n   · 비검화유: 알칼리에 의해서 가수분해되지 않음\n\n근거: 강의노트 p.37 (교수님 빈칸)"
   },
   {
    "id": 7,
@@ -112,9 +156,10 @@
    "question": "[지방질 · Fatty Acids (지방산) · p.38] ( ? )에 들어갈 말은?\n\n· Fatty Acids (지방산)\n▶ 다수의 탄소사슬 +（ ? ）(-COOH)",
    "answer": [
     "carboxyl기",
+    "carboxyl",
     "카르복실기"
    ],
-   "explanation": "정답: carboxyl기 (카르복실기)\n인정하는 답: carboxyl기 / 카르복실기\n\n노트 원문 (빈칸 채움):\n· Fatty Acids (지방산)\n▶ 다수의 탄소사슬 +「carboxyl기」(-COOH)\n\n근거: 강의노트 p.38 (교수님 빈칸)"
+   "explanation": "정답: carboxyl기 (카르복실기)\n인정하는 답: carboxyl기 / carboxyl / 카르복실기\n\n노트 원문 (빈칸 채움):\n· Fatty Acids (지방산)\n▶ 다수의 탄소사슬 +「carboxyl기」(-COOH)\n\n근거: 강의노트 p.38 (교수님 빈칸)"
   },
   {
    "id": 13,
@@ -171,9 +216,14 @@
    "answer": [
     "9,12-octadecadienoic acid",
     "9,12octadecadienoic acid",
-    "9,12-옥타데카디엔산"
+    "9, 12-octadecadienoic acid",
+    "12-octadecadienoic acid, 9",
+    "9, 12octadecadienoic acid",
+    "12octadecadienoic acid, 9",
+    "9, 12-옥타데카디엔산",
+    "12-옥타데카디엔산, 9"
    ],
-   "explanation": "정답: 9,12-octadecadienoic acid (9,12-옥타데카디엔산)\n인정하는 답: 9,12-octadecadienoic acid / 9,12octadecadienoic acid / 9,12-옥타데카디엔산\n\n노트 원문 (빈칸 채움):\n· (3) 2 double bonds, hexanoic acid → hexadienoic acid\n· CH₃-(CH₂)₄-CH=CH-CH₂-CH=CH-(CH₂)₇COOH\n▶ 계통명:「9,12-octadecadienoic acid」\n\n근거: 강의노트 p.39 (교수님 빈칸)"
+   "explanation": "정답: 9,12-octadecadienoic acid (9,12-옥타데카디엔산)\n인정하는 답: 9,12-octadecadienoic acid / 9,12octadecadienoic acid / 9, 12-octadecadienoic acid / 12-octadecadienoic acid, 9 / 9, 12octadecadienoic acid / 12octadecadienoic acid, 9 / 9, 12-옥타데카디엔산 / 12-옥타데카디엔산, 9\n\n노트 원문 (빈칸 채움):\n· (3) 2 double bonds, hexanoic acid → hexadienoic acid\n· CH₃-(CH₂)₄-CH=CH-CH₂-CH=CH-(CH₂)₇COOH\n▶ 계통명:「9,12-octadecadienoic acid」\n\n근거: 강의노트 p.39 (교수님 빈칸)"
   },
   {
    "id": 20,
