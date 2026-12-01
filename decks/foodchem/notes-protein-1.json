@@ -19,9 +19,11 @@
    "question": "[단백질 · 단백질의 구조 · p.28] ( ? )에 들어갈 말은?\n\n· 단백질의 구조\n· 1차 구조 (primary structure)\n▶ 아미노산들이（ ? ）으로 연결됨",
    "answer": [
     "peptide 결합",
-    "펩티드 결합"
+    "펩타이드 결합",
+    "펩티드 결합",
+    "펩타이드"
    ],
-   "explanation": "정답: peptide 결합 (펩티드 결합)\n인정하는 답: peptide 결합 / 펩티드 결합\n\n노트 원문 (빈칸 채움):\n· 단백질의 구조\n· 1차 구조 (primary structure)\n▶ 아미노산들이「peptide 결합」으로 연결됨\n\n근거: 강의노트 p.28 (교수님 빈칸)"
+   "explanation": "정답: peptide 결합 (펩타이드 결합)\n인정하는 답: peptide 결합 / 펩타이드 결합 / 펩티드 결합 / 펩타이드\n\n노트 원문 (빈칸 채움):\n· 단백질의 구조\n· 1차 구조 (primary structure)\n▶ 아미노산들이「peptide 결합」으로 연결됨\n\n근거: 강의노트 p.28 (교수님 빈칸)"
   },
   {
    "id": 3,
