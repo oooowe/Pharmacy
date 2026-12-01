@@ -142,15 +142,16 @@
   },
   {
    "id": 15,
-   "question": "[비타민 · 비타민 K · p.51] ①에 들어갈 말은?\n\n· 1) 화학 구조 및 특성\n▶ （①）(phylloquinone):（②）계에서 합성\n   · 비타민 K₂(menaquinone):어육류에 함유",
+   "question": "[비타민 · 비타민 K · p.51] ①에 들어갈 말은?\n\n· 1) 화학 구조 및 특성\n▶ （①）:（②）계에서 합성\n   · 비타민 K₂(menaquinone):어육류에 함유",
    "answer": [
-    "비타민 K₁"
+    "비타민 K₁",
+    "phylloquinone"
    ],
-   "explanation": "정답: 비타민 K₁\n같은 줄 빈칸 정답: ① 비타민 K₁, ② 녹색식물\n\n노트 원문 (빈칸 채움):\n· 1) 화학 구조 및 특성\n▶ 「비타민 K₁」(phylloquinone):「녹색식물」계에서 합성\n   · 비타민 K₂(menaquinone):어육류에 함유\n\n근거: 강의노트 p.51 (교수님 빈칸)"
+   "explanation": "정답: 비타민 K₁\n인정하는 답: 비타민 K₁ / phylloquinone\n같은 줄 빈칸 정답: ① 비타민 K₁, ② 녹색식물\n\n노트 원문 (빈칸 채움):\n· 1) 화학 구조 및 특성\n▶ 「비타민 K₁」(phylloquinone):「녹색식물」계에서 합성\n   · 비타민 K₂(menaquinone):어육류에 함유\n\n근거: 강의노트 p.51 (교수님 빈칸)"
   },
   {
    "id": 16,
-   "question": "[비타민 · 비타민 K · p.51] ②에 들어갈 말은?\n\n· 1) 화학 구조 및 특성\n▶ （①）(phylloquinone):（②）계에서 합성\n   · 비타민 K₂(menaquinone):어육류에 함유",
+   "question": "[비타민 · 비타민 K · p.51] ②에 들어갈 말은?\n\n· 1) 화학 구조 및 특성\n▶ （①）:（②）계에서 합성\n   · 비타민 K₂(menaquinone):어육류에 함유",
    "answer": [
     "녹색식물"
    ],
@@ -158,15 +159,16 @@
   },
   {
    "id": 17,
-   "question": "[비타민 · 비타민 K · p.51] ①에 들어갈 말은?\n\n· 1) 화학 구조 및 특성\n· 비타민 K₁(phylloquinone):녹색식물계에서 합성\n▶ （①）(menaquinone):（②）에 함유",
+   "question": "[비타민 · 비타민 K · p.51] ①에 들어갈 말은?\n\n· 1) 화학 구조 및 특성\n· 비타민 K₁(phylloquinone):녹색식물계에서 합성\n▶ （①）:（②）에 함유",
    "answer": [
-    "비타민 K₂"
+    "비타민 K₂",
+    "menaquinone"
    ],
-   "explanation": "정답: 비타민 K₂\n같은 줄 빈칸 정답: ① 비타민 K₂, ② 어육류\n\n노트 원문 (빈칸 채움):\n· 1) 화학 구조 및 특성\n· 비타민 K₁(phylloquinone):녹색식물계에서 합성\n▶ 「비타민 K₂」(menaquinone):「어육류」에 함유\n\n근거: 강의노트 p.51 (교수님 빈칸)"
+   "explanation": "정답: 비타민 K₂\n인정하는 답: 비타민 K₂ / menaquinone\n같은 줄 빈칸 정답: ① 비타민 K₂, ② 어육류\n\n노트 원문 (빈칸 채움):\n· 1) 화학 구조 및 특성\n· 비타민 K₁(phylloquinone):녹색식물계에서 합성\n▶ 「비타민 K₂」(menaquinone):「어육류」에 함유\n\n근거: 강의노트 p.51 (교수님 빈칸)"
   },
   {
    "id": 18,
-   "question": "[비타민 · 비타민 K · p.51] ②에 들어갈 말은?\n\n· 1) 화학 구조 및 특성\n· 비타민 K₁(phylloquinone):녹색식물계에서 합성\n▶ （①）(menaquinone):（②）에 함유",
+   "question": "[비타민 · 비타민 K · p.51] ②에 들어갈 말은?\n\n· 1) 화학 구조 및 특성\n· 비타민 K₁(phylloquinone):녹색식물계에서 합성\n▶ （①）:（②）에 함유",
    "answer": [
     "어육류"
    ],

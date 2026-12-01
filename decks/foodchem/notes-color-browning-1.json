@@ -14,7 +14,7 @@
   },
   {
    "id": 2,
-   "question": "[식품의 색 · Chlorophyll (엽록소) · p.65] ( ? )에 들어갈 말은?\n\n· Chlorophyll (엽록소)\n· 알칼리와의 반응\n▶ →（ ? ）(선명한 녹색) + phytol\n   · → 알칼리, methyl ester 결합이 가수분해\n   · →클로로필린(chlorophylline, 선명한 녹색)",
+   "question": "[식품의 색 · Chlorophyll (엽록소) · p.65] ( ? )에 들어갈 말은?\n\n· Chlorophyll (엽록소)\n· 알칼리와의 반응\n▶ →（ ? ） (선명한 녹색) + phytol\n   · → 알칼리, methyl ester 결합이 가수분해\n   · →클로로필린(chlorophylline, 선명한 녹색)",
    "answer": [
     "클로로필리드"
    ],
@@ -22,11 +22,12 @@
   },
   {
    "id": 3,
-   "question": "[식품의 색 · Chlorophyll (엽록소) · p.65] ( ? )에 들어갈 말은?\n\n· Chlorophyll (엽록소)\n· 알칼리와의 반응\n▶ →（ ? ）(chlorophylline, 선명한 녹색)",
+   "question": "[식품의 색 · Chlorophyll (엽록소) · p.65] ( ? )에 들어갈 말은?\n\n· Chlorophyll (엽록소)\n· 알칼리와의 반응\n▶ →（ ? ） (선명한 녹색)",
    "answer": [
-    "클로로필린"
+    "클로로필린",
+    "chlorophylline"
    ],
-   "explanation": "정답: 클로로필린\n\n노트 원문 (빈칸 채움):\n· Chlorophyll (엽록소)\n· 알칼리와의 반응\n▶ →「클로로필린」(chlorophylline, 선명한 녹색)\n\n근거: 강의노트 p.65 (교수님 빈칸)"
+   "explanation": "정답: 클로로필린\n인정하는 답: 클로로필린 / chlorophylline\n\n노트 원문 (빈칸 채움):\n· Chlorophyll (엽록소)\n· 알칼리와의 반응\n▶ →「클로로필린」(chlorophylline, 선명한 녹색)\n\n근거: 강의노트 p.65 (교수님 빈칸)"
   },
   {
    "id": 4,
@@ -46,11 +47,12 @@
   },
   {
    "id": 6,
-   "question": "[식품의 색 · Chlorophyll (엽록소) · p.65] ( ? )에 들어갈 말은?\n\n· Chlorophyll (엽록소)\n▶ （ ? ）(chlorophyllide, 선명한 녹색, 수용성)\n   · →클로로필린",
+   "question": "[식품의 색 · Chlorophyll (엽록소) · p.65] ( ? )에 들어갈 말은?\n\n· Chlorophyll (엽록소)\n▶ （ ? ） (선명한 녹색, 수용성)\n   · →클로로필린",
    "answer": [
-    "클로로필리드"
+    "클로로필리드",
+    "chlorophyllide"
    ],
-   "explanation": "정답: 클로로필리드\n\n노트 원문 (빈칸 채움):\n· Chlorophyll (엽록소)\n▶ 「클로로필리드」(chlorophyllide, 선명한 녹색, 수용성)\n   · →클로로필린\n\n근거: 강의노트 p.65 (교수님 빈칸)"
+   "explanation": "정답: 클로로필리드\n인정하는 답: 클로로필리드 / chlorophyllide\n\n노트 원문 (빈칸 채움):\n· Chlorophyll (엽록소)\n▶ 「클로로필리드」(chlorophyllide, 선명한 녹색, 수용성)\n   · →클로로필린\n\n근거: 강의노트 p.65 (교수님 빈칸)"
   },
   {
    "id": 7,
@@ -71,7 +73,7 @@
   },
   {
    "id": 9,
-   "question": "[식품의 색 · Chlorophyll (엽록소) · p.65] ( ? )에 들어갈 말은?\n\n· Chlorophyll (엽록소)\n· Blanching(데치기)\n▶ 가열: 클로로필 →（ ? ）(갈색)",
+   "question": "[식품의 색 · Chlorophyll (엽록소) · p.65] ( ? )에 들어갈 말은?\n\n· Chlorophyll (엽록소)\n· Blanching(데치기)\n▶ 가열: 클로로필 →（ ? ） (갈색)",
    "answer": [
     "페오피틴"
    ],

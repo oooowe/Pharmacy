@@ -1,7 +1,0 @@
-{
-  "설명": "앱 목록에서 잠시 숨긴 덱(파일은 그대로). 다시 보이게 하려면 이 경로를 decks/index.json에 옮기면 된다. 기록은 deckId에 붙어 있어 그대로 이어진다.",
-  "decks": [
-    "biochem/axis-next-ch8.json",
-    "biochem/axis-next-ch12.json"
-  ]
-}

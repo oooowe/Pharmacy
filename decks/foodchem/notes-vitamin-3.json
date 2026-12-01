@@ -5,7 +5,7 @@
  "questions": [
   {
    "id": 1,
-   "question": "[비타민 · p.52] ( ? )에 들어갈 말은?\n\n▶ （ ? ）(비타민 B₁)",
+   "question": "[비타민 · p.52] ( ? )에 들어갈 말은?\n\n▶ （ ? ） (비타민 B₁)",
    "answer": [
     "티아민"
    ],
@@ -91,7 +91,7 @@
   },
   {
    "id": 11,
-   "question": "[비타민 · p.54] ( ? )에 들어갈 말은?\n\n▶ （ ? ）(비타민 B₅)\n   · Pantothenic acid:pantoic acid + β-alanine\n   · Coenzyme A 형성 (아세틸 CoA로 되어 당질, 지방질대사에 관여)\n   · 동식물계에 널리 분포, 모든 식품에 골고루 함유",
+   "question": "[비타민 · p.54] ( ? )에 들어갈 말은?\n\n▶ （ ? ） (비타민 B₅)\n   · Pantothenic acid:pantoic acid + β-alanine\n   · Coenzyme A 형성 (아세틸 CoA로 되어 당질, 지방질대사에 관여)\n   · 동식물계에 널리 분포, 모든 식품에 골고루 함유",
    "answer": [
     "판토텐산"
    ],
@@ -112,11 +112,12 @@
   },
   {
    "id": 13,
-   "question": "[비타민 · p.54] ( ? )에 들어갈 말은?\n\n▶ （ ? ）(Folic acid)\n   · 비타민 B₉ , 비타민 M\n   · 구조: pteridine + r-aminobenzoic acid + glutamic acid\n   · 불안정하여 일반적인 조리, 가공, 저장 중 손실됨",
+   "question": "[비타민 · p.54] ( ? )에 들어갈 말은?\n\n▶ （ ? ）\n   · 비타민 B₉ , 비타민 M\n   · 구조: pteridine + r-aminobenzoic acid + glutamic acid\n   · 불안정하여 일반적인 조리, 가공, 저장 중 손실됨",
    "answer": [
-    "엽산"
+    "엽산",
+    "Folic acid"
    ],
-   "explanation": "정답: 엽산\n\n노트 원문 (빈칸 채움):\n▶ 「엽산」(Folic acid)\n   · 비타민 B₉ , 비타민 M\n   · 구조: pteridine + r-aminobenzoic acid + glutamic acid\n   · 불안정하여 일반적인 조리, 가공, 저장 중 손실됨\n\n근거: 강의노트 p.54 (교수님 빈칸)"
+   "explanation": "정답: 엽산\n인정하는 답: 엽산 / Folic acid\n\n노트 원문 (빈칸 채움):\n▶ 「엽산」(Folic acid)\n   · 비타민 B₉ , 비타민 M\n   · 구조: pteridine + r-aminobenzoic acid + glutamic acid\n   · 불안정하여 일반적인 조리, 가공, 저장 중 손실됨\n\n근거: 강의노트 p.54 (교수님 빈칸)"
   },
   {
    "id": 14,
@@ -165,21 +166,23 @@
   },
   {
    "id": 19,
-   "question": "[비타민 · 비타민 C · p.55] ( ? )에 들어갈 말은?\n\n· 1) 화학 구조 및 특성\n▶ （ ? ） (L-ascorbic acid): 비타민 C 작용 강함",
+   "question": "[비타민 · 비타민 C · p.55] ( ? )에 들어갈 말은?\n\n· 1) 화학 구조 및 특성\n▶ （ ? ）: 비타민 C 작용 강함",
    "answer": [
     "환원형",
-    "환원"
+    "환원",
+    "L-ascorbic acid"
    ],
-   "explanation": "정답: 환원형\n인정하는 답: 환원형 / 환원\n\n노트 원문 (빈칸 채움):\n· 1) 화학 구조 및 특성\n▶ 「환원형」 (L-ascorbic acid): 비타민 C 작용 강함\n\n근거: 강의노트 p.55 (교수님 빈칸)"
+   "explanation": "정답: 환원형\n인정하는 답: 환원형 / 환원 / L-ascorbic acid\n\n노트 원문 (빈칸 채움):\n· 1) 화학 구조 및 특성\n▶ 「환원형」 (L-ascorbic acid): 비타민 C 작용 강함\n\n근거: 강의노트 p.55 (교수님 빈칸)"
   },
   {
    "id": 20,
-   "question": "[비타민 · 비타민 C · p.55] ( ? )에 들어갈 말은?\n\n· 1) 화학 구조 및 특성\n▶ （ ? ） (L-dehydroascorbic acid): 2,3-diketogluconic acid로 변화, 1/2활성만 나타냄",
+   "question": "[비타민 · 비타민 C · p.55] ( ? )에 들어갈 말은?\n\n· 1) 화학 구조 및 특성\n▶ （ ? ）: 2,3-diketogluconic acid로 변화, 1/2활성만 나타냄",
    "answer": [
     "산화형",
-    "산화"
+    "산화",
+    "L-dehydroascorbic acid"
    ],
-   "explanation": "정답: 산화형\n인정하는 답: 산화형 / 산화\n\n노트 원문 (빈칸 채움):\n· 1) 화학 구조 및 특성\n▶ 「산화형」 (L-dehydroascorbic acid): 2,3-diketogluconic acid로 변화, 1/2활성만 나타냄\n\n근거: 강의노트 p.55 (교수님 빈칸)"
+   "explanation": "정답: 산화형\n인정하는 답: 산화형 / 산화 / L-dehydroascorbic acid\n\n노트 원문 (빈칸 채움):\n· 1) 화학 구조 및 특성\n▶ 「산화형」 (L-dehydroascorbic acid): 2,3-diketogluconic acid로 변화, 1/2활성만 나타냄\n\n근거: 강의노트 p.55 (교수님 빈칸)"
   }
  ]
 }
