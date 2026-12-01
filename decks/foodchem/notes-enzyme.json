@@ -9,18 +9,18 @@
    "answer": [
     "단순단백질 효소"
    ],
-   "explanation": "정답: 단순단백질 효소\n\n노트 문장:\n단백질로만 이루어진 「단순단백질 효소」\n\n근거: 강의노트 p.62 (노트에 빈칸이 없어 핵심어를 골라 비움)"
+   "explanation": "정답: 단순단백질 효소\n\n노트 원문 (빈칸 채움):\n· (1) 단백질\n▶ 단백질로만 이루어진 「단순단백질 효소」\n\n근거: 강의노트 p.62 (노트에 빈칸이 없어 핵심어를 골라 비움)"
   },
   {
    "id": 2,
-   "question": "[효소 · 효소 (Enzyme) · p.62] ( ? )에 들어갈 말은?\n\n· (1) 단백질\n▶ 복합 단백질 효소: （ ? ）\n   · apoenzyme + 비단백질 부분인 조효소(coenzyme), 보결분자단(prosthetic group),\n   · 또는 금속이온 (metal ion)",
+   "question": "[효소 · 효소 (Enzyme) · p.62] ( ? )에 들어갈 말은?\n\n· (1) 단백질\n▶ 복합 단백질 효소: （ ? ）\n   · apoenzyme + 비단백질 부분인 조효소(coenzyme), 보결분자단(prosthetic group), 또는 금속이온 (metal ion)",
    "answer": [
     "홀로엔자임 (holoenzyme)",
     "홀로엔자임",
     "holoenzyme",
     "홀로엔자임holoenzyme"
    ],
-   "explanation": "정답: 홀로엔자임 (holoenzyme)\n\n노트 문장:\n복합 단백질 효소: 「홀로엔자임 (holoenzyme)」\n\n근거: 강의노트 p.62 (노트에 빈칸이 없어 핵심어를 골라 비움)"
+   "explanation": "정답: 홀로엔자임 (holoenzyme)\n인정하는 답: 홀로엔자임 (holoenzyme) / 홀로엔자임 / holoenzyme\n\n노트 원문 (빈칸 채움):\n· (1) 단백질\n▶ 복합 단백질 효소: 「홀로엔자임 (holoenzyme)」\n   · apoenzyme + 비단백질 부분인 조효소(coenzyme), 보결분자단(prosthetic group), 또는 금속이온 (metal ion)\n\n근거: 강의노트 p.62 (노트에 빈칸이 없어 핵심어를 골라 비움)"
   },
   {
    "id": 3,
@@ -28,7 +28,7 @@
    "answer": [
     "활성화 에너지"
    ],
-   "explanation": "정답: 활성화 에너지\n\n노트 문장:\n화학적 반응의 「활성화 에너지」를 낮추어 반응이 일어나기 쉽게 한다.\n\n근거: 강의노트 p.62 (노트에 빈칸이 없어 핵심어를 골라 비움)"
+   "explanation": "정답: 활성화 에너지\n\n노트 원문 (빈칸 채움):\n· (2) 생체 촉매 (catalyst)\n▶ 화학적 반응의 「활성화 에너지」를 낮추어 반응이 일어나기 쉽게 한다.\n\n근거: 강의노트 p.62 (노트에 빈칸이 없어 핵심어를 골라 비움)"
   },
   {
    "id": 4,
@@ -39,7 +39,7 @@
     "prosthetic group",
     "보결족prosthetic group"
    ],
-   "explanation": "정답: 보결족 (prosthetic group)\n\n노트 문장:\n효소와 강하게 결합되어 있는 「보결족 (prosthetic group)」\n\n근거: 강의노트 p.62 (노트에 빈칸이 없어 핵심어를 골라 비움)"
+   "explanation": "정답: 보결족 (prosthetic group)\n인정하는 답: 보결족 (prosthetic group) / 보결족 / prosthetic group\n\n노트 원문 (빈칸 채움):\n· 조효소 (coenzyme)\n· 보조인자 (cofactor)\n▶ 효소와 강하게 결합되어 있는 「보결족 (prosthetic group)」\n\n근거: 강의노트 p.62 (노트에 빈칸이 없어 핵심어를 골라 비움)"
   },
   {
    "id": 5,
@@ -50,7 +50,7 @@
     "coenzyme",
     "조효소coenzyme"
    ],
-   "explanation": "정답: 조효소 (coenzyme)\n\n노트 문장:\n효소와 느슨하게 결합되어 있는 「조효소 (coenzyme)」\n\n근거: 강의노트 p.62 (노트에 빈칸이 없어 핵심어를 골라 비움)"
+   "explanation": "정답: 조효소 (coenzyme)\n인정하는 답: 조효소 (coenzyme) / 조효소 / coenzyme\n\n노트 원문 (빈칸 채움):\n· 조효소 (coenzyme)\n· 보조인자 (cofactor)\n▶ 효소와 느슨하게 결합되어 있는 「조효소 (coenzyme)」\n\n근거: 강의노트 p.62 (노트에 빈칸이 없어 핵심어를 골라 비움)"
   },
   {
    "id": 6,
@@ -58,7 +58,7 @@
    "answer": [
     "기질 특이성"
    ],
-   "explanation": "정답: 기질 특이성\n\n노트 문장:\n「기질 특이성」: 효소는 특정한 기질 또는 하나의 제한된 그룹에 속하는 물질에만 작용\n\n근거: 강의노트 p.62 (노트에 빈칸이 없어 핵심어를 골라 비움)"
+   "explanation": "정답: 기질 특이성\n\n노트 원문 (빈칸 채움):\n· 효소의 작용\n· 효소의 특이성\n▶ 「기질 특이성」: 효소는 특정한 기질 또는 하나의 제한된 그룹에 속하는 물질에만 작용\n\n근거: 강의노트 p.62 (노트에 빈칸이 없어 핵심어를 골라 비움)"
   },
   {
    "id": 7,
@@ -66,7 +66,7 @@
    "answer": [
     "작용 특이성"
    ],
-   "explanation": "정답: 작용 특이성\n\n노트 문장:\n「작용 특이성」: 효소는 한 종류의 화학반응에만 촉매작용\n\n근거: 강의노트 p.62 (노트에 빈칸이 없어 핵심어를 골라 비움)"
+   "explanation": "정답: 작용 특이성\n\n노트 원문 (빈칸 채움):\n· 효소의 작용\n· 효소의 특이성\n▶ 「작용 특이성」: 효소는 한 종류의 화학반응에만 촉매작용\n\n근거: 강의노트 p.62 (노트에 빈칸이 없어 핵심어를 골라 비움)"
   },
   {
    "id": 8,
@@ -74,7 +74,7 @@
    "answer": [
     "–ase"
    ],
-   "explanation": "정답: –ase\n\n노트 문장:\n효소가 작용하는 물질(기질)명 혹은 그 작용을 받는 물질명에 「–ase」를 붙임\n\n근거: 강의노트 p.62 (노트에 빈칸이 없어 핵심어를 골라 비움)"
+   "explanation": "정답: –ase\n\n노트 원문 (빈칸 채움):\n· 관용명 (trivial name)\n▶ 효소가 작용하는 물질(기질)명 혹은 그 작용을 받는 물질명에 「–ase」를 붙임\n\n근거: 강의노트 p.62 (노트에 빈칸이 없어 핵심어를 골라 비움)"
   },
   {
    "id": 9,
@@ -82,15 +82,15 @@
    "answer": [
     "6가지"
    ],
-   "explanation": "정답: 6가지\n\n노트 문장:\n기질과 촉매 반응의 형식에 따라 크게 「6가지」로 구분\n\n근거: 강의노트 p.63 (노트에 빈칸이 없어 핵심어를 골라 비움)"
+   "explanation": "정답: 6가지\n\n노트 원문 (빈칸 채움):\n· 계통명 (systematic name)\n▶ 기질과 촉매 반응의 형식에 따라 크게 「6가지」로 구분\n\n근거: 강의노트 p.63 (노트에 빈칸이 없어 핵심어를 골라 비움)"
   },
   {
    "id": 10,
-   "question": "[효소 · 효소의 분류 · p.63] ( ? )에 들어갈 말은?\n\n· 효소의 분류\n▶ 1. （ ? ） (Oxidoreductase)\n   · 수소 원자나 전자의 이동 또는 산소 원자의 기질로 첨가하는 산화환원 반응 촉매\n   · (예) 탈수소효소 (dehydrogenase), 환원효소 (reductase), 산화효소 (oxidase), catalse,\n   · peroxidase, oxygenase, glucose oxidase, phenolase",
+   "question": "[효소 · 효소의 분류 · p.63] ( ? )에 들어갈 말은?\n\n· 효소의 분류\n▶ 1. （ ? ） (Oxidoreductase)\n   · 수소 원자나 전자의 이동 또는 산소 원자의 기질로 첨가하는 산화환원 반응 촉매\n   · (예) 탈수소효소 (dehydrogenase), 환원효소 (reductase), 산화효소 (oxidase), catalse, peroxidase, oxygenase, glucose oxidase, phenolase",
    "answer": [
     "산화 환원 효소"
    ],
-   "explanation": "정답: 산화 환원 효소\n\n노트 문장:\n1. 「산화 환원 효소」 (Oxidoreductase)\n\n근거: 강의노트 p.63 (노트에 빈칸이 없어 핵심어를 골라 비움)"
+   "explanation": "정답: 산화 환원 효소\n\n노트 원문 (빈칸 채움):\n· 효소의 분류\n▶ 1. 「산화 환원 효소」 (Oxidoreductase)\n   · 수소 원자나 전자의 이동 또는 산소 원자의 기질로 첨가하는 산화환원 반응 촉매\n   · (예) 탈수소효소 (dehydrogenase), 환원효소 (reductase), 산화효소 (oxidase), catalse, peroxidase, oxygenase, glucose oxidase, phenolase\n\n근거: 강의노트 p.63 (노트에 빈칸이 없어 핵심어를 골라 비움)"
   },
   {
    "id": 11,
@@ -98,7 +98,7 @@
    "answer": [
     "전이 효소"
    ],
-   "explanation": "정답: 전이 효소\n\n노트 문장:\n2. 「전이 효소」 (Transferase)\n\n근거: 강의노트 p.63 (노트에 빈칸이 없어 핵심어를 골라 비움)"
+   "explanation": "정답: 전이 효소\n\n노트 원문 (빈칸 채움):\n· 효소의 분류\n▶ 2. 「전이 효소」 (Transferase)\n   · 한 기질의 functional group을 다른 기질로 옮김\n   · Functional group: methyl기, acetyl기, amino기, 인산기\n   · (예) amino transferase\n\n근거: 강의노트 p.63 (노트에 빈칸이 없어 핵심어를 골라 비움)"
   },
   {
    "id": 12,
@@ -106,7 +106,7 @@
    "answer": [
     "가수분해 효소"
    ],
-   "explanation": "정답: 가수분해 효소\n\n노트 문장:\n3. 「가수분해 효소」 (Hydrolase)\n\n근거: 강의노트 p.63 (노트에 빈칸이 없어 핵심어를 골라 비움)"
+   "explanation": "정답: 가수분해 효소\n\n노트 원문 (빈칸 채움):\n· 효소의 분류\n▶ 3. 「가수분해 효소」 (Hydrolase)\n   · 물 분자가 작용하여 복잡한 유기화합물을 분해\n   · (예) rennin\n\n근거: 강의노트 p.63 (노트에 빈칸이 없어 핵심어를 골라 비움)"
   },
   {
    "id": 13,
@@ -114,7 +114,7 @@
    "answer": [
     "제거 효소"
    ],
-   "explanation": "정답: 제거 효소\n\n노트 문장:\n4. 「제거 효소」 (Lyase)\n\n근거: 강의노트 p.63 (노트에 빈칸이 없어 핵심어를 골라 비움)"
+   "explanation": "정답: 제거 효소\n\n노트 원문 (빈칸 채움):\n· 효소의 분류\n▶ 4. 「제거 효소」 (Lyase)\n   · 기질로부터 carboxyl기, aldehyde기, 물, 암모니아 등을 가수분해에 의하지 않고 분리\n   · (예) histidine ammonia lyase\n\n근거: 강의노트 p.63 (노트에 빈칸이 없어 핵심어를 골라 비움)"
   },
   {
    "id": 14,
@@ -122,15 +122,15 @@
    "answer": [
     "이성화 효소"
    ],
-   "explanation": "정답: 이성화 효소\n\n노트 문장:\n5. 「이성화 효소」 (Isomerase)\n\n근거: 강의노트 p.63 (노트에 빈칸이 없어 핵심어를 골라 비움)"
+   "explanation": "정답: 이성화 효소\n\n노트 원문 (빈칸 채움):\n· 효소의 분류\n▶ 5. 「이성화 효소」 (Isomerase)\n   · 기질 분자의 분해, 전위, 산화 반응이 따르지 않는 분자내 상호 변화\n   · 이성화 반응 촉매\n   · (예) glucose isomerase\n\n근거: 강의노트 p.63 (노트에 빈칸이 없어 핵심어를 골라 비움)"
   },
   {
    "id": 15,
-   "question": "[효소 · 효소의 분류 · p.63] ( ? )에 들어갈 말은?\n\n· 효소의 분류\n▶ 6. （ ? ） (Ligase, Synthetase)\n   · ATP 등의 결합의 분해와 함께 C-O, C-S, C-N, C-C 결합 형성하여 2개의 기질을 결합시키\n   · 는 효소",
+   "question": "[효소 · 효소의 분류 · p.63] ( ? )에 들어갈 말은?\n\n· 효소의 분류\n▶ 6. （ ? ） (Ligase, Synthetase)\n   · ATP 등의 결합의 분해와 함께 C-O, C-S, C-N, C-C 결합 형성하여 2개의 기질을 결합시키는 효소",
    "answer": [
     "합성 효소"
    ],
-   "explanation": "정답: 합성 효소\n\n노트 문장:\n6. 「합성 효소」 (Ligase, Synthetase)\n\n근거: 강의노트 p.63 (노트에 빈칸이 없어 핵심어를 골라 비움)"
+   "explanation": "정답: 합성 효소\n\n노트 원문 (빈칸 채움):\n· 효소의 분류\n▶ 6. 「합성 효소」 (Ligase, Synthetase)\n   · ATP 등의 결합의 분해와 함께 C-O, C-S, C-N, C-C 결합 형성하여 2개의 기질을 결합시키는 효소\n\n근거: 강의노트 p.63 (노트에 빈칸이 없어 핵심어를 골라 비움)"
   },
   {
    "id": 16,
@@ -138,7 +138,7 @@
    "answer": [
     "불포화 지방"
    ],
-   "explanation": "정답: 불포화 지방\n\n노트 문장:\n「불포화 지방」의 산화 촉매\n\n근거: 강의노트 p.64 (노트에 빈칸이 없어 핵심어를 골라 비움)"
+   "explanation": "정답: 불포화 지방\n\n노트 원문 (빈칸 채움):\n· 1. Lypoxygenase (linoleate: oxygen oxidoreductase)\n▶ 「불포화 지방」의 산화 촉매\n\n근거: 강의노트 p.64 (노트에 빈칸이 없어 핵심어를 골라 비움)"
   },
   {
    "id": 17,
@@ -146,7 +146,7 @@
    "answer": [
     "생콩이나 콩나물 비린 내"
    ],
-   "explanation": "정답: 생콩이나 콩나물 비린 내\n\n노트 문장:\n「생콩이나 콩나물 비린 내」의 원인\n\n근거: 강의노트 p.64 (노트에 빈칸이 없어 핵심어를 골라 비움)"
+   "explanation": "정답: 생콩이나 콩나물 비린 내\n\n노트 원문 (빈칸 채움):\n· 1. Lypoxygenase (linoleate: oxygen oxidoreductase)\n▶ 「생콩이나 콩나물 비린 내」의 원인\n\n근거: 강의노트 p.64 (노트에 빈칸이 없어 핵심어를 골라 비움)"
   },
   {
    "id": 18,
@@ -154,7 +154,7 @@
    "answer": [
     "peptide결합"
    ],
-   "explanation": "정답: peptide결합\n\n노트 문장:\n단백질의 「peptide결합」을 가수분해하는 효소\n\n근거: 강의노트 p.64 (노트에 빈칸이 없어 핵심어를 골라 비움)"
+   "explanation": "정답: peptide결합\n\n노트 원문 (빈칸 채움):\n· 2. Protease\n▶ 단백질의 「peptide결합」을 가수분해하는 효소\n\n근거: 강의노트 p.64 (노트에 빈칸이 없어 핵심어를 골라 비움)"
   },
   {
    "id": 19,
@@ -162,7 +162,7 @@
    "answer": [
     "산과 알코올"
    ],
-   "explanation": "정답: 산과 알코올\n\n노트 문장:\nEster 결합 가수분해 → 「산과 알코올」 생성\n\n근거: 강의노트 p.64 (노트에 빈칸이 없어 핵심어를 골라 비움)"
+   "explanation": "정답: 산과 알코올\n\n노트 원문 (빈칸 채움):\n· 3. Esterase\n▶ Ester 결합 가수분해 → 「산과 알코올」 생성\n\n근거: 강의노트 p.64 (노트에 빈칸이 없어 핵심어를 골라 비움)"
   }
  ]
 }

@@ -1,203 +1,269 @@
 {
  "deckId": "foodchem-notes-protein-1",
  "subject": "식품화학",
- "title": "B · 노트 빈칸 단백질 1 (p.28–29)",
+ "title": "B · 노트 빈칸 단백질 1 (p.28–31)",
  "questions": [
   {
    "id": 1,
-   "question": "[단백질 · p.28] ( ? )에 들어갈 말은?\n\n▶ 2)（ ? ）\n   · Cysteine의 –SH기가 산화되어 disulfide 형성",
+   "question": "[단백질 · 단백질의 구조 · p.28] ( ? )에 들어갈 말은?\n\n· 단백질의 구조\n▶ （ ? ）\n   · 아미노산들이peptide 결합으로 연결됨",
    "answer": [
-    "Disulfide bond"
+    "1차 구조 (primary structure)",
+    "1차 구조",
+    "primary structure",
+    "1차 구조primary structure"
    ],
-   "explanation": "정답: Disulfide bond\n\n노트 문장:\n2)「Disulfide bond」\n\n근거: 강의노트 p.28 (교수님 빈칸)"
+   "explanation": "정답: 1차 구조 (primary structure)\n인정하는 답: 1차 구조 (primary structure) / 1차 구조 / primary structure\n\n노트 원문 (빈칸 채움):\n· 단백질의 구조\n▶ 「1차 구조 (primary structure)」\n   · 아미노산들이peptide 결합으로 연결됨\n\n근거: 강의노트 p.28 (교수님 빈칸)"
   },
   {
    "id": 2,
-   "question": "[단백질 · p.28] ( ? )에 들어갈 말은?\n\n▶ 3)（ ? ）의 형성\n   · 산, 알칼리 중화 반응을 하여 염 형성\n   · 아미노산의（　　）→ 음이온\n   · 카르복실산의（　　）→ 양이온과 염 형성",
-   "answer": [
-    "염(salt)",
-    "염",
-    "salt",
-    "염salt"
-   ],
-   "explanation": "정답: 염(salt)\n\n노트 문장:\n3)「염(salt)」의 형성\n\n근거: 강의노트 p.28 (교수님 빈칸)"
-  },
-  {
-   "id": 3,
-   "question": "[단백질 · p.28] ( ? )에 들어갈 말은?\n\n· 3)（　　）의 형성\n▶ 아미노산의（ ? ）→ 음이온",
-   "answer": [
-    "NH₃⁺"
-   ],
-   "explanation": "정답: NH₃⁺\n\n노트 문장:\n아미노산의「NH₃⁺」→ 음이온\n\n근거: 강의노트 p.28 (교수님 빈칸)"
-  },
-  {
-   "id": 4,
-   "question": "[단백질 · p.28] ( ? )에 들어갈 말은?\n\n· 3)（　　）의 형성\n▶ 카르복실산의（ ? ）→ 양이온과 염 형성",
-   "answer": [
-    "COO-"
-   ],
-   "explanation": "정답: COO-\n\n노트 문장:\n카르복실산의「COO-」→ 양이온과 염 형성\n\n근거: 강의노트 p.28 (교수님 빈칸)"
-  },
-  {
-   "id": 5,
-   "question": "[단백질 · 단백질의 구조 · p.28] ①에 들어갈 말은?\n\n· 단백질의 구조\n▶ （①）(（②）structure)\n   · 아미노산들이（　　）으로 연결됨",
-   "answer": [
-    "1차 구조"
-   ],
-   "explanation": "정답: 1차 구조\n\n노트 문장:\n「1차 구조」(「primary」structure)\n\n근거: 강의노트 p.28 (교수님 빈칸)"
-  },
-  {
-   "id": 6,
-   "question": "[단백질 · 단백질의 구조 · p.28] ②에 들어갈 말은?\n\n· 단백질의 구조\n▶ （①）(（②）structure)\n   · 아미노산들이（　　）으로 연결됨",
-   "answer": [
-    "primary"
-   ],
-   "explanation": "정답: primary\n\n노트 문장:\n「1차 구조」(「primary」structure)\n\n근거: 강의노트 p.28 (교수님 빈칸)"
-  },
-  {
-   "id": 7,
-   "question": "[단백질 · 단백질의 구조 · p.28] ( ? )에 들어갈 말은?\n\n· 단백질의 구조\n· （　　）(（　　）structure)\n▶ 아미노산들이（ ? ）으로 연결됨",
+   "question": "[단백질 · 단백질의 구조 · p.28] ( ? )에 들어갈 말은?\n\n· 단백질의 구조\n· 1차 구조 (primary structure)\n▶ 아미노산들이（ ? ）으로 연결됨",
    "answer": [
     "peptide 결합"
    ],
-   "explanation": "정답: peptide 결합\n\n노트 문장:\n아미노산들이「peptide 결합」으로 연결됨\n\n근거: 강의노트 p.28 (교수님 빈칸)"
+   "explanation": "정답: peptide 결합\n\n노트 원문 (빈칸 채움):\n· 단백질의 구조\n· 1차 구조 (primary structure)\n▶ 아미노산들이「peptide 결합」으로 연결됨\n\n근거: 강의노트 p.28 (교수님 빈칸)"
   },
   {
-   "id": 8,
+   "id": 3,
    "question": "[단백질 · 단백질의 구조 · p.28] ( ? )에 들어갈 말은?\n\n· 단백질의 구조\n▶ (C와 N이 서로 전자 공유 →（ ? ）)\n   · 모든 polypeptide는 특이한 아미노산 서열을 갖음\n   · 그 서열에 의해 polypeptide의 3차 구조 및 기능 결정",
    "answer": [
     "공유결합"
    ],
-   "explanation": "정답: 공유결합\n\n노트 문장:\n(C와 N이 서로 전자 공유 →「공유결합」)\n\n근거: 강의노트 p.28 (교수님 빈칸)"
+   "explanation": "정답: 공유결합\n\n노트 원문 (빈칸 채움):\n· 단백질의 구조\n▶ (C와 N이 서로 전자 공유 →「공유결합」)\n   · 모든 polypeptide는 특이한 아미노산 서열을 갖음\n   · 그 서열에 의해 polypeptide의 3차 구조 및 기능 결정\n\n근거: 강의노트 p.28 (교수님 빈칸)"
+  },
+  {
+   "id": 4,
+   "question": "[단백질 · 단백질의 구조 · p.28] ( ? )에 들어갈 말은?\n\n· 단백질의 구조\n▶ （ ? ）\n   · α-helix(나선구조),β-sheet(병풍구조), random coil",
+   "answer": [
+    "2차 구조 (secondary structure)",
+    "2차 구조",
+    "secondary structure",
+    "2차 구조secondary structure"
+   ],
+   "explanation": "정답: 2차 구조 (secondary structure)\n인정하는 답: 2차 구조 (secondary structure) / 2차 구조 / secondary structure\n\n노트 원문 (빈칸 채움):\n· 단백질의 구조\n▶ 「2차 구조 (secondary structure)」\n   · α-helix(나선구조),β-sheet(병풍구조), random coil\n\n근거: 강의노트 p.28 (교수님 빈칸)"
+  },
+  {
+   "id": 5,
+   "question": "[단백질 · 단백질의 구조 · p.28] ①에 들어갈 말은?\n\n· 단백질의 구조\n· 2차 구조 (secondary structure)\n▶ （①）(나선구조),（②）(병풍구조), random coil",
+   "answer": [
+    "α-helix",
+    "알파-헬릭스",
+    "알파 헬릭스",
+    "알파헬릭스",
+    "αhelix"
+   ],
+   "explanation": "정답: α-helix\n인정하는 답: α-helix / 알파-헬릭스 / 알파 헬릭스 / 알파헬릭스\n같은 줄 빈칸 정답: ① α-helix, ② β-sheet\n\n노트 원문 (빈칸 채움):\n· 단백질의 구조\n· 2차 구조 (secondary structure)\n▶ 「α-helix」(나선구조),「β-sheet」(병풍구조), random coil\n\n근거: 강의노트 p.28 (교수님 빈칸)"
+  },
+  {
+   "id": 6,
+   "question": "[단백질 · 단백질의 구조 · p.28] ②에 들어갈 말은?\n\n· 단백질의 구조\n· 2차 구조 (secondary structure)\n▶ （①）(나선구조),（②）(병풍구조), random coil",
+   "answer": [
+    "β-sheet",
+    "베타-시트",
+    "베타 시트",
+    "베타시트",
+    "βsheet"
+   ],
+   "explanation": "정답: β-sheet\n인정하는 답: β-sheet / 베타-시트 / 베타 시트 / 베타시트\n같은 줄 빈칸 정답: ① α-helix, ② β-sheet\n\n노트 원문 (빈칸 채움):\n· 단백질의 구조\n· 2차 구조 (secondary structure)\n▶ 「α-helix」(나선구조),「β-sheet」(병풍구조), random coil\n\n근거: 강의노트 p.28 (교수님 빈칸)"
+  },
+  {
+   "id": 7,
+   "question": "[단백질 · 단백질의 구조 · p.28] ( ? )에 들어갈 말은?\n\n· 단백질의 구조\n▶ （ ? ）\n   · 다양한 2차 구조가 축적되어 3차 구조를 이룸\n   · 2차 구조 (α-helix, β-sheet) + 이온결합, 수소결합, 소수결합, S-S결합, 정전기적 인력, 킬레이트 결합\n   · 비극성 곁사슬을 중심부분으로, 외측에는 극성",
+   "answer": [
+    "3차 구조 (tertiary structure)",
+    "3차 구조",
+    "tertiary structure",
+    "3차 구조tertiary structure"
+   ],
+   "explanation": "정답: 3차 구조 (tertiary structure)\n인정하는 답: 3차 구조 (tertiary structure) / 3차 구조 / tertiary structure\n\n노트 원문 (빈칸 채움):\n· 단백질의 구조\n▶ 「3차 구조 (tertiary structure)」\n   · 다양한 2차 구조가 축적되어 3차 구조를 이룸\n   · 2차 구조 (α-helix, β-sheet) + 이온결합, 수소결합, 소수결합, S-S결합, 정전기적 인력, 킬레이트 결합\n   · 비극성 곁사슬을 중심부분으로, 외측에는 극성\n\n근거: 강의노트 p.28 (교수님 빈칸)"
+  },
+  {
+   "id": 8,
+   "question": "[단백질 · 단백질의 구조 · p.28] ( ? )에 들어갈 말은?\n\n· 단백질의 구조\n▶ （ ? ）\n   · 3차 구조를 가진 단백질 분자가 회합하여 전체로서 하나의 생리 기능을 발휘하는 단백질",
+   "answer": [
+    "4차 구조 (quaternary structure)",
+    "4차 구조",
+    "quaternary structure",
+    "4차 구조quaternary structure"
+   ],
+   "explanation": "정답: 4차 구조 (quaternary structure)\n인정하는 답: 4차 구조 (quaternary structure) / 4차 구조 / quaternary structure\n\n노트 원문 (빈칸 채움):\n· 단백질의 구조\n▶ 「4차 구조 (quaternary structure)」\n   · 3차 구조를 가진 단백질 분자가 회합하여 전체로서 하나의 생리 기능을 발휘하는 단백질\n\n근거: 강의노트 p.28 (교수님 빈칸)"
   },
   {
    "id": 9,
-   "question": "[단백질 · 단백질의 구조 · p.28] ①에 들어갈 말은?\n\n· 단백질의 구조\n▶ （①）(（②）structure)\n   · （　　）(나선구조),（　　）(병풍구조), random coil",
-   "answer": [
-    "2차 구조"
-   ],
-   "explanation": "정답: 2차 구조\n\n노트 문장:\n「2차 구조」(「secondary」structure)\n\n근거: 강의노트 p.28 (교수님 빈칸)"
-  },
-  {
-   "id": 10,
-   "question": "[단백질 · 단백질의 구조 · p.28] ②에 들어갈 말은?\n\n· 단백질의 구조\n▶ （①）(（②）structure)\n   · （　　）(나선구조),（　　）(병풍구조), random coil",
-   "answer": [
-    "secondary"
-   ],
-   "explanation": "정답: secondary\n\n노트 문장:\n「2차 구조」(「secondary」structure)\n\n근거: 강의노트 p.28 (교수님 빈칸)"
-  },
-  {
-   "id": 11,
-   "question": "[단백질 · 단백질의 구조 · p.28] ①에 들어갈 말은?\n\n· 단백질의 구조\n· （　　）(（　　）structure)\n▶ （①）(나선구조),（②）(병풍구조), random coil",
-   "answer": [
-    "α-helix"
-   ],
-   "explanation": "정답: α-helix\n\n노트 문장:\n「α-helix」(나선구조),「β-sheet」(병풍구조), random coil\n\n근거: 강의노트 p.28 (교수님 빈칸)"
-  },
-  {
-   "id": 12,
-   "question": "[단백질 · 단백질의 구조 · p.28] ②에 들어갈 말은?\n\n· 단백질의 구조\n· （　　）(（　　）structure)\n▶ （①）(나선구조),（②）(병풍구조), random coil",
-   "answer": [
-    "β-sheet"
-   ],
-   "explanation": "정답: β-sheet\n\n노트 문장:\n「α-helix」(나선구조),「β-sheet」(병풍구조), random coil\n\n근거: 강의노트 p.28 (교수님 빈칸)"
-  },
-  {
-   "id": 13,
-   "question": "[단백질 · 단백질의 구조 · p.28] ①에 들어갈 말은?\n\n· 단백질의 구조\n▶ （①）(（②）structure)\n   · 다양한 2차 구조가 축적되어 3차 구조를 이룸\n   · 2차 구조 (α-helix, β-sheet) + 이온결합, 수소결합, 소수결합, S-S결합, 정전기적 인력, 킬레이\n   · 트 결합",
-   "answer": [
-    "3차 구조"
-   ],
-   "explanation": "정답: 3차 구조\n\n노트 문장:\n「3차 구조」(「tertiary」structure)\n\n근거: 강의노트 p.28 (교수님 빈칸)"
-  },
-  {
-   "id": 14,
-   "question": "[단백질 · 단백질의 구조 · p.28] ②에 들어갈 말은?\n\n· 단백질의 구조\n▶ （①）(（②）structure)\n   · 다양한 2차 구조가 축적되어 3차 구조를 이룸\n   · 2차 구조 (α-helix, β-sheet) + 이온결합, 수소결합, 소수결합, S-S결합, 정전기적 인력, 킬레이\n   · 트 결합",
-   "answer": [
-    "tertiary"
-   ],
-   "explanation": "정답: tertiary\n\n노트 문장:\n「3차 구조」(「tertiary」structure)\n\n근거: 강의노트 p.28 (교수님 빈칸)"
-  },
-  {
-   "id": 15,
-   "question": "[단백질 · 단백질의 구조 · p.28] ①에 들어갈 말은?\n\n· 단백질의 구조\n▶ （①）(（②）structure)\n   · 3차 구조를 가진 단백질 분자가 회합하여 전체로서 하나의 생리 기능을 발휘하는 단백질",
-   "answer": [
-    "4차 구조"
-   ],
-   "explanation": "정답: 4차 구조\n\n노트 문장:\n「4차 구조」(「quaternary」structure)\n\n근거: 강의노트 p.28 (교수님 빈칸)"
-  },
-  {
-   "id": 16,
-   "question": "[단백질 · 단백질의 구조 · p.28] ②에 들어갈 말은?\n\n· 단백질의 구조\n▶ （①）(（②）structure)\n   · 3차 구조를 가진 단백질 분자가 회합하여 전체로서 하나의 생리 기능을 발휘하는 단백질",
-   "answer": [
-    "quaternary"
-   ],
-   "explanation": "정답: quaternary\n\n노트 문장:\n「4차 구조」(「quaternary」structure)\n\n근거: 강의노트 p.28 (교수님 빈칸)"
-  },
-  {
-   "id": 17,
-   "question": "[단백질 · 단백질의 성질 · p.28] ( ? )에 들어갈 말은?\n\n· (1) 분자의 크기\n▶ 단백질:（ ? ）성질",
+   "question": "[단백질 · 단백질의 성질 · p.28] ( ? )에 들어갈 말은?\n\n· (1) 분자의 크기\n▶ 단백질:（ ? ）성질\n   · → 동식물의 세포막 같은 반투막을 통과하지 못함\n   · → 투석 (dialysis)에 의해 공존하는 무기염과 같은 저분자 물질 제거하여 단백질 정제",
    "answer": [
     "친수성 콜로이드"
    ],
-   "explanation": "정답: 친수성 콜로이드\n\n노트 문장:\n단백질:「친수성 콜로이드」성질\n\n근거: 강의노트 p.28 (교수님 빈칸)"
+   "explanation": "정답: 친수성 콜로이드\n\n노트 원문 (빈칸 채움):\n· (1) 분자의 크기\n▶ 단백질:「친수성 콜로이드」성질\n   · → 동식물의 세포막 같은 반투막을 통과하지 못함\n   · → 투석 (dialysis)에 의해 공존하는 무기염과 같은 저분자 물질 제거하여 단백질 정제\n\n근거: 강의노트 p.28 (교수님 빈칸)"
   },
   {
-   "id": 18,
+   "id": 10,
    "question": "[단백질 · 단백질의 성질 · p.29] ①에 들어갈 말은?\n\n· (2) 용해도\n▶ （①）(pI): 용해도 가장 낮아짐（②）",
    "answer": [
     "등전점"
    ],
-   "explanation": "정답: 등전점\n\n노트 문장:\n「등전점」(pI): 용해도 가장 낮아짐「(양, 음전하 상쇄)」\n\n근거: 강의노트 p.29 (교수님 빈칸)"
+   "explanation": "정답: 등전점\n같은 줄 빈칸 정답: ① 등전점, ② (양, 음전하 상쇄)\n\n노트 원문 (빈칸 채움):\n· (2) 용해도\n▶ 「등전점」(pI): 용해도 가장 낮아짐「(양, 음전하 상쇄)」\n\n근거: 강의노트 p.29 (교수님 빈칸)"
   },
   {
-   "id": 19,
+   "id": 11,
    "question": "[단백질 · 단백질의 성질 · p.29] ②에 들어갈 말은?\n\n· (2) 용해도\n▶ （①）(pI): 용해도 가장 낮아짐（②）",
    "answer": [
     "(양, 음전하 상쇄)",
     "양, 음전하 상쇄"
    ],
-   "explanation": "정답: (양, 음전하 상쇄)\n\n노트 문장:\n「등전점」(pI): 용해도 가장 낮아짐「(양, 음전하 상쇄)」\n\n근거: 강의노트 p.29 (교수님 빈칸)"
+   "explanation": "정답: (양, 음전하 상쇄)\n인정하는 답: (양, 음전하 상쇄) / 양, 음전하 상쇄\n같은 줄 빈칸 정답: ① 등전점, ② (양, 음전하 상쇄)\n\n노트 원문 (빈칸 채움):\n· (2) 용해도\n▶ 「등전점」(pI): 용해도 가장 낮아짐「(양, 음전하 상쇄)」\n\n근거: 강의노트 p.29 (교수님 빈칸)"
   },
   {
-   "id": 20,
+   "id": 12,
    "question": "[단백질 · 단백질의 성질 · p.29] ( ? )에 들어갈 말은?\n\n· (2) 용해도\n▶ 염용 (（ ? ）) 효과: 염류용액에 잘 녹음",
    "answer": [
     "salting in"
    ],
-   "explanation": "정답: salting in\n\n노트 문장:\n염용 (「salting in」) 효과: 염류용액에 잘 녹음\n\n근거: 강의노트 p.29 (교수님 빈칸)"
+   "explanation": "정답: salting in\n\n노트 원문 (빈칸 채움):\n· (2) 용해도\n▶ 염용 (「salting in」) 효과: 염류용액에 잘 녹음\n\n근거: 강의노트 p.29 (교수님 빈칸)"
   },
   {
-   "id": 21,
+   "id": 13,
    "question": "[단백질 · 단백질의 성질 · p.29] ( ? )에 들어갈 말은?\n\n· (2) 용해도\n▶ 염석 (（ ? ）) 효과: 농도가 높은 염류용액에서 용해도 감소되어 침전됨",
    "answer": [
     "salting out"
    ],
-   "explanation": "정답: salting out\n\n노트 문장:\n염석 (「salting out」) 효과: 농도가 높은 염류용액에서 용해도 감소되어 침전됨\n\n근거: 강의노트 p.29 (교수님 빈칸)"
+   "explanation": "정답: salting out\n\n노트 원문 (빈칸 채움):\n· (2) 용해도\n▶ 염석 (「salting out」) 효과: 농도가 높은 염류용액에서 용해도 감소되어 침전됨\n\n근거: 강의노트 p.29 (교수님 빈칸)"
   },
   {
-   "id": 22,
-   "question": "[단백질 · 단백질의 성질 · p.29] ( ? )에 들어갈 말은?\n\n▶ (4)（ ? ）\n   · 용액의 pH에 의해（　　）: -NH₃⁺,（　　）: -COO- 증가\n   · 단백질분자 중에 양전하와 음전하의 양이 같게 되어 분자 전체로서는 전기적으로 중성이 되는\n   · pH",
+   "id": 14,
+   "question": "[단백질 · 단백질의 성질 · p.29] ( ? )에 들어갈 말은?\n\n▶ (4)（ ? ）\n   · 용액의 pH에 의해산성: -NH₃⁺,알칼리성: -COO- 증가\n   · 단백질분자 중에 양전하와 음전하의 양이 같게 되어 분자 전체로서는 전기적으로 중성이 되는 pH\n   · → 등전점 (isoelectric point, pI)",
    "answer": [
     "등전점"
    ],
-   "explanation": "정답: 등전점\n\n노트 문장:\n(4)「등전점」\n\n근거: 강의노트 p.29 (교수님 빈칸)"
+   "explanation": "정답: 등전점\n\n노트 원문 (빈칸 채움):\n▶ (4)「등전점」\n   · 용액의 pH에 의해산성: -NH₃⁺,알칼리성: -COO- 증가\n   · 단백질분자 중에 양전하와 음전하의 양이 같게 되어 분자 전체로서는 전기적으로 중성이 되는 pH\n   · → 등전점 (isoelectric point, pI)\n\n근거: 강의노트 p.29 (교수님 빈칸)"
   },
   {
-   "id": 23,
-   "question": "[단백질 · 단백질의 성질 · p.29] ①에 들어갈 말은?\n\n· (4)（　　）\n▶ 용액의 pH에 의해（①）: -NH₃⁺,（②）: -COO- 증가",
+   "id": 15,
+   "question": "[단백질 · 단백질의 성질 · p.29] ①에 들어갈 말은?\n\n· (4)등전점\n▶ 용액의 pH에 의해（①）: -NH₃⁺,（②）: -COO- 증가",
    "answer": [
     "산성"
    ],
-   "explanation": "정답: 산성\n\n노트 문장:\n용액의 pH에 의해「산성」: -NH₃⁺,「알칼리성」: -COO- 증가\n\n근거: 강의노트 p.29 (교수님 빈칸)"
+   "explanation": "정답: 산성\n같은 줄 빈칸 정답: ① 산성, ② 알칼리성\n\n노트 원문 (빈칸 채움):\n· (4)등전점\n▶ 용액의 pH에 의해「산성」: -NH₃⁺,「알칼리성」: -COO- 증가\n\n근거: 강의노트 p.29 (교수님 빈칸)"
   },
   {
-   "id": 24,
-   "question": "[단백질 · 단백질의 성질 · p.29] ②에 들어갈 말은?\n\n· (4)（　　）\n▶ 용액의 pH에 의해（①）: -NH₃⁺,（②）: -COO- 증가",
+   "id": 16,
+   "question": "[단백질 · 단백질의 성질 · p.29] ②에 들어갈 말은?\n\n· (4)등전점\n▶ 용액의 pH에 의해（①）: -NH₃⁺,（②）: -COO- 증가",
    "answer": [
     "알칼리성"
    ],
-   "explanation": "정답: 알칼리성\n\n노트 문장:\n용액의 pH에 의해「산성」: -NH₃⁺,「알칼리성」: -COO- 증가\n\n근거: 강의노트 p.29 (교수님 빈칸)"
+   "explanation": "정답: 알칼리성\n같은 줄 빈칸 정답: ① 산성, ② 알칼리성\n\n노트 원문 (빈칸 채움):\n· (4)등전점\n▶ 용액의 pH에 의해「산성」: -NH₃⁺,「알칼리성」: -COO- 증가\n\n근거: 강의노트 p.29 (교수님 빈칸)"
+  },
+  {
+   "id": 17,
+   "question": "[단백질 · 단백질의 성질 · p.29] ①에 들어갈 말은?\n\n· (5) 전기영동\n▶ 용액 중의 단백질은 등전점보다 산성 쪽에서는（①）으로, 알칼리성에서는（②）으로 하전됨\n   · → 각각음극과양극으로 이동, 등전점에서는 이동x\n   · → 단백질의 이동현상\n   · →전기영동(electrophoresis)",
+   "answer": [
+    "양(+)",
+    "양",
+    "양+"
+   ],
+   "explanation": "정답: 양(+)\n인정하는 답: 양(+) / 양 / 양+\n같은 줄 빈칸 정답: ① 양(+), ② 음(-)\n\n노트 원문 (빈칸 채움):\n· (5) 전기영동\n▶ 용액 중의 단백질은 등전점보다 산성 쪽에서는「양(+)」으로, 알칼리성에서는「음(-)」으로 하전됨\n   · → 각각음극과양극으로 이동, 등전점에서는 이동x\n   · → 단백질의 이동현상\n   · →전기영동(electrophoresis)\n\n근거: 강의노트 p.29 (교수님 빈칸)"
+  },
+  {
+   "id": 18,
+   "question": "[단백질 · 단백질의 성질 · p.29] ②에 들어갈 말은?\n\n· (5) 전기영동\n▶ 용액 중의 단백질은 등전점보다 산성 쪽에서는（①）으로, 알칼리성에서는（②）으로 하전됨\n   · → 각각음극과양극으로 이동, 등전점에서는 이동x\n   · → 단백질의 이동현상\n   · →전기영동(electrophoresis)",
+   "answer": [
+    "음(-)",
+    "음",
+    "-",
+    "음-",
+    "음()"
+   ],
+   "explanation": "정답: 음(-)\n인정하는 답: 음(-) / 음 / - / 음-\n같은 줄 빈칸 정답: ① 양(+), ② 음(-)\n\n노트 원문 (빈칸 채움):\n· (5) 전기영동\n▶ 용액 중의 단백질은 등전점보다 산성 쪽에서는「양(+)」으로, 알칼리성에서는「음(-)」으로 하전됨\n   · → 각각음극과양극으로 이동, 등전점에서는 이동x\n   · → 단백질의 이동현상\n   · →전기영동(electrophoresis)\n\n근거: 강의노트 p.29 (교수님 빈칸)"
+  },
+  {
+   "id": 19,
+   "question": "[단백질 · 단백질의 성질 · p.29] ①에 들어갈 말은?\n\n▶ → 각각（①）과（②）으로 이동, 등전점에서는 이동x\n   · → 단백질의 이동현상\n   · →전기영동(electrophoresis)\n   · 전기영동 이동정도는 전하의 대소, 분자의 크기, 모양, 수화 등에 관계",
+   "answer": [
+    "음극"
+   ],
+   "explanation": "정답: 음극\n같은 줄 빈칸 정답: ① 음극, ② 양극\n\n노트 원문 (빈칸 채움):\n▶ → 각각「음극」과「양극」으로 이동, 등전점에서는 이동x\n   · → 단백질의 이동현상\n   · →전기영동(electrophoresis)\n   · 전기영동 이동정도는 전하의 대소, 분자의 크기, 모양, 수화 등에 관계\n\n근거: 강의노트 p.29 (교수님 빈칸)"
+  },
+  {
+   "id": 20,
+   "question": "[단백질 · 단백질의 성질 · p.29] ②에 들어갈 말은?\n\n▶ → 각각（①）과（②）으로 이동, 등전점에서는 이동x\n   · → 단백질의 이동현상\n   · →전기영동(electrophoresis)\n   · 전기영동 이동정도는 전하의 대소, 분자의 크기, 모양, 수화 등에 관계",
+   "answer": [
+    "양극"
+   ],
+   "explanation": "정답: 양극\n같은 줄 빈칸 정답: ① 음극, ② 양극\n\n노트 원문 (빈칸 채움):\n▶ → 각각「음극」과「양극」으로 이동, 등전점에서는 이동x\n   · → 단백질의 이동현상\n   · →전기영동(electrophoresis)\n   · 전기영동 이동정도는 전하의 대소, 분자의 크기, 모양, 수화 등에 관계\n\n근거: 강의노트 p.29 (교수님 빈칸)"
+  },
+  {
+   "id": 21,
+   "question": "[단백질 · → 각각음극과양극으로 이동, 등전점에서는 이동x · p.29] ( ? )에 들어갈 말은?\n\n▶ →（ ? ）(electrophoresis)\n   · 전기영동 이동정도는 전하의 대소, 분자의 크기, 모양, 수화 등에 관계\n   · 단백질의 등전점 측정, 단백질 분리, 정제, 순도 검정에 이용\n   · (6) 염 형성",
+   "answer": [
+    "전기영동"
+   ],
+   "explanation": "정답: 전기영동\n\n노트 원문 (빈칸 채움):\n▶ →「전기영동」(electrophoresis)\n   · 전기영동 이동정도는 전하의 대소, 분자의 크기, 모양, 수화 등에 관계\n   · 단백질의 등전점 측정, 단백질 분리, 정제, 순도 검정에 이용\n   · (6) 염 형성\n\n근거: 강의노트 p.29 (교수님 빈칸)"
+  },
+  {
+   "id": 22,
+   "question": "[단백질 · →전기영동(electrophoresis) · p.30] ( ? )에 들어갈 말은?\n\n· (8) 단백질의 정색 반응\n▶ 뷰렛 (Biuret)（ ? ）단백질, polypeptides\n   · CuSO (1~2 방울)",
+   "answer": [
+    "적자색"
+   ],
+   "explanation": "정답: 적자색\n\n노트 원문 (빈칸 채움):\n· (8) 단백질의 정색 반응\n▶ 뷰렛 (Biuret)「적자색」단백질, polypeptides\n   · CuSO (1~2 방울)\n\n근거: 강의노트 p.30 (교수님 빈칸)"
+  },
+  {
+   "id": 23,
+   "question": "[단백질 · →전기영동(electrophoresis) · p.30] ( ? )에 들어갈 말은?\n\n· (8) 단백질의 정색 반응\n· 닌히드린 단백질용액 + 1% 닌히드린시약 α-아미노산(펩티드, 단백\n▶ （ ? ）",
+   "answer": [
+    "적자색"
+   ],
+   "explanation": "정답: 적자색\n\n노트 원문 (빈칸 채움):\n· (8) 단백질의 정색 반응\n· 닌히드린 단백질용액 + 1% 닌히드린시약 α-아미노산(펩티드, 단백\n▶ 「적자색」\n\n근거: 강의노트 p.30 (교수님 빈칸)"
+  },
+  {
+   "id": 24,
+   "question": "[단백질 · 단백질의 분류 · p.31] ( ? )에 들어갈 말은?\n\n· 단백질의 분류\n▶ （ ? ）에 따라\n   · 단순 단백질\n   · 복합 단백질\n   · 유도 단백질",
+   "answer": [
+    "이화학적 성질"
+   ],
+   "explanation": "정답: 이화학적 성질\n\n노트 원문 (빈칸 채움):\n· 단백질의 분류\n▶ 「이화학적 성질」에 따라\n   · 단순 단백질\n   · 복합 단백질\n   · 유도 단백질\n\n근거: 강의노트 p.31 (교수님 빈칸)"
+  },
+  {
+   "id": 25,
+   "question": "[단백질 · 단백질의 분류 · p.31] ( ? )에 들어갈 말은?\n\n· 단백질의 분류\n▶ （ ? ）에 따라\n   · 섬유상 단백질\n   · 구상 단백질",
+   "answer": [
+    "구조"
+   ],
+   "explanation": "정답: 구조\n\n노트 원문 (빈칸 채움):\n· 단백질의 분류\n▶ 「구조」에 따라\n   · 섬유상 단백질\n   · 구상 단백질\n\n근거: 강의노트 p.31 (교수님 빈칸)"
+  },
+  {
+   "id": 26,
+   "question": "[단백질 · 단백질의 분류 · p.31] ( ? )에 들어갈 말은?\n\n· 단백질의 분류\n▶ （ ? ）에 따라\n   · 식물성 단백질\n   · 동물성 단백질",
+   "answer": [
+    "출처"
+   ],
+   "explanation": "정답: 출처\n\n노트 원문 (빈칸 채움):\n· 단백질의 분류\n▶ 「출처」에 따라\n   · 식물성 단백질\n   · 동물성 단백질\n\n근거: 강의노트 p.31 (교수님 빈칸)"
+  },
+  {
+   "id": 27,
+   "question": "[단백질 · 단순단백질: 아미노산으로만 구성 · p.31] ( ? )에 들어갈 말은?\n\n▶ (1)（ ? ）\n   · 물, 염류용액, 묽은 산/알칼리에 잘 녹음\n   · 가열에 의해 응고, 포화 황산암모늄 ((NH )) SO 에 침전\n   · 동물성:ovalbumin(난백),lactalbumin(우유),serumalbumin(혈청),myogen(근육)",
+   "answer": [
+    "알부민 (albumin)",
+    "알부민",
+    "albumin",
+    "알부민albumin"
+   ],
+   "explanation": "정답: 알부민 (albumin)\n인정하는 답: 알부민 (albumin) / 알부민 / albumin\n\n노트 원문 (빈칸 채움):\n▶ (1)「알부민 (albumin)」\n   · 물, 염류용액, 묽은 산/알칼리에 잘 녹음\n   · 가열에 의해 응고, 포화 황산암모늄 ((NH )) SO 에 침전\n   · 동물성:ovalbumin(난백),lactalbumin(우유),serumalbumin(혈청),myogen(근육)\n\n근거: 강의노트 p.31 (교수님 빈칸)"
+  },
+  {
+   "id": 28,
+   "question": "[단백질 · 단순단백질: 아미노산으로만 구성 · p.31] ①에 들어갈 말은?\n\n· (1)알부민 (albumin)\n▶ 동물성:（①）(난백),（②）(우유),（③）(혈청),（④）(근육)",
+   "answer": [
+    "ovalbumin"
+   ],
+   "explanation": "정답: ovalbumin\n같은 줄 빈칸 정답: ① ovalbumin, ② lactalbumin, ③ serumalbumin, ④ myogen\n\n노트 원문 (빈칸 채움):\n· (1)알부민 (albumin)\n▶ 동물성:「ovalbumin」(난백),「lactalbumin」(우유),「serumalbumin」(혈청),「myogen」(근육)\n\n근거: 강의노트 p.31 (교수님 빈칸)"
+  },
+  {
+   "id": 29,
+   "question": "[단백질 · 단순단백질: 아미노산으로만 구성 · p.31] ②에 들어갈 말은?\n\n· (1)알부민 (albumin)\n▶ 동물성:（①）(난백),（②）(우유),（③）(혈청),（④）(근육)",
+   "answer": [
+    "lactalbumin"
+   ],
+   "explanation": "정답: lactalbumin\n같은 줄 빈칸 정답: ① ovalbumin, ② lactalbumin, ③ serumalbumin, ④ myogen\n\n노트 원문 (빈칸 채움):\n· (1)알부민 (albumin)\n▶ 동물성:「ovalbumin」(난백),「lactalbumin」(우유),「serumalbumin」(혈청),「myogen」(근육)\n\n근거: 강의노트 p.31 (교수님 빈칸)"
   }
  ]
 }

@@ -9,7 +9,7 @@
    "answer": [
     "4 분자 heme"
    ],
-   "explanation": "정답: 4 분자 heme\n\n노트 문장:\n「4 분자 heme」+「1 분자 globin」\n\n근거: 강의노트 p.67 (교수님 빈칸)"
+   "explanation": "정답: 4 분자 heme\n같은 줄 빈칸 정답: ① 4 분자 heme, ② 1 분자 globin\n\n노트 원문 (빈칸 채움):\n· Hemoglobin\n▶ 「4 분자 heme」+「1 분자 globin」\n\n근거: 강의노트 p.67 (교수님 빈칸)"
   },
   {
    "id": 2,
@@ -17,7 +17,7 @@
    "answer": [
     "1 분자 globin"
    ],
-   "explanation": "정답: 1 분자 globin\n\n노트 문장:\n「4 분자 heme」+「1 분자 globin」\n\n근거: 강의노트 p.67 (교수님 빈칸)"
+   "explanation": "정답: 1 분자 globin\n같은 줄 빈칸 정답: ① 4 분자 heme, ② 1 분자 globin\n\n노트 원문 (빈칸 채움):\n· Hemoglobin\n▶ 「4 분자 heme」+「1 분자 globin」\n\n근거: 강의노트 p.67 (교수님 빈칸)"
   },
   {
    "id": 3,
@@ -25,7 +25,7 @@
    "answer": [
     "갈변"
    ],
-   "explanation": "정답: 갈변\n\n노트 문장:\n「갈변」(Browning)\n\n근거: 강의노트 p.68 (교수님 빈칸)"
+   "explanation": "정답: 갈변\n\n노트 원문 (빈칸 채움):\n· 9. 식품의 갈변반응\n▶ 「갈변」(Browning)\n   · – 가공 식품의 색깔이 가공, 저장 중에 갈색 또는 흑갈색으로 변화하는 과정\n\n근거: 강의노트 p.68 (교수님 빈칸)"
   },
   {
    "id": 4,
@@ -33,7 +33,7 @@
    "answer": [
     "냄새와 맛"
    ],
-   "explanation": "정답: 냄새와 맛\n\n노트 문장:\n– 식품의「냄새와 맛」에 영향\n\n근거: 강의노트 p.68 (교수님 빈칸)"
+   "explanation": "정답: 냄새와 맛\n\n노트 원문 (빈칸 채움):\n· 9. 식품의 갈변반응\n· 갈변 반응 (Browning Reaction)\n▶ – 식품의「냄새와 맛」에 영향\n\n근거: 강의노트 p.68 (교수님 빈칸)"
   },
   {
    "id": 5,
@@ -41,15 +41,16 @@
    "answer": [
     "Enzymatic"
    ],
-   "explanation": "정답: Enzymatic\n\n노트 문장:\n「Enzymatic」Browning\n\n근거: 강의노트 p.68 (교수님 빈칸)"
+   "explanation": "정답: Enzymatic\n\n노트 원문 (빈칸 채움):\n· 9. 식품의 갈변반응\n▶ 「Enzymatic」Browning\n\n근거: 강의노트 p.68 (교수님 빈칸)"
   },
   {
    "id": 6,
    "question": "[갈변 · 기타 · p.68] ( ? )에 들어갈 말은?\n\n· 9. 식품의 갈변반응\n▶ （ ? ）Browning: Maillard Reaction, Caramelization",
    "answer": [
-    "Non-Enzymatic"
+    "Non-Enzymatic",
+    "NonEnzymatic"
    ],
-   "explanation": "정답: Non-Enzymatic\n\n노트 문장:\n「Non-Enzymatic」Browning: Maillard Reaction, Caramelization\n\n근거: 강의노트 p.68 (교수님 빈칸)"
+   "explanation": "정답: Non-Enzymatic\n인정하는 답: Non-Enzymatic / NonEnzymatic\n\n노트 원문 (빈칸 채움):\n· 9. 식품의 갈변반응\n▶ 「Non-Enzymatic」Browning: Maillard Reaction, Caramelization\n\n근거: 강의노트 p.68 (교수님 빈칸)"
   },
   {
    "id": 7,
@@ -57,7 +58,7 @@
    "answer": [
     "Polyphenol oxidase"
    ],
-   "explanation": "정답: Polyphenol oxidase\n\n노트 문장:\n「Polyphenol oxidase」(PPO)에 의한 갈변 반응\n\n근거: 강의노트 p.68 (교수님 빈칸)"
+   "explanation": "정답: Polyphenol oxidase\n\n노트 원문 (빈칸 채움):\n· Enzymatic Browning\n▶ 「Polyphenol oxidase」(PPO)에 의한 갈변 반응\n\n근거: 강의노트 p.68 (교수님 빈칸)"
   },
   {
    "id": 8,
@@ -65,7 +66,7 @@
    "answer": [
     "감자"
    ],
-   "explanation": "정답: 감자\n\n노트 문장:\n채소나 과실류, 특히「감자」의 갈변 원인\n\n근거: 강의노트 p.68 (교수님 빈칸)"
+   "explanation": "정답: 감자\n\n노트 원문 (빈칸 채움):\n· Enzymatic Browning\n· Browning Reaction by Tyrosinase\n▶ 채소나 과실류, 특히「감자」의 갈변 원인\n\n근거: 강의노트 p.68 (교수님 빈칸)"
   },
   {
    "id": 9,
@@ -73,7 +74,7 @@
    "answer": [
     "Melanin"
    ],
-   "explanation": "정답: Melanin\n\n노트 문장:\nTyrosine → DOPA → DOPA quinone →「Melanin」\n\n근거: 강의노트 p.68 (교수님 빈칸)"
+   "explanation": "정답: Melanin\n\n노트 원문 (빈칸 채움):\n· Enzymatic Browning\n· Browning Reaction by Tyrosinase\n▶ Tyrosine → DOPA → DOPA quinone →「Melanin」\n\n근거: 강의노트 p.68 (교수님 빈칸)"
   },
   {
    "id": 10,
@@ -81,7 +82,7 @@
    "answer": [
     "0.6~0.7"
    ],
-   "explanation": "정답: 0.6~0.7\n\n노트 문장:\n• Aw「0.6~0.7」에서 최대, Aw 0.8~1에서 반응 저하\n\n근거: 강의노트 p.69 (교수님 빈칸)"
+   "explanation": "정답: 0.6~0.7\n\n노트 원문 (빈칸 채움):\n· Maillard Reaction 영향 요인\n· (3) 수분활성도\n▶ • Aw「0.6~0.7」에서 최대, Aw 0.8~1에서 반응 저하\n\n근거: 강의노트 p.69 (교수님 빈칸)"
   },
   {
    "id": 11,
@@ -89,7 +90,7 @@
    "answer": [
     "염기성"
    ],
-   "explanation": "정답: 염기성\n\n노트 문장:\n•「염기성」아미노산 (「lysine, arginine」)\n\n근거: 강의노트 p.69 (교수님 빈칸)"
+   "explanation": "정답: 염기성\n같은 줄 빈칸 정답: ① 염기성, ② lysine, arginine\n\n노트 원문 (빈칸 채움):\n· Maillard Reaction 영향 요인\n· (5) 아미노산의 종류\n▶ •「염기성」아미노산 (「lysine, arginine」)\n\n근거: 강의노트 p.69 (교수님 빈칸)"
   },
   {
    "id": 12,
@@ -97,7 +98,7 @@
    "answer": [
     "lysine, arginine"
    ],
-   "explanation": "정답: lysine, arginine\n\n노트 문장:\n•「염기성」아미노산 (「lysine, arginine」)\n\n근거: 강의노트 p.69 (교수님 빈칸)"
+   "explanation": "정답: lysine, arginine\n같은 줄 빈칸 정답: ① 염기성, ② lysine, arginine\n\n노트 원문 (빈칸 채움):\n· Maillard Reaction 영향 요인\n· (5) 아미노산의 종류\n▶ •「염기성」아미노산 (「lysine, arginine」)\n\n근거: 강의노트 p.69 (교수님 빈칸)"
   },
   {
    "id": 13,
@@ -105,7 +106,7 @@
    "answer": [
     "구리, 철"
    ],
-   "explanation": "정답: 구리, 철\n\n노트 문장:\n•「구리, 철」→ 반응촉진\n\n근거: 강의노트 p.69 (교수님 빈칸)"
+   "explanation": "정답: 구리, 철\n\n노트 원문 (빈칸 채움):\n· Maillard Reaction 영향 요인\n· (6) 금속이온\n▶ •「구리, 철」→ 반응촉진\n\n근거: 강의노트 p.69 (교수님 빈칸)"
   },
   {
    "id": 14,
@@ -113,7 +114,7 @@
    "answer": [
     "환원당"
    ],
-   "explanation": "정답: 환원당\n\n노트 문장:\n–「환원당」+「가열」→ aldose형의 환원당 → ketose형\n\n근거: 강의노트 p.70 (교수님 빈칸)"
+   "explanation": "정답: 환원당\n같은 줄 빈칸 정답: ① 환원당, ② 가열\n\n노트 원문 (빈칸 채움):\n· Caramelization\n· 초기단계\n▶ –「환원당」+「가열」→ aldose형의 환원당 → ketose형\n\n근거: 강의노트 p.70 (교수님 빈칸)"
   },
   {
    "id": 15,
@@ -121,7 +122,7 @@
    "answer": [
     "가열"
    ],
-   "explanation": "정답: 가열\n\n노트 문장:\n–「환원당」+「가열」→ aldose형의 환원당 → ketose형\n\n근거: 강의노트 p.70 (교수님 빈칸)"
+   "explanation": "정답: 가열\n같은 줄 빈칸 정답: ① 환원당, ② 가열\n\n노트 원문 (빈칸 채움):\n· Caramelization\n· 초기단계\n▶ –「환원당」+「가열」→ aldose형의 환원당 → ketose형\n\n근거: 강의노트 p.70 (교수님 빈칸)"
   },
   {
    "id": 16,
@@ -129,7 +130,7 @@
    "answer": [
     "Ascorbic acid + 산소"
    ],
-   "explanation": "정답: Ascorbic acid + 산소\n\n노트 문장:\n「Ascorbic acid + 산소」→「Dehydroascorbic acid」\n\n근거: 강의노트 p.70 (교수님 빈칸)"
+   "explanation": "정답: Ascorbic acid + 산소\n같은 줄 빈칸 정답: ① Ascorbic acid + 산소, ② Dehydroascorbic acid\n\n노트 원문 (빈칸 채움):\n· Ascorbic Acid Oxidation\n▶ 「Ascorbic acid + 산소」→「Dehydroascorbic acid」\n\n근거: 강의노트 p.70 (교수님 빈칸)"
   },
   {
    "id": 17,
@@ -137,7 +138,7 @@
    "answer": [
     "Dehydroascorbic acid"
    ],
-   "explanation": "정답: Dehydroascorbic acid\n\n노트 문장:\n「Ascorbic acid + 산소」→「Dehydroascorbic acid」\n\n근거: 강의노트 p.70 (교수님 빈칸)"
+   "explanation": "정답: Dehydroascorbic acid\n같은 줄 빈칸 정답: ① Ascorbic acid + 산소, ② Dehydroascorbic acid\n\n노트 원문 (빈칸 채움):\n· Ascorbic Acid Oxidation\n▶ 「Ascorbic acid + 산소」→「Dehydroascorbic acid」\n\n근거: 강의노트 p.70 (교수님 빈칸)"
   }
  ]
 }

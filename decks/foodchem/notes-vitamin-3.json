@@ -9,23 +9,23 @@
    "answer": [
     "티아민"
    ],
-   "explanation": "정답: 티아민\n\n노트 문장:\n「티아민」(비타민 B₁)\n\n근거: 강의노트 p.52 (교수님 빈칸)"
+   "explanation": "정답: 티아민\n\n노트 원문 (빈칸 채움):\n▶ 「티아민」(비타민 B₁)\n\n근거: 강의노트 p.52 (교수님 빈칸)"
   },
   {
    "id": 2,
-   "question": "[비타민 · （　　）(비타민 B₁) · p.52] ( ? )에 들어갈 말은?\n\n· 1) 화학 구조 및 특성\n▶ Thiamin (티아민):（ ? ）",
+   "question": "[비타민 · 티아민(비타민 B₁) · p.52] ( ? )에 들어갈 말은?\n\n· 1) 화학 구조 및 특성\n▶ Thiamin (티아민):（ ? ）",
    "answer": [
     "함유황성 아민"
    ],
-   "explanation": "정답: 함유황성 아민\n\n노트 문장:\nThiamin (티아민):「함유황성 아민」\n\n근거: 강의노트 p.52 (교수님 빈칸)"
+   "explanation": "정답: 함유황성 아민\n\n노트 원문 (빈칸 채움):\n· 1) 화학 구조 및 특성\n▶ Thiamin (티아민):「함유황성 아민」\n\n근거: 강의노트 p.52 (교수님 빈칸)"
   },
   {
    "id": 3,
-   "question": "[비타민 · （　　）(비타민 B₁) · p.52] ( ? )에 들어갈 말은?\n\n· 2) 안정성\n▶ （ ? ）에 매우 불안정\n   · pH, 온도, 이온강도, 금속이온 존재에 영향을 받음",
+   "question": "[비타민 · 티아민(비타민 B₁) · p.52] ( ? )에 들어갈 말은?\n\n· 2) 안정성\n▶ （ ? ）에 매우 불안정\n   · pH, 온도, 이온강도, 금속이온 존재에 영향을 받음",
    "answer": [
     "수용액"
    ],
-   "explanation": "정답: 수용액\n\n노트 문장:\n「수용액」에 매우 불안정\n\n근거: 강의노트 p.52 (교수님 빈칸)"
+   "explanation": "정답: 수용액\n\n노트 원문 (빈칸 채움):\n· 2) 안정성\n▶ 「수용액」에 매우 불안정\n   · pH, 온도, 이온강도, 금속이온 존재에 영향을 받음\n\n근거: 강의노트 p.52 (교수님 빈칸)"
   },
   {
    "id": 4,
@@ -33,31 +33,31 @@
    "answer": [
     "리보플라빈"
    ],
-   "explanation": "정답: 리보플라빈\n\n노트 문장:\n「리보플라빈」 (비타민 B₂)\n\n근거: 강의노트 p.52 (교수님 빈칸)"
+   "explanation": "정답: 리보플라빈\n\n노트 원문 (빈칸 채움):\n▶ 「리보플라빈」 (비타민 B₂)\n\n근거: 강의노트 p.52 (교수님 빈칸)"
   },
   {
    "id": 5,
-   "question": "[비타민 · （　　） (비타민 B₂) · p.52] ①에 들어갈 말은?\n\n· 1) 화학 구조 및 특성\n▶ 생체 내의（①）에 관여하는 조효소（②）구성성분",
+   "question": "[비타민 · 리보플라빈 (비타민 B₂) · p.52] ①에 들어갈 말은?\n\n· 1) 화학 구조 및 특성\n▶ 생체 내의（①）에 관여하는 조효소（②）구성성분",
    "answer": [
     "산화환원효소"
    ],
-   "explanation": "정답: 산화환원효소\n\n노트 문장:\n생체 내의「산화환원효소」에 관여하는 조효소「FAD와 FMN」구성성분\n\n근거: 강의노트 p.52 (교수님 빈칸)"
+   "explanation": "정답: 산화환원효소\n같은 줄 빈칸 정답: ① 산화환원효소, ② FAD와 FMN\n\n노트 원문 (빈칸 채움):\n· 1) 화학 구조 및 특성\n▶ 생체 내의「산화환원효소」에 관여하는 조효소「FAD와 FMN」구성성분\n\n근거: 강의노트 p.52 (교수님 빈칸)"
   },
   {
    "id": 6,
-   "question": "[비타민 · （　　） (비타민 B₂) · p.52] ②에 들어갈 말은?\n\n· 1) 화학 구조 및 특성\n▶ 생체 내의（①）에 관여하는 조효소（②）구성성분",
+   "question": "[비타민 · 리보플라빈 (비타민 B₂) · p.52] ②에 들어갈 말은?\n\n· 1) 화학 구조 및 특성\n▶ 생체 내의（①）에 관여하는 조효소（②）구성성분",
    "answer": [
     "FAD와 FMN"
    ],
-   "explanation": "정답: FAD와 FMN\n\n노트 문장:\n생체 내의「산화환원효소」에 관여하는 조효소「FAD와 FMN」구성성분\n\n근거: 강의노트 p.52 (교수님 빈칸)"
+   "explanation": "정답: FAD와 FMN\n같은 줄 빈칸 정답: ① 산화환원효소, ② FAD와 FMN\n\n노트 원문 (빈칸 채움):\n· 1) 화학 구조 및 특성\n▶ 생체 내의「산화환원효소」에 관여하는 조효소「FAD와 FMN」구성성분\n\n근거: 강의노트 p.52 (교수님 빈칸)"
   },
   {
    "id": 7,
-   "question": "[비타민 · （　　） (비타민 B₂) · p.53] ( ? )에 들어갈 말은?\n\n· 4) 급원식품\n▶ （ ? ）, 간, 어류, 효모, 달걀, 채소",
+   "question": "[비타민 · 리보플라빈 (비타민 B₂) · p.53] ( ? )에 들어갈 말은?\n\n· 4) 급원식품\n▶ （ ? ）, 간, 어류, 효모, 달걀, 채소",
    "answer": [
     "우유, 유제품"
    ],
-   "explanation": "정답: 우유, 유제품\n\n노트 문장:\n「우유, 유제품」, 간, 어류, 효모, 달걀, 채소\n\n근거: 강의노트 p.53 (교수님 빈칸)"
+   "explanation": "정답: 우유, 유제품\n\n노트 원문 (빈칸 채움):\n· 4) 급원식품\n▶ 「우유, 유제품」, 간, 어류, 효모, 달걀, 채소\n\n근거: 강의노트 p.53 (교수님 빈칸)"
   },
   {
    "id": 8,
@@ -65,18 +65,18 @@
    "answer": [
     "니아신"
    ],
-   "explanation": "정답: 니아신\n\n노트 문장:\n「니아신」 (비타민 B₃)\n\n근거: 강의노트 p.53 (교수님 빈칸)"
+   "explanation": "정답: 니아신\n\n노트 원문 (빈칸 채움):\n▶ 「니아신」 (비타민 B₃)\n\n근거: 강의노트 p.53 (교수님 빈칸)"
   },
   {
    "id": 9,
-   "question": "[비타민 · 비타민 B₆ · p.53] ( ? )에 들어갈 말은?\n\n· 1) 화학 구조 및 특성\n▶ （ ? ）: pyridine의 유도체",
+   "question": "[비타민 · 비타민 B₆ · p.53] ( ? )에 들어갈 말은?\n\n· 1) 화학 구조 및 특성\n▶ （ ? ）: pyridine의 유도체\n   · 3가지 형태가 체내에서는 상호 전환 가능",
    "answer": [
     "Pyridoxine (피리독신)",
     "Pyridoxine",
     "피리독신",
     "Pyridoxine피리독신"
    ],
-   "explanation": "정답: Pyridoxine (피리독신)\n\n노트 문장:\n「Pyridoxine (피리독신)」: pyridine의 유도체\n\n근거: 강의노트 p.53 (교수님 빈칸)"
+   "explanation": "정답: Pyridoxine (피리독신)\n인정하는 답: Pyridoxine (피리독신) / Pyridoxine / 피리독신\n\n노트 원문 (빈칸 채움):\n· 1) 화학 구조 및 특성\n▶ 「Pyridoxine (피리독신)」: pyridine의 유도체\n   · 3가지 형태가 체내에서는 상호 전환 가능\n\n근거: 강의노트 p.53 (교수님 빈칸)"
   },
   {
    "id": 10,
@@ -84,23 +84,27 @@
    "answer": [
     "아미노산, 단백질"
    ],
-   "explanation": "정답: 아미노산, 단백질\n\n노트 문장:\n→「아미노산, 단백질」대사에 관여\n\n근거: 강의노트 p.53 (교수님 빈칸)"
+   "explanation": "정답: 아미노산, 단백질\n\n노트 원문 (빈칸 채움):\n▶ →「아미노산, 단백질」대사에 관여\n\n근거: 강의노트 p.53 (교수님 빈칸)"
   },
   {
    "id": 11,
-   "question": "[비타민 · p.54] ( ? )에 들어갈 말은?\n\n▶ （ ? ）(비타민 B₅)\n   · Pantothenic acid:（　　）\n   · Coenzyme A 형성 (아세틸 CoA로 되어 당질, 지방질대사에 관여)\n   · 동식물계에 널리 분포, 모든 식품에 골고루 함유",
+   "question": "[비타민 · p.54] ( ? )에 들어갈 말은?\n\n▶ （ ? ）(비타민 B₅)\n   · Pantothenic acid:pantoic acid + β-alanine\n   · Coenzyme A 형성 (아세틸 CoA로 되어 당질, 지방질대사에 관여)\n   · 동식물계에 널리 분포, 모든 식품에 골고루 함유",
    "answer": [
     "판토텐산"
    ],
-   "explanation": "정답: 판토텐산\n\n노트 문장:\n「판토텐산」(비타민 B₅)\n\n근거: 강의노트 p.54 (교수님 빈칸)"
+   "explanation": "정답: 판토텐산\n\n노트 원문 (빈칸 채움):\n▶ 「판토텐산」(비타민 B₅)\n   · Pantothenic acid:pantoic acid + β-alanine\n   · Coenzyme A 형성 (아세틸 CoA로 되어 당질, 지방질대사에 관여)\n   · 동식물계에 널리 분포, 모든 식품에 골고루 함유\n\n근거: 강의노트 p.54 (교수님 빈칸)"
   },
   {
    "id": 12,
-   "question": "[비타민 · （　　）(비타민 B₅) · p.54] ( ? )에 들어갈 말은?\n\n· （　　）(비타민 B₅)\n▶ Pantothenic acid:（ ? ）",
+   "question": "[비타민 · 판토텐산(비타민 B₅) · p.54] ( ? )에 들어갈 말은?\n\n· 판토텐산(비타민 B₅)\n▶ Pantothenic acid:（ ? ）",
    "answer": [
-    "pantoic acid + β-alanine"
+    "pantoic acid + β-alanine",
+    "pantoic acid + 베타-alanine",
+    "pantoic acid + 베타 alanine",
+    "pantoic acid + 베타alanine",
+    "pantoic acid + βalanine"
    ],
-   "explanation": "정답: pantoic acid + β-alanine\n\n노트 문장:\nPantothenic acid:「pantoic acid + β-alanine」\n\n근거: 강의노트 p.54 (교수님 빈칸)"
+   "explanation": "정답: pantoic acid + β-alanine\n인정하는 답: pantoic acid + β-alanine / pantoic acid + 베타-alanine / pantoic acid + 베타 alanine\n\n노트 원문 (빈칸 채움):\n· 판토텐산(비타민 B₅)\n▶ Pantothenic acid:「pantoic acid + β-alanine」\n\n근거: 강의노트 p.54 (교수님 빈칸)"
   },
   {
    "id": 13,
@@ -108,15 +112,15 @@
    "answer": [
     "엽산"
    ],
-   "explanation": "정답: 엽산\n\n노트 문장:\n「엽산」(Folic acid)\n\n근거: 강의노트 p.54 (교수님 빈칸)"
+   "explanation": "정답: 엽산\n\n노트 원문 (빈칸 채움):\n▶ 「엽산」(Folic acid)\n   · 비타민 B₉ , 비타민 M\n   · 구조: pteridine + r-aminobenzoic acid + glutamic acid\n   · 불안정하여 일반적인 조리, 가공, 저장 중 손실됨\n\n근거: 강의노트 p.54 (교수님 빈칸)"
   },
   {
    "id": 14,
-   "question": "[비타민 · （　　）(Folic acid) · p.54] ( ? )에 들어갈 말은?\n\n· （　　）(Folic acid)\n▶ 결핍증:（ ? ）의 빈혈, 성장 불량",
+   "question": "[비타민 · 엽산(Folic acid) · p.54] ( ? )에 들어갈 말은?\n\n· 엽산(Folic acid)\n▶ 결핍증:（ ? ）의 빈혈, 성장 불량",
    "answer": [
     "악성 빈혈, 임산부"
    ],
-   "explanation": "정답: 악성 빈혈, 임산부\n\n노트 문장:\n결핍증:「악성 빈혈, 임산부」의 빈혈, 성장 불량\n\n근거: 강의노트 p.54 (교수님 빈칸)"
+   "explanation": "정답: 악성 빈혈, 임산부\n\n노트 원문 (빈칸 채움):\n· 엽산(Folic acid)\n▶ 결핍증:「악성 빈혈, 임산부」의 빈혈, 성장 불량\n\n근거: 강의노트 p.54 (교수님 빈칸)"
   },
   {
    "id": 15,
@@ -127,7 +131,7 @@
     "코발아민",
     "Cobalamine코발아민"
    ],
-   "explanation": "정답: Cobalamine (코발아민)\n\n노트 문장:\n「Cobalamine (코발아민)」: 분자 중「Cobalt」함유\n\n근거: 강의노트 p.54 (교수님 빈칸)"
+   "explanation": "정답: Cobalamine (코발아민)\n인정하는 답: Cobalamine (코발아민) / Cobalamine / 코발아민\n같은 줄 빈칸 정답: ① Cobalamine (코발아민), ② Cobalt\n\n노트 원문 (빈칸 채움):\n· 비타민 B₁₂\n▶ 「Cobalamine (코발아민)」: 분자 중「Cobalt」함유\n\n근거: 강의노트 p.54 (교수님 빈칸)"
   },
   {
    "id": 16,
@@ -135,7 +139,7 @@
    "answer": [
     "Cobalt"
    ],
-   "explanation": "정답: Cobalt\n\n노트 문장:\n「Cobalamine (코발아민)」: 분자 중「Cobalt」함유\n\n근거: 강의노트 p.54 (교수님 빈칸)"
+   "explanation": "정답: Cobalt\n같은 줄 빈칸 정답: ① Cobalamine (코발아민), ② Cobalt\n\n노트 원문 (빈칸 채움):\n· 비타민 B₁₂\n▶ 「Cobalamine (코발아민)」: 분자 중「Cobalt」함유\n\n근거: 강의노트 p.54 (교수님 빈칸)"
   },
   {
    "id": 17,
@@ -143,7 +147,7 @@
    "answer": [
     "항악성빈혈"
    ],
-   "explanation": "정답: 항악성빈혈\n\n노트 문장:\n「항악성빈혈」인자, 동물성장 인자, 동물단백질 인자, 유산균발육촉진 인자\n\n근거: 강의노트 p.54 (교수님 빈칸)"
+   "explanation": "정답: 항악성빈혈\n\n노트 원문 (빈칸 채움):\n· 비타민 B₁₂\n▶ 「항악성빈혈」인자, 동물성장 인자, 동물단백질 인자, 유산균발육촉진 인자\n\n근거: 강의노트 p.54 (교수님 빈칸)"
   },
   {
    "id": 18,
@@ -151,7 +155,7 @@
    "answer": [
     "식물성 식품"
    ],
-   "explanation": "정답: 식물성 식품\n\n노트 문장:\n「식물성 식품」에는 거의 함유되어 있지 않음\n\n근거: 강의노트 p.54 (교수님 빈칸)"
+   "explanation": "정답: 식물성 식품\n\n노트 원문 (빈칸 채움):\n· 비타민 B₁₂\n· 급원식품\n▶ 「식물성 식품」에는 거의 함유되어 있지 않음\n\n근거: 강의노트 p.54 (교수님 빈칸)"
   },
   {
    "id": 19,
@@ -159,7 +163,7 @@
    "answer": [
     "환원형"
    ],
-   "explanation": "정답: 환원형\n\n노트 문장:\n「환원형」 (L-ascorbic acid): 비타민 C 작용 강함\n\n근거: 강의노트 p.55 (교수님 빈칸)"
+   "explanation": "정답: 환원형\n\n노트 원문 (빈칸 채움):\n· 1) 화학 구조 및 특성\n▶ 「환원형」 (L-ascorbic acid): 비타민 C 작용 강함\n\n근거: 강의노트 p.55 (교수님 빈칸)"
   },
   {
    "id": 20,
@@ -167,7 +171,7 @@
    "answer": [
     "산화형"
    ],
-   "explanation": "정답: 산화형\n\n노트 문장:\n「산화형」 (L-dehydroascorbic acid): 2,3-diketogluconic acid로 변화, 1/2활성만 나타냄\n\n근거: 강의노트 p.55 (교수님 빈칸)"
+   "explanation": "정답: 산화형\n\n노트 원문 (빈칸 채움):\n· 1) 화학 구조 및 특성\n▶ 「산화형」 (L-dehydroascorbic acid): 2,3-diketogluconic acid로 변화, 1/2활성만 나타냄\n\n근거: 강의노트 p.55 (교수님 빈칸)"
   }
  ]
 }
