@@ -7,17 +7,19 @@
    "id": 1,
    "question": "[식품의 색 · Hemoglobin · p.67] ①에 들어갈 말은?\n\n· Hemoglobin\n▶ （①）+（②）",
    "answer": [
-    "4 분자 heme"
+    "4 분자 heme",
+    "4 분자 헴"
    ],
-   "explanation": "정답: 4 분자 heme\n같은 줄 빈칸 정답: ① 4 분자 heme, ② 1 분자 globin\n\n노트 원문 (빈칸 채움):\n· Hemoglobin\n▶ 「4 분자 heme」+「1 분자 globin」\n\n근거: 강의노트 p.67 (교수님 빈칸)"
+   "explanation": "정답: 4 분자 heme (4 분자 헴)\n인정하는 답: 4 분자 heme / 4 분자 헴\n같은 줄 빈칸 정답: ① 4 분자 heme (4 분자 헴), ② 1 분자 globin (1 분자 글로빈)\n\n노트 원문 (빈칸 채움):\n· Hemoglobin\n▶ 「4 분자 heme」+「1 분자 globin」\n\n근거: 강의노트 p.67 (교수님 빈칸)"
   },
   {
    "id": 2,
    "question": "[식품의 색 · Hemoglobin · p.67] ②에 들어갈 말은?\n\n· Hemoglobin\n▶ （①）+（②）",
    "answer": [
-    "1 분자 globin"
+    "1 분자 globin",
+    "1 분자 글로빈"
    ],
-   "explanation": "정답: 1 분자 globin\n같은 줄 빈칸 정답: ① 4 분자 heme, ② 1 분자 globin\n\n노트 원문 (빈칸 채움):\n· Hemoglobin\n▶ 「4 분자 heme」+「1 분자 globin」\n\n근거: 강의노트 p.67 (교수님 빈칸)"
+   "explanation": "정답: 1 분자 globin (1 분자 글로빈)\n인정하는 답: 1 분자 globin / 1 분자 글로빈\n같은 줄 빈칸 정답: ① 4 분자 heme (4 분자 헴), ② 1 분자 globin (1 분자 글로빈)\n\n노트 원문 (빈칸 채움):\n· Hemoglobin\n▶ 「4 분자 heme」+「1 분자 globin」\n\n근거: 강의노트 p.67 (교수님 빈칸)"
   },
   {
    "id": 3,
@@ -39,26 +41,29 @@
    "id": 5,
    "question": "[갈변 · 기타 · p.68] ( ? )에 들어갈 말은?\n\n· 9. 식품의 갈변반응\n▶ （ ? ）Browning",
    "answer": [
-    "Enzymatic"
+    "Enzymatic",
+    "효소적"
    ],
-   "explanation": "정답: Enzymatic\n\n노트 원문 (빈칸 채움):\n· 9. 식품의 갈변반응\n▶ 「Enzymatic」Browning\n\n근거: 강의노트 p.68 (교수님 빈칸)"
+   "explanation": "정답: Enzymatic (효소적)\n인정하는 답: Enzymatic / 효소적\n\n노트 원문 (빈칸 채움):\n· 9. 식품의 갈변반응\n▶ 「Enzymatic」Browning\n\n근거: 강의노트 p.68 (교수님 빈칸)"
   },
   {
    "id": 6,
    "question": "[갈변 · 기타 · p.68] ( ? )에 들어갈 말은?\n\n· 9. 식품의 갈변반응\n▶ （ ? ）Browning: Maillard Reaction, Caramelization",
    "answer": [
     "Non-Enzymatic",
-    "NonEnzymatic"
+    "NonEnzymatic",
+    "비효소적"
    ],
-   "explanation": "정답: Non-Enzymatic\n인정하는 답: Non-Enzymatic / NonEnzymatic\n\n노트 원문 (빈칸 채움):\n· 9. 식품의 갈변반응\n▶ 「Non-Enzymatic」Browning: Maillard Reaction, Caramelization\n\n근거: 강의노트 p.68 (교수님 빈칸)"
+   "explanation": "정답: Non-Enzymatic (비효소적)\n인정하는 답: Non-Enzymatic / NonEnzymatic / 비효소적\n\n노트 원문 (빈칸 채움):\n· 9. 식품의 갈변반응\n▶ 「Non-Enzymatic」Browning: Maillard Reaction, Caramelization\n\n근거: 강의노트 p.68 (교수님 빈칸)"
   },
   {
    "id": 7,
    "question": "[갈변 · Enzymatic Browning · p.68] ( ? )에 들어갈 말은?\n\n· Enzymatic Browning\n▶ （ ? ）(PPO)에 의한 갈변 반응",
    "answer": [
-    "Polyphenol oxidase"
+    "Polyphenol oxidase",
+    "폴리페놀 옥시다아제"
    ],
-   "explanation": "정답: Polyphenol oxidase\n\n노트 원문 (빈칸 채움):\n· Enzymatic Browning\n▶ 「Polyphenol oxidase」(PPO)에 의한 갈변 반응\n\n근거: 강의노트 p.68 (교수님 빈칸)"
+   "explanation": "정답: Polyphenol oxidase (폴리페놀 옥시다아제)\n인정하는 답: Polyphenol oxidase / 폴리페놀 옥시다아제\n\n노트 원문 (빈칸 채움):\n· Enzymatic Browning\n▶ 「Polyphenol oxidase」(PPO)에 의한 갈변 반응\n\n근거: 강의노트 p.68 (교수님 빈칸)"
   },
   {
    "id": 8,
@@ -72,9 +77,10 @@
    "id": 9,
    "question": "[갈변 · Enzymatic Browning · p.68] ( ? )에 들어갈 말은?\n\n· Enzymatic Browning\n· Browning Reaction by Tyrosinase\n▶ Tyrosine → DOPA → DOPA quinone →（ ? ）",
    "answer": [
-    "Melanin"
+    "Melanin",
+    "멜라닌"
    ],
-   "explanation": "정답: Melanin\n\n노트 원문 (빈칸 채움):\n· Enzymatic Browning\n· Browning Reaction by Tyrosinase\n▶ Tyrosine → DOPA → DOPA quinone →「Melanin」\n\n근거: 강의노트 p.68 (교수님 빈칸)"
+   "explanation": "정답: Melanin (멜라닌)\n인정하는 답: Melanin / 멜라닌\n\n노트 원문 (빈칸 채움):\n· Enzymatic Browning\n· Browning Reaction by Tyrosinase\n▶ Tyrosine → DOPA → DOPA quinone →「Melanin」\n\n근거: 강의노트 p.68 (교수님 빈칸)"
   },
   {
    "id": 10,
@@ -90,15 +96,17 @@
    "answer": [
     "염기성"
    ],
-   "explanation": "정답: 염기성\n같은 줄 빈칸 정답: ① 염기성, ② lysine, arginine\n\n노트 원문 (빈칸 채움):\n· Maillard Reaction 영향 요인\n· (5) 아미노산의 종류\n▶ •「염기성」아미노산 (「lysine, arginine」)\n\n근거: 강의노트 p.69 (교수님 빈칸)"
+   "explanation": "정답: 염기성\n같은 줄 빈칸 정답: ① 염기성, ② lysine, arginine (라이신, 아르기닌)\n\n노트 원문 (빈칸 채움):\n· Maillard Reaction 영향 요인\n· (5) 아미노산의 종류\n▶ •「염기성」아미노산 (「lysine, arginine」)\n\n근거: 강의노트 p.69 (교수님 빈칸)"
   },
   {
    "id": 12,
    "question": "[갈변 · Maillard Reaction 영향 요인 · p.69] ②에 들어갈 말은?\n\n· Maillard Reaction 영향 요인\n· (5) 아미노산의 종류\n▶ •（①）아미노산 (（②）)",
    "answer": [
-    "lysine, arginine"
+    "lysine, arginine",
+    "라이신",
+    "아르기닌"
    ],
-   "explanation": "정답: lysine, arginine\n같은 줄 빈칸 정답: ① 염기성, ② lysine, arginine\n\n노트 원문 (빈칸 채움):\n· Maillard Reaction 영향 요인\n· (5) 아미노산의 종류\n▶ •「염기성」아미노산 (「lysine, arginine」)\n\n근거: 강의노트 p.69 (교수님 빈칸)"
+   "explanation": "정답: lysine, arginine (라이신, 아르기닌)\n인정하는 답: lysine, arginine / 라이신 / 아르기닌\n같은 줄 빈칸 정답: ① 염기성, ② lysine, arginine (라이신, 아르기닌)\n\n노트 원문 (빈칸 채움):\n· Maillard Reaction 영향 요인\n· (5) 아미노산의 종류\n▶ •「염기성」아미노산 (「lysine, arginine」)\n\n근거: 강의노트 p.69 (교수님 빈칸)"
   },
   {
    "id": 13,
@@ -128,17 +136,19 @@
    "id": 16,
    "question": "[갈변 · Ascorbic Acid Oxidation · p.70] ①에 들어갈 말은?\n\n· Ascorbic Acid Oxidation\n▶ （①）→（②）",
    "answer": [
-    "Ascorbic acid + 산소"
+    "Ascorbic acid + 산소",
+    "아스코르브산 + 산소"
    ],
-   "explanation": "정답: Ascorbic acid + 산소\n같은 줄 빈칸 정답: ① Ascorbic acid + 산소, ② Dehydroascorbic acid\n\n노트 원문 (빈칸 채움):\n· Ascorbic Acid Oxidation\n▶ 「Ascorbic acid + 산소」→「Dehydroascorbic acid」\n\n근거: 강의노트 p.70 (교수님 빈칸)"
+   "explanation": "정답: Ascorbic acid + 산소 (아스코르브산 + 산소)\n인정하는 답: Ascorbic acid + 산소 / 아스코르브산 + 산소\n같은 줄 빈칸 정답: ① Ascorbic acid + 산소 (아스코르브산 + 산소), ② Dehydroascorbic acid (디하이드로아스코르브산)\n\n노트 원문 (빈칸 채움):\n· Ascorbic Acid Oxidation\n▶ 「Ascorbic acid + 산소」→「Dehydroascorbic acid」\n\n근거: 강의노트 p.70 (교수님 빈칸)"
   },
   {
    "id": 17,
    "question": "[갈변 · Ascorbic Acid Oxidation · p.70] ②에 들어갈 말은?\n\n· Ascorbic Acid Oxidation\n▶ （①）→（②）",
    "answer": [
-    "Dehydroascorbic acid"
+    "Dehydroascorbic acid",
+    "디하이드로아스코르브산"
    ],
-   "explanation": "정답: Dehydroascorbic acid\n같은 줄 빈칸 정답: ① Ascorbic acid + 산소, ② Dehydroascorbic acid\n\n노트 원문 (빈칸 채움):\n· Ascorbic Acid Oxidation\n▶ 「Ascorbic acid + 산소」→「Dehydroascorbic acid」\n\n근거: 강의노트 p.70 (교수님 빈칸)"
+   "explanation": "정답: Dehydroascorbic acid (디하이드로아스코르브산)\n인정하는 답: Dehydroascorbic acid / 디하이드로아스코르브산\n같은 줄 빈칸 정답: ① Ascorbic acid + 산소 (아스코르브산 + 산소), ② Dehydroascorbic acid (디하이드로아스코르브산)\n\n노트 원문 (빈칸 채움):\n· Ascorbic Acid Oxidation\n▶ 「Ascorbic acid + 산소」→「Dehydroascorbic acid」\n\n근거: 강의노트 p.70 (교수님 빈칸)"
   }
  ]
 }

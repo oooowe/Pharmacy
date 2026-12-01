@@ -112,9 +112,10 @@
    "id": 13,
    "question": "[지방질 · 유지의 물리적 성질 · p.43] ( ? )에 들어갈 말은?\n\n· (7) 발연점, 인화점, 연소점\n· 발연점 (Smoking point)\n▶ 글리세롤 분해되어（ ? ）생성 → 나쁜 맛, 냄새",
    "answer": [
-    "acrolein"
+    "acrolein",
+    "아크롤레인"
    ],
-   "explanation": "정답: acrolein\n\n노트 원문 (빈칸 채움):\n· (7) 발연점, 인화점, 연소점\n· 발연점 (Smoking point)\n▶ 글리세롤 분해되어「acrolein」생성 → 나쁜 맛, 냄새\n\n근거: 강의노트 p.43 (교수님 빈칸)"
+   "explanation": "정답: acrolein (아크롤레인)\n인정하는 답: acrolein / 아크롤레인\n\n노트 원문 (빈칸 채움):\n· (7) 발연점, 인화점, 연소점\n· 발연점 (Smoking point)\n▶ 글리세롤 분해되어「acrolein」생성 → 나쁜 맛, 냄새\n\n근거: 강의노트 p.43 (교수님 빈칸)"
   },
   {
    "id": 14,
@@ -158,9 +159,11 @@
    "id": 18,
    "question": "[지방질 · 유지의 물리적 성질 · p.43] ( ? )에 들어갈 말은?\n\n· (8)유화성(Emulsification)\n▶ （ ? ）(hydrophile-lipophile balance)\n   · 유화제를 선택하는 기준, 0~20\n   · HLB 3~6: W/O형\n   · HLB 8~18: O/W형 emulsion에 사용",
    "answer": [
-    "HLB"
+    "HLB",
+    "에이치엘비",
+    "친수성-친유성 균형"
    ],
-   "explanation": "정답: HLB\n\n노트 원문 (빈칸 채움):\n· (8)유화성(Emulsification)\n▶ 「HLB」(hydrophile-lipophile balance)\n   · 유화제를 선택하는 기준, 0~20\n   · HLB 3~6: W/O형\n   · HLB 8~18: O/W형 emulsion에 사용\n\n근거: 강의노트 p.43 (교수님 빈칸)"
+   "explanation": "정답: HLB (에이치엘비, 친수성-친유성 균형)\n인정하는 답: HLB / 에이치엘비 / 친수성-친유성 균형\n\n노트 원문 (빈칸 채움):\n· (8)유화성(Emulsification)\n▶ 「HLB」(hydrophile-lipophile balance)\n   · 유화제를 선택하는 기준, 0~20\n   · HLB 3~6: W/O형\n   · HLB 8~18: O/W형 emulsion에 사용\n\n근거: 강의노트 p.43 (교수님 빈칸)"
   },
   {
    "id": 19,
@@ -179,15 +182,16 @@
     "free fatty acids",
     "유리 지방산free fatty acids"
    ],
-   "explanation": "정답: 유리 지방산 (free fatty acids)\n인정하는 답: 유리 지방산 (free fatty acids) / 유리 지방산 / free fatty acids\n같은 줄 빈칸 정답: ① 유리 지방산 (free fatty acids), ② KOH\n\n노트 원문 (빈칸 채움):\n· (1)산가(Acid value)\n▶ 유지 1g 중에 함유된「유리 지방산 (free fatty acids)」을 중화하는 데 필요한「KOH」의 mg수\n   · 유지의 품질 저하 정도를 나타내는 척도\n\n근거: 강의노트 p.43 (교수님 빈칸)"
+   "explanation": "정답: 유리 지방산 (free fatty acids)\n인정하는 답: 유리 지방산 (free fatty acids) / 유리 지방산 / free fatty acids\n같은 줄 빈칸 정답: ① 유리 지방산 (free fatty acids), ② KOH (수산화칼륨)\n\n노트 원문 (빈칸 채움):\n· (1)산가(Acid value)\n▶ 유지 1g 중에 함유된「유리 지방산 (free fatty acids)」을 중화하는 데 필요한「KOH」의 mg수\n   · 유지의 품질 저하 정도를 나타내는 척도\n\n근거: 강의노트 p.43 (교수님 빈칸)"
   },
   {
    "id": 21,
    "question": "[지방질 · 유지의 화학적 성질 · p.43] ②에 들어갈 말은?\n\n· (1)산가(Acid value)\n▶ 유지 1g 중에 함유된（①）을 중화하는 데 필요한（②）의 mg수\n   · 유지의 품질 저하 정도를 나타내는 척도",
    "answer": [
-    "KOH"
+    "KOH",
+    "수산화칼륨"
    ],
-   "explanation": "정답: KOH\n같은 줄 빈칸 정답: ① 유리 지방산 (free fatty acids), ② KOH\n\n노트 원문 (빈칸 채움):\n· (1)산가(Acid value)\n▶ 유지 1g 중에 함유된「유리 지방산 (free fatty acids)」을 중화하는 데 필요한「KOH」의 mg수\n   · 유지의 품질 저하 정도를 나타내는 척도\n\n근거: 강의노트 p.43 (교수님 빈칸)"
+   "explanation": "정답: KOH (수산화칼륨)\n인정하는 답: KOH / 수산화칼륨\n같은 줄 빈칸 정답: ① 유리 지방산 (free fatty acids), ② KOH (수산화칼륨)\n\n노트 원문 (빈칸 채움):\n· (1)산가(Acid value)\n▶ 유지 1g 중에 함유된「유리 지방산 (free fatty acids)」을 중화하는 데 필요한「KOH」의 mg수\n   · 유지의 품질 저하 정도를 나타내는 척도\n\n근거: 강의노트 p.43 (교수님 빈칸)"
   },
   {
    "id": 22,

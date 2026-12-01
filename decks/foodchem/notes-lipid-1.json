@@ -7,9 +7,13 @@
    "id": 1,
    "question": "[지방질 · p.37] ( ? )에 들어갈 말은?\n\n· 지방질\n▶ 물과 같은 극성 용매에는 거의 녹지 않으나 비극성인 유기용매(（ ? ）) 에 녹는 물질",
    "answer": [
-    "ether, chloroform, acetone, benzene"
+    "ether, chloroform, acetone, benzene",
+    "에테르",
+    "클로로포름",
+    "아세톤",
+    "벤젠"
    ],
-   "explanation": "정답: ether, chloroform, acetone, benzene\n\n노트 원문 (빈칸 채움):\n· 지방질\n▶ 물과 같은 극성 용매에는 거의 녹지 않으나 비극성인 유기용매(「ether, chloroform, acetone, benzene」) 에 녹는 물질\n\n근거: 강의노트 p.37 (교수님 빈칸)"
+   "explanation": "정답: ether, chloroform, acetone, benzene (에테르, 클로로포름, 아세톤, 벤젠)\n인정하는 답: ether, chloroform, acetone, benzene / 에테르 / 클로로포름 / 아세톤 / 벤젠\n\n노트 원문 (빈칸 채움):\n· 지방질\n▶ 물과 같은 극성 용매에는 거의 녹지 않으나 비극성인 유기용매(「ether, chloroform, acetone, benzene」) 에 녹는 물질\n\n근거: 강의노트 p.37 (교수님 빈칸)"
   },
   {
    "id": 2,
@@ -80,33 +84,37 @@
    "id": 9,
    "question": "[지방질 · 지방질의 구성 · p.37] ①에 들어갈 말은?\n\n· 지방질의 구성\n▶ （①）=（②）+（③）(FA)",
    "answer": [
-    "Triglyceride"
+    "Triglyceride",
+    "트리글리세라이드"
    ],
-   "explanation": "정답: Triglyceride\n같은 줄 빈칸 정답: ① Triglyceride, ② 1 Glycerol, ③ 3 Fatty acids\n\n노트 원문 (빈칸 채움):\n· 지방질의 구성\n▶ 「Triglyceride」=「1 Glycerol」+「3 Fatty acids」(FA)\n\n근거: 강의노트 p.37 (교수님 빈칸)"
+   "explanation": "정답: Triglyceride (트리글리세라이드)\n인정하는 답: Triglyceride / 트리글리세라이드\n같은 줄 빈칸 정답: ① Triglyceride (트리글리세라이드), ② 1 Glycerol (글리세롤 1분자), ③ 3 Fatty acids (지방산 3분자)\n\n노트 원문 (빈칸 채움):\n· 지방질의 구성\n▶ 「Triglyceride」=「1 Glycerol」+「3 Fatty acids」(FA)\n\n근거: 강의노트 p.37 (교수님 빈칸)"
   },
   {
    "id": 10,
    "question": "[지방질 · 지방질의 구성 · p.37] ②에 들어갈 말은?\n\n· 지방질의 구성\n▶ （①）=（②）+（③）(FA)",
    "answer": [
-    "1 Glycerol"
+    "1 Glycerol",
+    "글리세롤 1분자"
    ],
-   "explanation": "정답: 1 Glycerol\n같은 줄 빈칸 정답: ① Triglyceride, ② 1 Glycerol, ③ 3 Fatty acids\n\n노트 원문 (빈칸 채움):\n· 지방질의 구성\n▶ 「Triglyceride」=「1 Glycerol」+「3 Fatty acids」(FA)\n\n근거: 강의노트 p.37 (교수님 빈칸)"
+   "explanation": "정답: 1 Glycerol (글리세롤 1분자)\n인정하는 답: 1 Glycerol / 글리세롤 1분자\n같은 줄 빈칸 정답: ① Triglyceride (트리글리세라이드), ② 1 Glycerol (글리세롤 1분자), ③ 3 Fatty acids (지방산 3분자)\n\n노트 원문 (빈칸 채움):\n· 지방질의 구성\n▶ 「Triglyceride」=「1 Glycerol」+「3 Fatty acids」(FA)\n\n근거: 강의노트 p.37 (교수님 빈칸)"
   },
   {
    "id": 11,
    "question": "[지방질 · 지방질의 구성 · p.37] ③에 들어갈 말은?\n\n· 지방질의 구성\n▶ （①）=（②）+（③）(FA)",
    "answer": [
-    "3 Fatty acids"
+    "3 Fatty acids",
+    "지방산 3분자"
    ],
-   "explanation": "정답: 3 Fatty acids\n같은 줄 빈칸 정답: ① Triglyceride, ② 1 Glycerol, ③ 3 Fatty acids\n\n노트 원문 (빈칸 채움):\n· 지방질의 구성\n▶ 「Triglyceride」=「1 Glycerol」+「3 Fatty acids」(FA)\n\n근거: 강의노트 p.37 (교수님 빈칸)"
+   "explanation": "정답: 3 Fatty acids (지방산 3분자)\n인정하는 답: 3 Fatty acids / 지방산 3분자\n같은 줄 빈칸 정답: ① Triglyceride (트리글리세라이드), ② 1 Glycerol (글리세롤 1분자), ③ 3 Fatty acids (지방산 3분자)\n\n노트 원문 (빈칸 채움):\n· 지방질의 구성\n▶ 「Triglyceride」=「1 Glycerol」+「3 Fatty acids」(FA)\n\n근거: 강의노트 p.37 (교수님 빈칸)"
   },
   {
    "id": 12,
    "question": "[지방질 · Fatty Acids (지방산) · p.38] ( ? )에 들어갈 말은?\n\n· Fatty Acids (지방산)\n▶ 다수의 탄소사슬 +（ ? ）(-COOH)",
    "answer": [
-    "carboxyl기"
+    "carboxyl기",
+    "카르복실기"
    ],
-   "explanation": "정답: carboxyl기\n\n노트 원문 (빈칸 채움):\n· Fatty Acids (지방산)\n▶ 다수의 탄소사슬 +「carboxyl기」(-COOH)\n\n근거: 강의노트 p.38 (교수님 빈칸)"
+   "explanation": "정답: carboxyl기 (카르복실기)\n인정하는 답: carboxyl기 / 카르복실기\n\n노트 원문 (빈칸 채움):\n· Fatty Acids (지방산)\n▶ 다수의 탄소사슬 +「carboxyl기」(-COOH)\n\n근거: 강의노트 p.38 (교수님 빈칸)"
   },
   {
    "id": 13,
@@ -152,50 +160,56 @@
    "id": 18,
    "question": "[지방질 · CH₃(CH₂)₁₆COOH hexanoic acid · p.39] ( ? )에 들어갈 말은?\n\n· (3) 2 double bonds, hexanoic acid → hexadienoic acid\n· CH (CH ) COOH\n▶ 계통명:Octadecane → （ ? ）",
    "answer": [
-    "Octadecanoic acid"
+    "Octadecanoic acid",
+    "옥타데칸산"
    ],
-   "explanation": "정답: Octadecanoic acid\n\n노트 원문 (빈칸 채움):\n· (3) 2 double bonds, hexanoic acid → hexadienoic acid\n· CH (CH ) COOH\n▶ 계통명:Octadecane → 「Octadecanoic acid」\n\n근거: 강의노트 p.39 (교수님 빈칸)"
+   "explanation": "정답: Octadecanoic acid (옥타데칸산)\n인정하는 답: Octadecanoic acid / 옥타데칸산\n\n노트 원문 (빈칸 채움):\n· (3) 2 double bonds, hexanoic acid → hexadienoic acid\n· CH (CH ) COOH\n▶ 계통명:Octadecane → 「Octadecanoic acid」\n\n근거: 강의노트 p.39 (교수님 빈칸)"
   },
   {
    "id": 19,
    "question": "[지방질 · CH₃(CH₂)₁₆COOH hexanoic acid · p.39] ( ? )에 들어갈 말은?\n\n· (3) 2 double bonds, hexanoic acid → hexadienoic acid\n· CH₃-(CH₂)₄-CH=CH-CH₂-CH=CH-(CH₂)₇COOH\n▶ 계통명:（ ? ）",
    "answer": [
     "9,12-octadecadienoic acid",
-    "9,12octadecadienoic acid"
+    "9,12octadecadienoic acid",
+    "9,12-옥타데카디엔산"
    ],
-   "explanation": "정답: 9,12-octadecadienoic acid\n인정하는 답: 9,12-octadecadienoic acid / 9,12octadecadienoic acid\n\n노트 원문 (빈칸 채움):\n· (3) 2 double bonds, hexanoic acid → hexadienoic acid\n· CH₃-(CH₂)₄-CH=CH-CH₂-CH=CH-(CH₂)₇COOH\n▶ 계통명:「9,12-octadecadienoic acid」\n\n근거: 강의노트 p.39 (교수님 빈칸)"
+   "explanation": "정답: 9,12-octadecadienoic acid (9,12-옥타데카디엔산)\n인정하는 답: 9,12-octadecadienoic acid / 9,12octadecadienoic acid / 9,12-옥타데카디엔산\n\n노트 원문 (빈칸 채움):\n· (3) 2 double bonds, hexanoic acid → hexadienoic acid\n· CH₃-(CH₂)₄-CH=CH-CH₂-CH=CH-(CH₂)₇COOH\n▶ 계통명:「9,12-octadecadienoic acid」\n\n근거: 강의노트 p.39 (교수님 빈칸)"
   },
   {
    "id": 20,
    "question": "[지방질 · CH₃(CH₂)₁₆COOH hexanoic acid · p.39] ( ? )에 들어갈 말은?\n\n· (3) 2 double bonds, hexanoic acid → hexadienoic acid\n· CH₃-(CH₂)₄-CH=CH-CH₂-CH=CH-(CH₂)₇COOH\n▶ 관용명:（ ? ）",
    "answer": [
-    "Linoleic acid"
+    "Linoleic acid",
+    "리놀레산"
    ],
-   "explanation": "정답: Linoleic acid\n\n노트 원문 (빈칸 채움):\n· (3) 2 double bonds, hexanoic acid → hexadienoic acid\n· CH₃-(CH₂)₄-CH=CH-CH₂-CH=CH-(CH₂)₇COOH\n▶ 관용명:「Linoleic acid」\n\n근거: 강의노트 p.39 (교수님 빈칸)"
+   "explanation": "정답: Linoleic acid (리놀레산)\n인정하는 답: Linoleic acid / 리놀레산\n\n노트 원문 (빈칸 채움):\n· (3) 2 double bonds, hexanoic acid → hexadienoic acid\n· CH₃-(CH₂)₄-CH=CH-CH₂-CH=CH-(CH₂)₇COOH\n▶ 관용명:「Linoleic acid」\n\n근거: 강의노트 p.39 (교수님 빈칸)"
   },
   {
    "id": 21,
    "question": "[지방질 · CH₃(CH₂)₁₆COOH hexanoic acid · p.39] ( ? )에 들어갈 말은?\n\n· (3) 2 double bonds, hexanoic acid → hexadienoic acid\n· 지방산 표기법: 탄소 수와 이중결합의 수를 이용 (탄소 수:이중결합 수)\n▶ EPA (（ ? ）)",
    "answer": [
-    "Eicosapentaenoic acid"
+    "Eicosapentaenoic acid",
+    "에이코사펜타엔산"
    ],
-   "explanation": "정답: Eicosapentaenoic acid\n\n노트 원문 (빈칸 채움):\n· (3) 2 double bonds, hexanoic acid → hexadienoic acid\n· 지방산 표기법: 탄소 수와 이중결합의 수를 이용 (탄소 수:이중결합 수)\n▶ EPA (「Eicosapentaenoic acid」)\n\n근거: 강의노트 p.39 (교수님 빈칸)"
+   "explanation": "정답: Eicosapentaenoic acid (에이코사펜타엔산)\n인정하는 답: Eicosapentaenoic acid / 에이코사펜타엔산\n\n노트 원문 (빈칸 채움):\n· (3) 2 double bonds, hexanoic acid → hexadienoic acid\n· 지방산 표기법: 탄소 수와 이중결합의 수를 이용 (탄소 수:이중결합 수)\n▶ EPA (「Eicosapentaenoic acid」)\n\n근거: 강의노트 p.39 (교수님 빈칸)"
   },
   {
    "id": 22,
    "question": "[지방질 · CH₃(CH₂)₁₆COOH hexanoic acid · p.39] ( ? )에 들어갈 말은?\n\n· (3) 2 double bonds, hexanoic acid → hexadienoic acid\n· ω-3, all-cis-5,8,11,14,17-eicosapentaenoic acid\n▶ DHA (（ ? ）)",
    "answer": [
-    "Docosahexaenoic acid"
+    "Docosahexaenoic acid",
+    "도코사헥사엔산"
    ],
-   "explanation": "정답: Docosahexaenoic acid\n\n노트 원문 (빈칸 채움):\n· (3) 2 double bonds, hexanoic acid → hexadienoic acid\n· ω-3, all-cis-5,8,11,14,17-eicosapentaenoic acid\n▶ DHA (「Docosahexaenoic acid」)\n\n근거: 강의노트 p.39 (교수님 빈칸)"
+   "explanation": "정답: Docosahexaenoic acid (도코사헥사엔산)\n인정하는 답: Docosahexaenoic acid / 도코사헥사엔산\n\n노트 원문 (빈칸 채움):\n· (3) 2 double bonds, hexanoic acid → hexadienoic acid\n· ω-3, all-cis-5,8,11,14,17-eicosapentaenoic acid\n▶ DHA (「Docosahexaenoic acid」)\n\n근거: 강의노트 p.39 (교수님 빈칸)"
   },
   {
    "id": 23,
    "question": "[지방질 · 지방질의 구성 · p.40] ( ? )에 들어갈 말은?\n\n· 지방질의 구성\n▶ （ ? ）= 1 Glycerol + 3 Fatty acids (FA)",
    "answer": [
-    "Triglyceride"
+    "Triglyceride",
+    "트리글리세라이드"
    ],
-   "explanation": "정답: Triglyceride\n\n노트 원문 (빈칸 채움):\n· 지방질의 구성\n▶ 「Triglyceride」= 1 Glycerol + 3 Fatty acids (FA)\n\n근거: 강의노트 p.40 (교수님 빈칸)"
+   "explanation": "정답: Triglyceride (트리글리세라이드)\n인정하는 답: Triglyceride / 트리글리세라이드\n\n노트 원문 (빈칸 채움):\n· 지방질의 구성\n▶ 「Triglyceride」= 1 Glycerol + 3 Fatty acids (FA)\n\n근거: 강의노트 p.40 (교수님 빈칸)"
   },
   {
    "id": 24,

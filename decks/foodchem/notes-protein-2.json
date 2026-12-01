@@ -7,17 +7,19 @@
    "id": 1,
    "question": "[단백질 · 단순단백질: 아미노산으로만 구성 · p.31] ③에 들어갈 말은?\n\n· (1)알부민 (albumin)\n▶ 동물성:（①）(난백),（②）(우유),（③）(혈청),（④）(근육)",
    "answer": [
-    "serumalbumin"
+    "serumalbumin",
+    "혈청알부민"
    ],
-   "explanation": "정답: serumalbumin\n같은 줄 빈칸 정답: ① ovalbumin, ② lactalbumin, ③ serumalbumin, ④ myogen\n\n노트 원문 (빈칸 채움):\n· (1)알부민 (albumin)\n▶ 동물성:「ovalbumin」(난백),「lactalbumin」(우유),「serumalbumin」(혈청),「myogen」(근육)\n\n근거: 강의노트 p.31 (교수님 빈칸)"
+   "explanation": "정답: serumalbumin (혈청알부민)\n인정하는 답: serumalbumin / 혈청알부민\n같은 줄 빈칸 정답: ① ovalbumin (오브알부민), ② lactalbumin (락트알부민), ③ serumalbumin (혈청알부민), ④ myogen (미오겐)\n\n노트 원문 (빈칸 채움):\n· (1)알부민 (albumin)\n▶ 동물성:「ovalbumin」(난백),「lactalbumin」(우유),「serumalbumin」(혈청),「myogen」(근육)\n\n근거: 강의노트 p.31 (교수님 빈칸)"
   },
   {
    "id": 2,
    "question": "[단백질 · 단순단백질: 아미노산으로만 구성 · p.31] ④에 들어갈 말은?\n\n· (1)알부민 (albumin)\n▶ 동물성:（①）(난백),（②）(우유),（③）(혈청),（④）(근육)",
    "answer": [
-    "myogen"
+    "myogen",
+    "미오겐"
    ],
-   "explanation": "정답: myogen\n같은 줄 빈칸 정답: ① ovalbumin, ② lactalbumin, ③ serumalbumin, ④ myogen\n\n노트 원문 (빈칸 채움):\n· (1)알부민 (albumin)\n▶ 동물성:「ovalbumin」(난백),「lactalbumin」(우유),「serumalbumin」(혈청),「myogen」(근육)\n\n근거: 강의노트 p.31 (교수님 빈칸)"
+   "explanation": "정답: myogen (미오겐)\n인정하는 답: myogen / 미오겐\n같은 줄 빈칸 정답: ① ovalbumin (오브알부민), ② lactalbumin (락트알부민), ③ serumalbumin (혈청알부민), ④ myogen (미오겐)\n\n노트 원문 (빈칸 채움):\n· (1)알부민 (albumin)\n▶ 동물성:「ovalbumin」(난백),「lactalbumin」(우유),「serumalbumin」(혈청),「myogen」(근육)\n\n근거: 강의노트 p.31 (교수님 빈칸)"
   },
   {
    "id": 3,
@@ -42,41 +44,46 @@
    "id": 5,
    "question": "[단백질 · 단순단백질: 아미노산으로만 구성 · p.31] ①에 들어갈 말은?\n\n· (2)글로블린 (globulin)\n▶ 동물성:（①）(난백), livetin (난황),（②）(우유),（③）(혈청),（④） (근육), fibrinogen (혈장)",
    "answer": [
-    "ovoglubulin"
+    "ovoglubulin",
+    "오보글로불린"
    ],
-   "explanation": "정답: ovoglubulin\n같은 줄 빈칸 정답: ① ovoglubulin, ② lactoglobulin, ③ serumglobulin, ④ myosin\n\n노트 원문 (빈칸 채움):\n· (2)글로블린 (globulin)\n▶ 동물성:「ovoglubulin」(난백), livetin (난황),「lactoglobulin」(우유),「serumglobulin」(혈청),「myosin」 (근육), fibrinogen (혈장)\n\n근거: 강의노트 p.31 (교수님 빈칸)"
+   "explanation": "정답: ovoglubulin (오보글로불린)\n인정하는 답: ovoglubulin / 오보글로불린\n같은 줄 빈칸 정답: ① ovoglubulin (오보글로불린), ② lactoglobulin (락토글로불린), ③ serumglobulin (혈청글로불린), ④ myosin (미오신)\n\n노트 원문 (빈칸 채움):\n· (2)글로블린 (globulin)\n▶ 동물성:「ovoglubulin」(난백), livetin (난황),「lactoglobulin」(우유),「serumglobulin」(혈청),「myosin」 (근육), fibrinogen (혈장)\n\n근거: 강의노트 p.31 (교수님 빈칸)"
   },
   {
    "id": 6,
    "question": "[단백질 · 단순단백질: 아미노산으로만 구성 · p.31] ②에 들어갈 말은?\n\n· (2)글로블린 (globulin)\n▶ 동물성:（①）(난백), livetin (난황),（②）(우유),（③）(혈청),（④） (근육), fibrinogen (혈장)",
    "answer": [
-    "lactoglobulin"
+    "lactoglobulin",
+    "락토글로불린"
    ],
-   "explanation": "정답: lactoglobulin\n같은 줄 빈칸 정답: ① ovoglubulin, ② lactoglobulin, ③ serumglobulin, ④ myosin\n\n노트 원문 (빈칸 채움):\n· (2)글로블린 (globulin)\n▶ 동물성:「ovoglubulin」(난백), livetin (난황),「lactoglobulin」(우유),「serumglobulin」(혈청),「myosin」 (근육), fibrinogen (혈장)\n\n근거: 강의노트 p.31 (교수님 빈칸)"
+   "explanation": "정답: lactoglobulin (락토글로불린)\n인정하는 답: lactoglobulin / 락토글로불린\n같은 줄 빈칸 정답: ① ovoglubulin (오보글로불린), ② lactoglobulin (락토글로불린), ③ serumglobulin (혈청글로불린), ④ myosin (미오신)\n\n노트 원문 (빈칸 채움):\n· (2)글로블린 (globulin)\n▶ 동물성:「ovoglubulin」(난백), livetin (난황),「lactoglobulin」(우유),「serumglobulin」(혈청),「myosin」 (근육), fibrinogen (혈장)\n\n근거: 강의노트 p.31 (교수님 빈칸)"
   },
   {
    "id": 7,
    "question": "[단백질 · 단순단백질: 아미노산으로만 구성 · p.31] ③에 들어갈 말은?\n\n· (2)글로블린 (globulin)\n▶ 동물성:（①）(난백), livetin (난황),（②）(우유),（③）(혈청),（④） (근육), fibrinogen (혈장)",
    "answer": [
-    "serumglobulin"
+    "serumglobulin",
+    "혈청글로불린"
    ],
-   "explanation": "정답: serumglobulin\n같은 줄 빈칸 정답: ① ovoglubulin, ② lactoglobulin, ③ serumglobulin, ④ myosin\n\n노트 원문 (빈칸 채움):\n· (2)글로블린 (globulin)\n▶ 동물성:「ovoglubulin」(난백), livetin (난황),「lactoglobulin」(우유),「serumglobulin」(혈청),「myosin」 (근육), fibrinogen (혈장)\n\n근거: 강의노트 p.31 (교수님 빈칸)"
+   "explanation": "정답: serumglobulin (혈청글로불린)\n인정하는 답: serumglobulin / 혈청글로불린\n같은 줄 빈칸 정답: ① ovoglubulin (오보글로불린), ② lactoglobulin (락토글로불린), ③ serumglobulin (혈청글로불린), ④ myosin (미오신)\n\n노트 원문 (빈칸 채움):\n· (2)글로블린 (globulin)\n▶ 동물성:「ovoglubulin」(난백), livetin (난황),「lactoglobulin」(우유),「serumglobulin」(혈청),「myosin」 (근육), fibrinogen (혈장)\n\n근거: 강의노트 p.31 (교수님 빈칸)"
   },
   {
    "id": 8,
    "question": "[단백질 · 단순단백질: 아미노산으로만 구성 · p.31] ④에 들어갈 말은?\n\n· (2)글로블린 (globulin)\n▶ 동물성:（①）(난백), livetin (난황),（②）(우유),（③）(혈청),（④） (근육), fibrinogen (혈장)",
    "answer": [
-    "myosin"
+    "myosin",
+    "미오신"
    ],
-   "explanation": "정답: myosin\n같은 줄 빈칸 정답: ① ovoglubulin, ② lactoglobulin, ③ serumglobulin, ④ myosin\n\n노트 원문 (빈칸 채움):\n· (2)글로블린 (globulin)\n▶ 동물성:「ovoglubulin」(난백), livetin (난황),「lactoglobulin」(우유),「serumglobulin」(혈청),「myosin」 (근육), fibrinogen (혈장)\n\n근거: 강의노트 p.31 (교수님 빈칸)"
+   "explanation": "정답: myosin (미오신)\n인정하는 답: myosin / 미오신\n같은 줄 빈칸 정답: ① ovoglubulin (오보글로불린), ② lactoglobulin (락토글로불린), ③ serumglobulin (혈청글로불린), ④ myosin (미오신)\n\n노트 원문 (빈칸 채움):\n· (2)글로블린 (globulin)\n▶ 동물성:「ovoglubulin」(난백), livetin (난황),「lactoglobulin」(우유),「serumglobulin」(혈청),「myosin」 (근육), fibrinogen (혈장)\n\n근거: 강의노트 p.31 (교수님 빈칸)"
   },
   {
    "id": 9,
    "question": "[단백질 · 단순단백질: 아미노산으로만 구성 · p.31] ( ? )에 들어갈 말은?\n\n· (2)글로블린 (globulin)\n▶ 식물성:（ ? ）(대두), legumin (완두), arachin (땅콩), edestin (대마), tuberin (감자), maysin (옥수수), pareolin (밀)",
    "answer": [
-    "glycinin"
+    "glycinin",
+    "글리시닌"
    ],
-   "explanation": "정답: glycinin\n\n노트 원문 (빈칸 채움):\n· (2)글로블린 (globulin)\n▶ 식물성:「glycinin」(대두), legumin (완두), arachin (땅콩), edestin (대마), tuberin (감자), maysin (옥수수), pareolin (밀)\n\n근거: 강의노트 p.31 (교수님 빈칸)"
+   "explanation": "정답: glycinin (글리시닌)\n인정하는 답: glycinin / 글리시닌\n\n노트 원문 (빈칸 채움):\n· (2)글로블린 (globulin)\n▶ 식물성:「glycinin」(대두), legumin (완두), arachin (땅콩), edestin (대마), tuberin (감자), maysin (옥수수), pareolin (밀)\n\n근거: 강의노트 p.31 (교수님 빈칸)"
   },
   {
    "id": 10,
@@ -223,15 +230,16 @@
    "answer": [
     "오리제닌"
    ],
-   "explanation": "정답: 오리제닌\n같은 줄 빈칸 정답: ① 오리제닌, ② lysine\n\n노트 원문 (빈칸 채움):\n· (1) 곡류 단백질\n· 쌀 단백질\n▶ 「오리제닌」(글루테린):「lysine」함량 낮음\n\n근거: 강의노트 p.33 (교수님 빈칸)"
+   "explanation": "정답: 오리제닌\n같은 줄 빈칸 정답: ① 오리제닌, ② lysine (라이신)\n\n노트 원문 (빈칸 채움):\n· (1) 곡류 단백질\n· 쌀 단백질\n▶ 「오리제닌」(글루테린):「lysine」함량 낮음\n\n근거: 강의노트 p.33 (교수님 빈칸)"
   },
   {
    "id": 27,
    "question": "[단백질 · [식물성단백질] · p.33] ②에 들어갈 말은?\n\n· (1) 곡류 단백질\n· 쌀 단백질\n▶ （①）(글루테린):（②）함량 낮음",
    "answer": [
-    "lysine"
+    "lysine",
+    "라이신"
    ],
-   "explanation": "정답: lysine\n같은 줄 빈칸 정답: ① 오리제닌, ② lysine\n\n노트 원문 (빈칸 채움):\n· (1) 곡류 단백질\n· 쌀 단백질\n▶ 「오리제닌」(글루테린):「lysine」함량 낮음\n\n근거: 강의노트 p.33 (교수님 빈칸)"
+   "explanation": "정답: lysine (라이신)\n인정하는 답: lysine / 라이신\n같은 줄 빈칸 정답: ① 오리제닌, ② lysine (라이신)\n\n노트 원문 (빈칸 채움):\n· (1) 곡류 단백질\n· 쌀 단백질\n▶ 「오리제닌」(글루테린):「lysine」함량 낮음\n\n근거: 강의노트 p.33 (교수님 빈칸)"
   },
   {
    "id": 28,

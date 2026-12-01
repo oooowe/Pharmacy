@@ -41,15 +41,16 @@
    "answer": [
     "산화환원효소"
    ],
-   "explanation": "정답: 산화환원효소\n같은 줄 빈칸 정답: ① 산화환원효소, ② FAD와 FMN\n\n노트 원문 (빈칸 채움):\n· 1) 화학 구조 및 특성\n▶ 생체 내의「산화환원효소」에 관여하는 조효소「FAD와 FMN」구성성분\n\n근거: 강의노트 p.52 (교수님 빈칸)"
+   "explanation": "정답: 산화환원효소\n같은 줄 빈칸 정답: ① 산화환원효소, ② FAD와 FMN (에프에이디와 에프엠엔)\n\n노트 원문 (빈칸 채움):\n· 1) 화학 구조 및 특성\n▶ 생체 내의「산화환원효소」에 관여하는 조효소「FAD와 FMN」구성성분\n\n근거: 강의노트 p.52 (교수님 빈칸)"
   },
   {
    "id": 6,
    "question": "[비타민 · 리보플라빈 (비타민 B₂) · p.52] ②에 들어갈 말은?\n\n· 1) 화학 구조 및 특성\n▶ 생체 내의（①）에 관여하는 조효소（②）구성성분",
    "answer": [
-    "FAD와 FMN"
+    "FAD와 FMN",
+    "에프에이디와 에프엠엔"
    ],
-   "explanation": "정답: FAD와 FMN\n같은 줄 빈칸 정답: ① 산화환원효소, ② FAD와 FMN\n\n노트 원문 (빈칸 채움):\n· 1) 화학 구조 및 특성\n▶ 생체 내의「산화환원효소」에 관여하는 조효소「FAD와 FMN」구성성분\n\n근거: 강의노트 p.52 (교수님 빈칸)"
+   "explanation": "정답: FAD와 FMN (에프에이디와 에프엠엔)\n인정하는 답: FAD와 FMN / 에프에이디와 에프엠엔\n같은 줄 빈칸 정답: ① 산화환원효소, ② FAD와 FMN (에프에이디와 에프엠엔)\n\n노트 원문 (빈칸 채움):\n· 1) 화학 구조 및 특성\n▶ 생체 내의「산화환원효소」에 관여하는 조효소「FAD와 FMN」구성성분\n\n근거: 강의노트 p.52 (교수님 빈칸)"
   },
   {
    "id": 7,
@@ -102,9 +103,10 @@
     "pantoic acid + 베타-alanine",
     "pantoic acid + 베타 alanine",
     "pantoic acid + 베타alanine",
-    "pantoic acid + βalanine"
+    "pantoic acid + βalanine",
+    "판토산 + 베타알라닌"
    ],
-   "explanation": "정답: pantoic acid + β-alanine\n인정하는 답: pantoic acid + β-alanine / pantoic acid + 베타-alanine / pantoic acid + 베타 alanine\n\n노트 원문 (빈칸 채움):\n· 판토텐산(비타민 B₅)\n▶ Pantothenic acid:「pantoic acid + β-alanine」\n\n근거: 강의노트 p.54 (교수님 빈칸)"
+   "explanation": "정답: pantoic acid + β-alanine (판토산 + 베타알라닌)\n인정하는 답: pantoic acid + β-alanine / pantoic acid + 베타-alanine / pantoic acid + 베타 alanine / 판토산 + 베타알라닌\n\n노트 원문 (빈칸 채움):\n· 판토텐산(비타민 B₅)\n▶ Pantothenic acid:「pantoic acid + β-alanine」\n\n근거: 강의노트 p.54 (교수님 빈칸)"
   },
   {
    "id": 13,
@@ -131,15 +133,16 @@
     "코발아민",
     "Cobalamine코발아민"
    ],
-   "explanation": "정답: Cobalamine (코발아민)\n인정하는 답: Cobalamine (코발아민) / Cobalamine / 코발아민\n같은 줄 빈칸 정답: ① Cobalamine (코발아민), ② Cobalt\n\n노트 원문 (빈칸 채움):\n· 비타민 B₁₂\n▶ 「Cobalamine (코발아민)」: 분자 중「Cobalt」함유\n\n근거: 강의노트 p.54 (교수님 빈칸)"
+   "explanation": "정답: Cobalamine (코발아민)\n인정하는 답: Cobalamine (코발아민) / Cobalamine / 코발아민\n같은 줄 빈칸 정답: ① Cobalamine (코발아민), ② Cobalt (코발트)\n\n노트 원문 (빈칸 채움):\n· 비타민 B₁₂\n▶ 「Cobalamine (코발아민)」: 분자 중「Cobalt」함유\n\n근거: 강의노트 p.54 (교수님 빈칸)"
   },
   {
    "id": 16,
    "question": "[비타민 · 비타민 B₁₂ · p.54] ②에 들어갈 말은?\n\n· 비타민 B₁₂\n▶ （①）: 분자 중（②）함유",
    "answer": [
-    "Cobalt"
+    "Cobalt",
+    "코발트"
    ],
-   "explanation": "정답: Cobalt\n같은 줄 빈칸 정답: ① Cobalamine (코발아민), ② Cobalt\n\n노트 원문 (빈칸 채움):\n· 비타민 B₁₂\n▶ 「Cobalamine (코발아민)」: 분자 중「Cobalt」함유\n\n근거: 강의노트 p.54 (교수님 빈칸)"
+   "explanation": "정답: Cobalt (코발트)\n인정하는 답: Cobalt / 코발트\n같은 줄 빈칸 정답: ① Cobalamine (코발아민), ② Cobalt (코발트)\n\n노트 원문 (빈칸 채움):\n· 비타민 B₁₂\n▶ 「Cobalamine (코발아민)」: 분자 중「Cobalt」함유\n\n근거: 강의노트 p.54 (교수님 빈칸)"
   },
   {
    "id": 17,

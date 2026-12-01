@@ -93,9 +93,10 @@
    "id": 11,
    "question": "[무기질 · p.57] ( ? )에 들어갈 말은?\n\n▶ 칼슘 (（ ? ）)\n   · 1) 분포\n   · 인체에 가장 함량이 높은 무기질\n   · 99%는뼈와 치아에인산염(Ca₃(PO₄)₂) 또는탄산염(CaCO₃)의 형태로 존재",
    "answer": [
-    "Calcium, Ca"
+    "Calcium, Ca",
+    "칼슘"
    ],
-   "explanation": "정답: Calcium, Ca\n\n노트 원문 (빈칸 채움):\n▶ 칼슘 (「Calcium, Ca」)\n   · 1) 분포\n   · 인체에 가장 함량이 높은 무기질\n   · 99%는뼈와 치아에인산염(Ca₃(PO₄)₂) 또는탄산염(CaCO₃)의 형태로 존재\n\n근거: 강의노트 p.57 (교수님 빈칸)"
+   "explanation": "정답: Calcium, Ca (칼슘)\n인정하는 답: Calcium, Ca / 칼슘\n\n노트 원문 (빈칸 채움):\n▶ 칼슘 (「Calcium, Ca」)\n   · 1) 분포\n   · 인체에 가장 함량이 높은 무기질\n   · 99%는뼈와 치아에인산염(Ca₃(PO₄)₂) 또는탄산염(CaCO₃)의 형태로 존재\n\n근거: 강의노트 p.57 (교수님 빈칸)"
   },
   {
    "id": 12,
@@ -163,25 +164,28 @@
    "id": 19,
    "question": "[무기질 · p.58] ①에 들어갈 말은?\n\n▶ 나트륨 (（①）) & 염소 (（②）)\n   · 1) 분포\n   · Na: 인체 내에서 약 50g 함유\n   · 전해질로 체액에 이온으로 존재",
    "answer": [
-    "Sodium, Na"
+    "Sodium, Na",
+    "나트륨"
    ],
-   "explanation": "정답: Sodium, Na\n같은 줄 빈칸 정답: ① Sodium, Na, ② Chlorine, Cl\n\n노트 원문 (빈칸 채움):\n▶ 나트륨 (「Sodium, Na」) & 염소 (「Chlorine, Cl」)\n   · 1) 분포\n   · Na: 인체 내에서 약 50g 함유\n   · 전해질로 체액에 이온으로 존재\n\n근거: 강의노트 p.58 (교수님 빈칸)"
+   "explanation": "정답: Sodium, Na (나트륨)\n인정하는 답: Sodium, Na / 나트륨\n같은 줄 빈칸 정답: ① Sodium, Na (나트륨), ② Chlorine, Cl (염소)\n\n노트 원문 (빈칸 채움):\n▶ 나트륨 (「Sodium, Na」) & 염소 (「Chlorine, Cl」)\n   · 1) 분포\n   · Na: 인체 내에서 약 50g 함유\n   · 전해질로 체액에 이온으로 존재\n\n근거: 강의노트 p.58 (교수님 빈칸)"
   },
   {
    "id": 20,
    "question": "[무기질 · p.58] ②에 들어갈 말은?\n\n▶ 나트륨 (（①）) & 염소 (（②）)\n   · 1) 분포\n   · Na: 인체 내에서 약 50g 함유\n   · 전해질로 체액에 이온으로 존재",
    "answer": [
-    "Chlorine, Cl"
+    "Chlorine, Cl",
+    "염소"
    ],
-   "explanation": "정답: Chlorine, Cl\n같은 줄 빈칸 정답: ① Sodium, Na, ② Chlorine, Cl\n\n노트 원문 (빈칸 채움):\n▶ 나트륨 (「Sodium, Na」) & 염소 (「Chlorine, Cl」)\n   · 1) 분포\n   · Na: 인체 내에서 약 50g 함유\n   · 전해질로 체액에 이온으로 존재\n\n근거: 강의노트 p.58 (교수님 빈칸)"
+   "explanation": "정답: Chlorine, Cl (염소)\n인정하는 답: Chlorine, Cl / 염소\n같은 줄 빈칸 정답: ① Sodium, Na (나트륨), ② Chlorine, Cl (염소)\n\n노트 원문 (빈칸 채움):\n▶ 나트륨 (「Sodium, Na」) & 염소 (「Chlorine, Cl」)\n   · 1) 분포\n   · Na: 인체 내에서 약 50g 함유\n   · 전해질로 체액에 이온으로 존재\n\n근거: 강의노트 p.58 (교수님 빈칸)"
   },
   {
    "id": 21,
    "question": "[무기질 · p.58] ( ? )에 들어갈 말은?\n\n▶ 칼륨 (（ ? ）)\n   · 1) 분포\n   · 인체 내에 약 100g 함유\n   · 97%가 세포내액에서 염화물 (KCl), 인산염 (K HPO ), 탄산염 (K CO , KHCO )의 형태로 존",
    "answer": [
-    "Potassium, K"
+    "Potassium, K",
+    "칼륨"
    ],
-   "explanation": "정답: Potassium, K\n\n노트 원문 (빈칸 채움):\n▶ 칼륨 (「Potassium, K」)\n   · 1) 분포\n   · 인체 내에 약 100g 함유\n   · 97%가 세포내액에서 염화물 (KCl), 인산염 (K HPO ), 탄산염 (K CO , KHCO )의 형태로 존\n\n근거: 강의노트 p.58 (교수님 빈칸)"
+   "explanation": "정답: Potassium, K (칼륨)\n인정하는 답: Potassium, K / 칼륨\n\n노트 원문 (빈칸 채움):\n▶ 칼륨 (「Potassium, K」)\n   · 1) 분포\n   · 인체 내에 약 100g 함유\n   · 97%가 세포내액에서 염화물 (KCl), 인산염 (K HPO ), 탄산염 (K CO , KHCO )의 형태로 존\n\n근거: 강의노트 p.58 (교수님 빈칸)"
   },
   {
    "id": 22,
@@ -198,9 +202,10 @@
    "id": 23,
    "question": "[무기질 · 마그네슘 (Magnesium, Mg) · p.58] ( ? )에 들어갈 말은?\n\n· 마그네슘 (Magnesium, Mg)\n· 3) 주요 급원 식품\n▶ 곡류외피의（ ? ）: Mg과 불용성 염을 형성 → 흡수저해",
    "answer": [
-    "phytic acid"
+    "phytic acid",
+    "피트산"
    ],
-   "explanation": "정답: phytic acid\n\n노트 원문 (빈칸 채움):\n· 마그네슘 (Magnesium, Mg)\n· 3) 주요 급원 식품\n▶ 곡류외피의「phytic acid」: Mg과 불용성 염을 형성 → 흡수저해\n\n근거: 강의노트 p.58 (교수님 빈칸)"
+   "explanation": "정답: phytic acid (피트산)\n인정하는 답: phytic acid / 피트산\n\n노트 원문 (빈칸 채움):\n· 마그네슘 (Magnesium, Mg)\n· 3) 주요 급원 식품\n▶ 곡류외피의「phytic acid」: Mg과 불용성 염을 형성 → 흡수저해\n\n근거: 강의노트 p.58 (교수님 빈칸)"
   },
   {
    "id": 24,
