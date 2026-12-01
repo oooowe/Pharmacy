@@ -1,0 +1,278 @@
+{
+ "deckId": "foodchem-quiz-lipid",
+ "subject": "식품화학",
+ "title": "A · 퀴즈① 지방질 (원문 그대로)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[퀴즈① 1번] ①에 들어갈 말은?\n\n지방질은 물에 녹지 않으나 유기 용매인 （①） 등에 녹는다.",
+   "answer": [
+    "ether, chloroform, acetone, benzene",
+    "ether",
+    "에테르",
+    "chloroform",
+    "클로로포름",
+    "acetone",
+    "아세톤",
+    "benzene",
+    "벤젠",
+    "ether,chloroform,acetone,benzene"
+   ],
+   "explanation": "정답: ether, chloroform, acetone, benzene\n\n완성 문장:\n지방질은 물에 녹지 않으나 유기 용매인 「ether, chloroform, acetone, benzene」 등에 녹는다.\n\n근거: 강의노트 p.37 '물과 같은 극성 용매에는 거의 녹지 않으나 비극성인 유기용매 (ether, chloroform, acetone, benzene)에 녹는 물질'\n넷 중 하나만 써도 정답으로 인정한다."
+  },
+  {
+   "id": 2,
+   "question": "[퀴즈① 2번] Fat과 Oil의 차이점은 무엇인가?",
+   "answer": [
+    "상온에서 고체는 Fat, 액체는 Oil",
+    "상온에서고체액체",
+    "고체액체",
+    "상온고체액체",
+    "Fat은고체Oil은액체",
+    "지방은고체기름은액체"
+   ],
+   "explanation": "모범 답: 상온에서 고체인 것이 지방(Fat), 액체인 것이 기름(Oil)이다.\n(Fat은 포화지방산이 많아 융점이 높고 주로 동물성, Oil은 불포화지방산이 많아 융점이 낮고 주로 식물성)\n\n근거: 강의노트 p.37 '지방질의 분류 – 물리적 성상: 기름 (Oil) / 지방 (Fat)'\n⚠ 노트에는 이름만 있고 설명이 비어 있다. 모범 답은 일반 식품화학 내용으로 채움 — 수업 필기로 확인할 것.\n서술형이므로 뜻이 맞으면 '맞은 걸로 처리'를 누른다."
+  },
+  {
+   "id": 3,
+   "question": "[퀴즈① 3번] ①에 들어갈 말은?\n\n지방산은 분자 내에 이중 결합을 가지고 있지 않은 （①） 지방산과 이중 결합을 가지고 있는 （②） 지방산으로 분류한다.",
+   "answer": [
+    "포화",
+    "포화지방산",
+    "saturated"
+   ],
+   "explanation": "정답: 포화\n\n완성 문장:\n지방산은 분자 내에 이중 결합을 가지고 있지 않은 「포화」 지방산과 이중 결합을 가지고 있는 「불포화」 지방산으로 분류한다.\n\n근거: 강의노트 p.38 '포화지방산: 분자 내에 이중결합을 가지고 있지 않음 / 불포화지방산: 분자 내에 이중결합을 가지고 있음'"
+  },
+  {
+   "id": 4,
+   "question": "[퀴즈① 3번] ②에 들어갈 말은?\n\n지방산은 분자 내에 이중 결합을 가지고 있지 않은 （①） 지방산과 이중 결합을 가지고 있는 （②） 지방산으로 분류한다.",
+   "answer": [
+    "불포화",
+    "불포화지방산",
+    "unsaturated"
+   ],
+   "explanation": "정답: 불포화\n\n완성 문장:\n지방산은 분자 내에 이중 결합을 가지고 있지 않은 「포화」 지방산과 이중 결합을 가지고 있는 「불포화」 지방산으로 분류한다.\n\n근거: 강의노트 p.38 '포화지방산: 분자 내에 이중결합을 가지고 있지 않음 / 불포화지방산: 분자 내에 이중결합을 가지고 있음'"
+  },
+  {
+   "id": 5,
+   "question": "[퀴즈① 4번] ①에 들어갈 말은?\n\n다음 지방산의 일반 명칭과 계통 명칭은?\n(1) C16:0 일반명 （①）, 계통명 （②）\n(2) C18:2 일반명 （③）, 계통명 （④）",
+   "answer": [
+    "palmitic acid",
+    "palmiticacid",
+    "palmitic",
+    "팔미트산",
+    "팔미틱산"
+   ],
+   "explanation": "정답: palmitic acid\n\n완성 문장:\n다음 지방산의 일반 명칭과 계통 명칭은?\n(1) C16:0 일반명 「palmitic acid」, 계통명 「hexadecanoic acid」\n(2) C18:2 일반명 「linoleic acid」, 계통명 「9,12-octadecadienoic acid」\n\n근거: 강의노트 p.39 'C16, Hexadecanoic acid = Palmitic acid' / '계통명: 9,12-octadecadienoic acid, 관용명: Linoleic acid'"
+  },
+  {
+   "id": 6,
+   "question": "[퀴즈① 4번] ②에 들어갈 말은?\n\n다음 지방산의 일반 명칭과 계통 명칭은?\n(1) C16:0 일반명 （①）, 계통명 （②）\n(2) C18:2 일반명 （③）, 계통명 （④）",
+   "answer": [
+    "hexadecanoic acid",
+    "hexadecanoicacid",
+    "헥사데칸산"
+   ],
+   "explanation": "정답: hexadecanoic acid\n\n완성 문장:\n다음 지방산의 일반 명칭과 계통 명칭은?\n(1) C16:0 일반명 「palmitic acid」, 계통명 「hexadecanoic acid」\n(2) C18:2 일반명 「linoleic acid」, 계통명 「9,12-octadecadienoic acid」\n\n근거: 강의노트 p.39 'C16, Hexadecanoic acid = Palmitic acid' / '계통명: 9,12-octadecadienoic acid, 관용명: Linoleic acid'"
+  },
+  {
+   "id": 7,
+   "question": "[퀴즈① 4번] ③에 들어갈 말은?\n\n다음 지방산의 일반 명칭과 계통 명칭은?\n(1) C16:0 일반명 （①）, 계통명 （②）\n(2) C18:2 일반명 （③）, 계통명 （④）",
+   "answer": [
+    "linoleic acid",
+    "linoleicacid",
+    "linoleic",
+    "리놀레산"
+   ],
+   "explanation": "정답: linoleic acid\n\n완성 문장:\n다음 지방산의 일반 명칭과 계통 명칭은?\n(1) C16:0 일반명 「palmitic acid」, 계통명 「hexadecanoic acid」\n(2) C18:2 일반명 「linoleic acid」, 계통명 「9,12-octadecadienoic acid」\n\n근거: 강의노트 p.39 'C16, Hexadecanoic acid = Palmitic acid' / '계통명: 9,12-octadecadienoic acid, 관용명: Linoleic acid'"
+  },
+  {
+   "id": 8,
+   "question": "[퀴즈① 4번] ④에 들어갈 말은?\n\n다음 지방산의 일반 명칭과 계통 명칭은?\n(1) C16:0 일반명 （①）, 계통명 （②）\n(2) C18:2 일반명 （③）, 계통명 （④）",
+   "answer": [
+    "9,12-octadecadienoic acid",
+    "9,12-octadecadienoicacid",
+    "octadecadienoic acid",
+    "octadecadienoicacid"
+   ],
+   "explanation": "정답: 9,12-octadecadienoic acid\n\n완성 문장:\n다음 지방산의 일반 명칭과 계통 명칭은?\n(1) C16:0 일반명 「palmitic acid」, 계통명 「hexadecanoic acid」\n(2) C18:2 일반명 「linoleic acid」, 계통명 「9,12-octadecadienoic acid」\n\n근거: 강의노트 p.39 'C16, Hexadecanoic acid = Palmitic acid' / '계통명: 9,12-octadecadienoic acid, 관용명: Linoleic acid'"
+  },
+  {
+   "id": 9,
+   "question": "[퀴즈① 5번] ①에 들어갈 말은?\n\n불포화지방산은 이중결합의 형태에 따라 （①）형과 （②）형이 있다.",
+   "answer": [
+    "cis",
+    "시스"
+   ],
+   "explanation": "정답: cis\n\n완성 문장:\n불포화지방산은 이중결합의 형태에 따라 「cis」형과 「trans」형이 있다.\n\n근거: 강의노트 p.38 '불포화 지방산의 이중결합은 cis 아니면 trans형, 대부분은 불안정한 cis형을 취함'\n두 칸은 순서가 바뀌어도 된다(cis·trans)."
+  },
+  {
+   "id": 10,
+   "question": "[퀴즈① 5번] ②에 들어갈 말은?\n\n불포화지방산은 이중결합의 형태에 따라 （①）형과 （②）형이 있다.",
+   "answer": [
+    "trans",
+    "트랜스"
+   ],
+   "explanation": "정답: trans\n\n완성 문장:\n불포화지방산은 이중결합의 형태에 따라 「cis」형과 「trans」형이 있다.\n\n근거: 강의노트 p.38 '불포화 지방산의 이중결합은 cis 아니면 trans형, 대부분은 불안정한 cis형을 취함'\n두 칸은 순서가 바뀌어도 된다(cis·trans)."
+  },
+  {
+   "id": 11,
+   "question": "[퀴즈① 6번] 생선에 많이 함유되어 있으며 오메가-3 지방산으로 건강기능식품에 이용되는 불포화지방산은? (두 가지)",
+   "answer": [
+    "EPA, DHA",
+    "EPA,DHA",
+    "DHA,EPA",
+    "EPADHA",
+    "DHAEPA",
+    "EPA와DHA",
+    "DHA와EPA"
+   ],
+   "explanation": "정답: EPA (Eicosapentaenoic acid, 20:5 n-3), DHA (Docosahexaenoic acid, 22:6 n-3)\n\n근거: 강의노트 p.39"
+  },
+  {
+   "id": 12,
+   "question": "[퀴즈① 7번] ①에 들어갈 말은?\n\n트라이글리세라이드(Triglyceride)는 1분자의 （①）과 3분자의 （②）이 （③） 결합으로 이루어져 있다.",
+   "answer": [
+    "글리세롤",
+    "glycerol",
+    "글리세린"
+   ],
+   "explanation": "정답: 글리세롤\n\n완성 문장:\n트라이글리세라이드(Triglyceride)는 1분자의 「글리세롤」과 3분자의 「지방산」이 「에스테르」 결합으로 이루어져 있다.\n\n근거: 강의노트 p.37 'Triglyceride = 1 Glycerol + 3 Fatty acids (FA)', 'Triglyceride = ESTERS of glycerol and 3 fatty acids'"
+  },
+  {
+   "id": 13,
+   "question": "[퀴즈① 7번] ②에 들어갈 말은?\n\n트라이글리세라이드(Triglyceride)는 1분자의 （①）과 3분자의 （②）이 （③） 결합으로 이루어져 있다.",
+   "answer": [
+    "지방산",
+    "fatty acid",
+    "fattyacids",
+    "fattyacid"
+   ],
+   "explanation": "정답: 지방산\n\n완성 문장:\n트라이글리세라이드(Triglyceride)는 1분자의 「글리세롤」과 3분자의 「지방산」이 「에스테르」 결합으로 이루어져 있다.\n\n근거: 강의노트 p.37 'Triglyceride = 1 Glycerol + 3 Fatty acids (FA)', 'Triglyceride = ESTERS of glycerol and 3 fatty acids'"
+  },
+  {
+   "id": 14,
+   "question": "[퀴즈① 7번] ③에 들어갈 말은?\n\n트라이글리세라이드(Triglyceride)는 1분자의 （①）과 3분자의 （②）이 （③） 결합으로 이루어져 있다.",
+   "answer": [
+    "에스테르",
+    "ester"
+   ],
+   "explanation": "정답: 에스테르\n\n완성 문장:\n트라이글리세라이드(Triglyceride)는 1분자의 「글리세롤」과 3분자의 「지방산」이 「에스테르」 결합으로 이루어져 있다.\n\n근거: 강의노트 p.37 'Triglyceride = 1 Glycerol + 3 Fatty acids (FA)', 'Triglyceride = ESTERS of glycerol and 3 fatty acids'"
+  },
+  {
+   "id": 15,
+   "question": "[퀴즈① 8번] 다음 중 융점이 가장 낮은 지방산은?",
+   "answer": "Linolenic acid",
+   "explanation": "정답: Linolenic acid (C18:3)\n\n같은 C18이면 이중결합이 많을수록 융점이 낮다.\nStearic acid C18:0 > Oleic acid C18:1 > Linoleic acid C18:2 > Linolenic acid C18:3 (융점 높은 순)\n\n근거: 강의노트 p.39 (리놀레산 C18:2, 리노렌산 C18:3)\n⚠ 노트의 '(2) 융점' 항목은 비어 있다. 이중결합↑ → 융점↓ 원리는 일반 식품화학 내용 — 수업 필기로 확인할 것.",
+   "choices": [
+    "Stearic acid",
+    "Oleic acid",
+    "Linoleic acid",
+    "Linolenic acid"
+   ]
+  },
+  {
+   "id": 16,
+   "question": "[퀴즈① 9번] 위 지방산(Stearic acid, Oleic acid, Linoleic acid, Linolenic acid)을 이중결합 개수에 따라 나열하시오. (적은 것부터)",
+   "answer": [
+    "Stearic acid < Oleic acid < Linoleic acid < Linolenic acid",
+    "stearicacid<oleicacid<linoleicacid<linolenicacid",
+    "stearic<oleic<linoleic<linolenic",
+    "stearicacid,oleicacid,linoleicacid,linolenicacid",
+    "stearic,oleic,linoleic,linolenic",
+    "linolenicacid>linoleicacid>oleicacid>stearicacid",
+    "linolenic>linoleic>oleic>stearic"
+   ],
+   "explanation": "정답: Stearic acid (0개) < Oleic acid (1개) < Linoleic acid (2개) < Linolenic acid (3개)\n\n근거: 강의노트 p.39 (C18:0 Stearic acid, C18:2 Linoleic acid, C18:3 Linolenic acid)"
+  },
+  {
+   "id": 17,
+   "question": "[퀴즈① 10번] ①에 들어갈 말은?\n\n레시틴 = （①）",
+   "answer": [
+    "phosphatidyl choline",
+    "phosphatidylcholine",
+    "포스파티딜콜린",
+    "PC"
+   ],
+   "explanation": "정답: phosphatidyl choline\n\n완성 문장:\n레시틴 = 「phosphatidyl choline」\n\n근거: 강의노트 p.40 '레시틴 (Lecithin) ▪ Phosphatidyl choline'"
+  },
+  {
+   "id": 18,
+   "question": "[퀴즈① 11번] 유지 가열 시 유지 표면에서 엷은 푸른 연기가 발생할 때의 온도를 무엇이라고 하는가?",
+   "answer": [
+    "발연점",
+    "smoking point",
+    "smokingpoint",
+    "smoke point",
+    "smokepoint"
+   ],
+   "explanation": "정답: 발연점 (Smoking point)\n글리세롤이 분해되어 acrolein 생성 → 나쁜 맛, 냄새. 튀김 식품에는 발연점이 높은 유지를 쓴다.\n(발연점 → 인화점 → 연소점 순으로 높아짐)\n\n근거: 강의노트 p.43"
+  },
+  {
+   "id": 19,
+   "question": "[퀴즈① 12번] ①에 들어갈 말은?\n\n（①）란 유지 1g 중에 함유된 free fatty acids를 중화하는데 필요한 KOH의 mg수로 표시되며 유지 품질 저하 정도를 나타내는 하나의 척도이다.",
+   "answer": [
+    "산가",
+    "acid value",
+    "acidvalue",
+    "AV"
+   ],
+   "explanation": "정답: 산가\n\n완성 문장:\n「산가」란 유지 1g 중에 함유된 free fatty acids를 중화하는데 필요한 KOH의 mg수로 표시되며 유지 품질 저하 정도를 나타내는 하나의 척도이다.\n\n근거: 강의노트 p.43 '(1) 산가 (Acid value): 유지 1g 중에 함유된 유리 지방산 (free fatty acids)을 중화하는 데 필요한 KOH의 mg수, 유지의 품질 저하 정도를 나타내는 척도'\n헷갈리는 짝: 비누화가 = 유지 1g을 비누화하는 데 필요한 KOH mg 수"
+  },
+  {
+   "id": 20,
+   "question": "[퀴즈① 13번] ①에 들어갈 말은?\n\n불포화지방산에 수소를 첨가하여 융점이 높은 （①）으로 변화되면 액체 유지가 고체 형태의 지방으로 변화되는 현상을 （②）라고 한다.",
+   "answer": [
+    "포화지방산",
+    "포화지방",
+    "saturated fatty acid"
+   ],
+   "explanation": "정답: 포화지방산\n\n완성 문장:\n불포화지방산에 수소를 첨가하여 융점이 높은 「포화지방산」으로 변화되면 액체 유지가 고체 형태의 지방으로 변화되는 현상을 「경화」라고 한다.\n\n근거: 강의노트 p.44 '경화(hardening): 불포화 지방산에 수소를 첨가하여 융점이 높은 포화지방산으로 변화되어 액체 유지가 고체 지방으로 변화 (마가린)'"
+  },
+  {
+   "id": 21,
+   "question": "[퀴즈① 13번] ②에 들어갈 말은?\n\n불포화지방산에 수소를 첨가하여 융점이 높은 （①）으로 변화되면 액체 유지가 고체 형태의 지방으로 변화되는 현상을 （②）라고 한다.",
+   "answer": [
+    "경화",
+    "hardening",
+    "경화(hardening)"
+   ],
+   "explanation": "정답: 경화\n\n완성 문장:\n불포화지방산에 수소를 첨가하여 융점이 높은 「포화지방산」으로 변화되면 액체 유지가 고체 형태의 지방으로 변화되는 현상을 「경화」라고 한다.\n\n근거: 강의노트 p.44 '경화(hardening): 불포화 지방산에 수소를 첨가하여 융점이 높은 포화지방산으로 변화되어 액체 유지가 고체 지방으로 변화 (마가린)'"
+  },
+  {
+   "id": 22,
+   "question": "[퀴즈① 14번] ①에 들어갈 말은?\n\n식용유지 중 지방산은 공기 중의 산소를 흡수하여 산화가 일어나는데 이를 （①）라 한다. 이 과정 중 유지의 산소흡수속도가 매우 느린 어느 일정 기간을 （②）이라고 한다.",
+   "answer": [
+    "자동산화",
+    "autoxidation",
+    "자동산화(autoxidation)"
+   ],
+   "explanation": "정답: 자동산화\n\n완성 문장:\n식용유지 중 지방산은 공기 중의 산소를 흡수하여 산화가 일어나는데 이를 「자동산화」라 한다. 이 과정 중 유지의 산소흡수속도가 매우 느린 어느 일정 기간을 「유도기간」이라고 한다.\n\n근거: 강의노트 p.45 '비효소적 산화형 산패: 자동산화 (Autoxidation) – 개요, 전파, 종결의 3단계로 진행 / 유도기간 (induction period): 유지를 저장하여 산패가 발생하기 직전까지의 기간'"
+  },
+  {
+   "id": 23,
+   "question": "[퀴즈① 14번] ②에 들어갈 말은?\n\n식용유지 중 지방산은 공기 중의 산소를 흡수하여 산화가 일어나는데 이를 （①）라 한다. 이 과정 중 유지의 산소흡수속도가 매우 느린 어느 일정 기간을 （②）이라고 한다.",
+   "answer": [
+    "유도기간",
+    "induction period",
+    "inductionperiod"
+   ],
+   "explanation": "정답: 유도기간\n\n완성 문장:\n식용유지 중 지방산은 공기 중의 산소를 흡수하여 산화가 일어나는데 이를 「자동산화」라 한다. 이 과정 중 유지의 산소흡수속도가 매우 느린 어느 일정 기간을 「유도기간」이라고 한다.\n\n근거: 강의노트 p.45 '비효소적 산화형 산패: 자동산화 (Autoxidation) – 개요, 전파, 종결의 3단계로 진행 / 유도기간 (induction period): 유지를 저장하여 산패가 발생하기 직전까지의 기간'"
+  },
+  {
+   "id": 24,
+   "question": "[퀴즈① 15번] 유지의 산패 정도를 측정하는 방법을 쓰시오(2종).",
+   "answer": [
+    "과산화물가, TBA가",
+    "과산화물가,TBA가",
+    "TBA가,과산화물가",
+    "과산화물가TBA가",
+    "peroxidevalue,TBA",
+    "과산화물가",
+    "TBA가",
+    "TBA"
+   ],
+   "explanation": "모범 답(아무거나 2가지): 과산화물가 (peroxide value), TBA (Thiobabituric acid)가\n\n노트의 측정 방법 전체:\n· CDA (conjugated dienoic acid) 측정법 — 자외선 분광광도법\n· Headspace oxygen 소거법\n· 과산화물가 (peroxide value) — 1차 생성물(hydroperoxide)\n· TBA가 — 2차 생성물 malonaldehyde, 적자색 @ 538 nm\n· 총 카르보닐 화합물 측정\n· AOM (active oxygen method) 법\n· Oven 시험법\n\n근거: 강의노트 p.46-47\n여러 답이 가능한 문제이므로 위 목록 중 2가지를 썼으면 '맞은 걸로 처리'를 누른다."
+  }
+ ]
+}

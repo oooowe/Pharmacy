@@ -1,0 +1,238 @@
+{
+ "deckId": "foodchem-quiz-vit-min",
+ "subject": "식품화학",
+ "title": "A · 퀴즈② 비타민·무기질 (원문 그대로)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[퀴즈② 1번] 지방에 의해서 흡수가 증진되는 비타민을 모두 고르시오.\n① 비타민 K ② 비타민 C ③ Folic acid ④ 비타민 D ⑤ Niacin",
+   "answer": "①④",
+   "explanation": "정답: ① 비타민 K, ④ 비타민 D\n\n지방에 의해 흡수가 증진 = 지용성 비타민 (A, D, E, K, F)\n비타민 C, Folic acid(B9), Niacin(B3)은 수용성.\n\n근거: 강의노트 p.49",
+   "choices": [
+    "①④",
+    "①②④",
+    "①④⑤",
+    "③④",
+    "①③④"
+   ]
+  },
+  {
+   "id": 2,
+   "question": "[퀴즈② 2번] ①에 들어갈 말은?\n\nβ-Carotene은 （①）의 프로비타민이다.",
+   "answer": [
+    "비타민 A",
+    "비타민a",
+    "vitamina",
+    "vitamin a",
+    "레티놀",
+    "retinol"
+   ],
+   "explanation": "정답: 비타민 A\n\n완성 문장:\nβ-Carotene은 「비타민 A」의 프로비타민이다.\n\n근거: 강의노트 p.49 'Provitamin A (carotenoid) → Vitamin A (retinol)', '프로비타민 A: α-carotene, β-carotene, γ-carotene, β-cryptoxanthin'"
+  },
+  {
+   "id": 3,
+   "question": "[퀴즈② 3번] 뼈의 석회화 및 Ca과 P의 항상성 조절을 하는 비타민은 무엇인가?",
+   "answer": [
+    "비타민 D",
+    "비타민d",
+    "vitamind",
+    "vitamin d",
+    "칼시페롤",
+    "calciferol"
+   ],
+   "explanation": "정답: 비타민 D (칼시페롤)\n칼슘과 인산을 결합시켜 인산칼슘 (Ca3(PO4)2)을 만들어 뼈에 침착 / 칼슘과 인의 흡수율을 높이고 혈액 내 일정 수준으로 유지. 결핍증: 구루병, 골연화증, 골다공증\n\n근거: 강의노트 p.50"
+  },
+  {
+   "id": 4,
+   "question": "[퀴즈② 4번] 비타민 E 중 활성이 높은 순서대로 나열하시오.",
+   "answer": [
+    "α > β > γ > δ",
+    "α>β>γ>δ",
+    "a>b>g>d",
+    "알파>베타>감마>델타",
+    "α,β,γ,δ",
+    "αβγδ",
+    "α-tocopherol>β-tocopherol>γ-tocopherol>δ-tocopherol",
+    "α->β->γ->δ-tocopherol"
+   ],
+   "explanation": "정답: α- (100%) > β- (50%) > γ- (26%) > δ- (10%) tocopherol\n\n⚠ 노트에는 순서가 두 가지 있다.\n· 생물학적 활성(비타민 E 효력): α > β > γ > δ ← '활성'을 물었으므로 이것\n· 산화방지 효과: δ > γ > β > α (반대 순서)\n시험에서 어느 쪽을 묻는지 문장을 꼭 확인할 것.\n\n근거: 강의노트 p.51"
+  },
+  {
+   "id": 5,
+   "question": "[퀴즈② 5번] 혈액 응고(coagulation)와 관계 있는 비타민은 무엇인가?",
+   "answer": [
+    "비타민 K",
+    "비타민k",
+    "vitamink",
+    "vitamin k"
+   ],
+   "explanation": "정답: 비타민 K\n생리적 기능: 출혈 방지(혈액 응고), 결핍증: 혈액응고 지연. K1 phylloquinone(녹색식물), K2 menaquinone(어육류)\n\n근거: 강의노트 p.51"
+  },
+  {
+   "id": 6,
+   "question": "[퀴즈② 6번] 비타민에 대한 설명이 옳은 지(T) 또는 틀린 지(F)를 표시하시오.\n\n(1) 대부분의 수용성 비타민은 체내에서 조효소로서 작용한다.",
+   "answer": "T",
+   "explanation": "T — B1은 TPP, B2는 FAD·FMN, 니아신은 NAD·NADP, B6는 PLP, 판토텐산은 Coenzyme A 형태의 조효소로 작용한다.\n근거: 강의노트 p.52-54",
+   "choices": [
+    "T",
+    "F"
+   ]
+  },
+  {
+   "id": 7,
+   "question": "[퀴즈② 6번] 비타민에 대한 설명이 옳은 지(T) 또는 틀린 지(F)를 표시하시오.\n\n(2) 지용성 비타민은 체내에 거의 저장되지 않아 매일 섭취해야 좋다.",
+   "answer": "F",
+   "explanation": "F — 지용성 비타민은 체내(지방조직·간)에 저장된다. 거의 저장되지 않아 매일 섭취해야 하는 것은 수용성 비타민이다.\n⚠ 저장 여부는 노트에 직접 적혀 있지 않음 — 일반 식품화학 내용.",
+   "choices": [
+    "T",
+    "F"
+   ]
+  },
+  {
+   "id": 8,
+   "question": "[퀴즈② 6번] 비타민에 대한 설명이 옳은 지(T) 또는 틀린 지(F)를 표시하시오.\n\n(3) 비타민 E는 인체 세포막의 산화를 방지하는 기능이 있다.",
+   "answer": "T",
+   "explanation": "T — 비타민 E의 생리적 기능: 항산화 효과, 불포화지방산·인지방질(세포막 성분)·비타민 A의 산화 억제, 세포의 노화 방지.\n근거: 강의노트 p.51",
+   "choices": [
+    "T",
+    "F"
+   ]
+  },
+  {
+   "id": 9,
+   "question": "[퀴즈② 6번] 비타민에 대한 설명이 옳은 지(T) 또는 틀린 지(F)를 표시하시오.\n\n(4) 니아신은 트립토판으로 전환될 수 있다.",
+   "answer": "F",
+   "explanation": "F — 방향이 반대다. 트립토판이 체내에서 니아신으로 전환된다 (60mg 트립토판에서 1mg 니아신 생성).\n근거: 강의노트 p.49, p.52-53",
+   "choices": [
+    "T",
+    "F"
+   ]
+  },
+  {
+   "id": 10,
+   "question": "[퀴즈② 7번] 분자 내에 Cobalt 원자가 결합되어 있으며, 채식주의자에게 결핍되기 쉬운 비타민은 무엇인가?",
+   "answer": [
+    "비타민 B12",
+    "비타민b12",
+    "vitaminb12",
+    "b12",
+    "코발아민",
+    "cobalamine",
+    "cobalamin"
+   ],
+   "explanation": "정답: 비타민 B12 (Cobalamine, 코발아민)\n분자 중 Cobalt 함유, 결핍증: 악성빈혈. 동물성 식품(소·돼지 간)에 있고 식물성 식품에는 거의 함유되어 있지 않음 → 채식주의자 결핍.\n\n근거: 강의노트 p.54"
+  },
+  {
+   "id": 11,
+   "question": "[퀴즈② 8번] ①에 들어갈 말은?\n\nRiboflavin은 광선에 매우 불안정하여 분해되기 쉬운데 중성 또는 산성에서는 （①）이 되고, 알칼리성에서는 （②）으로 변화한다.",
+   "answer": [
+    "루미크롬",
+    "lumichrome"
+   ],
+   "explanation": "정답: 루미크롬\n\n완성 문장:\nRiboflavin은 광선에 매우 불안정하여 분해되기 쉬운데 중성 또는 산성에서는 「루미크롬」이 되고, 알칼리성에서는 「루미플라빈」으로 변화한다.\n\n근거: 강의노트 p.52-53 '리보플라빈의 광선에 의한 변화', '알칼리와 자외선에 쉽게 파괴됨'\n⚠ 노트의 '리보플라빈의 광선에 의한 변화' 그림이 비어 있다. 루미크롬(산성·중성)/루미플라빈(알칼리성)은 일반 식품화학 내용 — 수업 필기로 확인할 것."
+  },
+  {
+   "id": 12,
+   "question": "[퀴즈② 8번] ②에 들어갈 말은?\n\nRiboflavin은 광선에 매우 불안정하여 분해되기 쉬운데 중성 또는 산성에서는 （①）이 되고, 알칼리성에서는 （②）으로 변화한다.",
+   "answer": [
+    "루미플라빈",
+    "lumiflavin"
+   ],
+   "explanation": "정답: 루미플라빈\n\n완성 문장:\nRiboflavin은 광선에 매우 불안정하여 분해되기 쉬운데 중성 또는 산성에서는 「루미크롬」이 되고, 알칼리성에서는 「루미플라빈」으로 변화한다.\n\n근거: 강의노트 p.52-53 '리보플라빈의 광선에 의한 변화', '알칼리와 자외선에 쉽게 파괴됨'\n⚠ 노트의 '리보플라빈의 광선에 의한 변화' 그림이 비어 있다. 루미크롬(산성·중성)/루미플라빈(알칼리성)은 일반 식품화학 내용 — 수업 필기로 확인할 것."
+  },
+  {
+   "id": 13,
+   "question": "[퀴즈② 9번] 비타민 B9의 다른 이름으로, 임산부에게 특히 중요한 비타민의 이름을 쓰시오.",
+   "answer": [
+    "엽산",
+    "folic acid",
+    "folicacid",
+    "폴산",
+    "folate"
+   ],
+   "explanation": "정답: 엽산 (Folic acid) — 비타민 B9, 비타민 M\n결핍증: 악성 빈혈, 임산부의 빈혈, 성장 불량. 급원: 브로콜리, 아스파라거스\n\n근거: 강의노트 p.54"
+  },
+  {
+   "id": 14,
+   "question": "[퀴즈② 10번] ①에 들어갈 말은?\n\n비타민 C는 식품 중에서 환원형인 （①）과 산화형인 （②）으로 존재한다.",
+   "answer": [
+    "L-ascorbic acid",
+    "l-ascorbicacid",
+    "ascorbic acid",
+    "ascorbicacid",
+    "아스코르브산"
+   ],
+   "explanation": "정답: L-ascorbic acid\n\n완성 문장:\n비타민 C는 식품 중에서 환원형인 「L-ascorbic acid」과 산화형인 「L-dehydroascorbic acid」으로 존재한다.\n\n근거: 강의노트 p.55 '환원형 (L-ascorbic acid): 비타민 C 작용 강함 / 산화형 (L-dehydroascorbic acid): 2,3-diketogluconic acid로 변화, 1/2 활성만 나타냄'"
+  },
+  {
+   "id": 15,
+   "question": "[퀴즈② 10번] ②에 들어갈 말은?\n\n비타민 C는 식품 중에서 환원형인 （①）과 산화형인 （②）으로 존재한다.",
+   "answer": [
+    "L-dehydroascorbic acid",
+    "l-dehydroascorbicacid",
+    "dehydroascorbic acid",
+    "dehydroascorbicacid",
+    "디하이드로아스코르브산",
+    "데히드로아스코르브산"
+   ],
+   "explanation": "정답: L-dehydroascorbic acid\n\n완성 문장:\n비타민 C는 식품 중에서 환원형인 「L-ascorbic acid」과 산화형인 「L-dehydroascorbic acid」으로 존재한다.\n\n근거: 강의노트 p.55 '환원형 (L-ascorbic acid): 비타민 C 작용 강함 / 산화형 (L-dehydroascorbic acid): 2,3-diketogluconic acid로 변화, 1/2 활성만 나타냄'"
+  },
+  {
+   "id": 16,
+   "question": "[퀴즈② 11번] 알칼리성 식품과 산성 식품은 어떻게 구분할 수 있는지 설명하시오.",
+   "answer": [
+    "식품이 체내에서 분해되었을 때 어떤 무기질이 남는가에 따라",
+    "체내에서분해되었을때어떤무기질이남는가",
+    "남는무기질",
+    "체내에서분해된후남는무기질"
+   ],
+   "explanation": "모범 답: 산성식품과 알칼리성식품의 구분은 식품의 성분이나 맛에 의해 결정되는 것이 아니라, 식품이 체내에서 분해되었을 때 어떤 무기질이 남는가에 따라 결정된다.\n· 양이온(Na⁺, K⁺, Ca²⁺, Mg²⁺, Fe²⁺ …)을 형성하는 무기질 → 알칼리 생성 원소\n· 음이온(PO₄³⁻, SO₄²⁻, Cl⁻, Br⁻, I⁻)을 형성하는 무기질 → 산성 생성 원소\n\n근거: 강의노트 p.56\n서술형이므로 뜻이 맞으면 '맞은 걸로 처리'를 누른다."
+  },
+  {
+   "id": 17,
+   "question": "[퀴즈② 12번] 식품 중 칼슘의 흡수를 저해하는 물질은 무엇인지 쓰시오.",
+   "answer": [
+    "수산, 피틴산, 섬유소",
+    "수산",
+    "옥살산",
+    "oxalic acid",
+    "oxalicacid",
+    "피틴산",
+    "피틴",
+    "phytin",
+    "phytic acid",
+    "phyticacid",
+    "섬유소",
+    "수산,피틴산",
+    "수산,피틴산,섬유소"
+   ],
+   "explanation": "정답: 시금치의 수산 (oxalic acid), 쌀겨 속의 피틴산 (phytin), 섬유소\n(반대로 단백질, 유당, 비타민 C, 비타민 D는 칼슘 흡수 증가. Ca:P = 1:1~2일 때 흡수율 가장 좋음)\n\n근거: 강의노트 p.57"
+  },
+  {
+   "id": 18,
+   "question": "[퀴즈② 13번] Na, K, Cl의 공통적인 생리작용은 무엇인가?",
+   "answer": [
+    "삼투압 조절",
+    "삼투압조절",
+    "삼투압",
+    "삼투압과수분평형",
+    "삼투압조절과산염기평형",
+    "수분평형",
+    "산염기평형"
+   ],
+   "explanation": "모범 답: 체액의 삼투압 조절(수분 평형)과 산·염기 평형 유지\n· Na: 세포외액의 주된 양이온 / Cl: 세포외액의 음이온 → 체액의 삼투압과 수분평형에 관여\n· K: 세포내액(97%), 체액의 산·염기 평형 유지, 세포의 삼투압 조절\n\n근거: 강의노트 p.58"
+  },
+  {
+   "id": 19,
+   "question": "[퀴즈② 14번] 다음 중 연결이 옳지 않은 것은?",
+   "answer": "S: glutathione peroxidase",
+   "explanation": "정답: S: glutathione peroxidase\nGlutathione peroxidase의 성분은 Se(셀레늄)이다 (항산화 작용, 비타민 E 절약작용). S(황)는 cysteine·cystine·methionine 등 아미노산·단백질의 구성성분.\n· I: 미역, 다시마, 간유, 대구, 굴 (갑상선 호르몬 티록신)\n· F: 골다공증 방지, 충치 발생 억제\n· Mg: 신경 흥분 억제, 효소 작용 촉진\n\n근거: 강의노트 p.58-60",
+   "choices": [
+    "I: 김, 미역, 다시마",
+    "S: glutathione peroxidase",
+    "F: 충치발생억제",
+    "Mg: 신경흥분억제"
+   ]
+  }
+ ]
+}

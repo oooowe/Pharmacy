@@ -1,5 +1,7 @@
 {
   "decks": [
+    "foodchem/quiz-vit-min.json",
+    "foodchem/quiz-lipid.json",
     "orgchem/exam-2025-2-final.json",
     "orgchem/exam-2024-2-final.json",
     "orgchem/exam-2023-2-final.json",
