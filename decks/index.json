@@ -14,6 +14,8 @@
     "foodchem/notes-mineral.json",
     "foodchem/notes-enzyme.json",
     "foodchem/notes-color-browning-1.json",
-    "foodchem/notes-color-browning-2.json"
+    "foodchem/notes-color-browning-2.json",
+    "foodeng/ex-1-grind-mix.json",
+    "foodeng/ex-2-separation.json"
   ]
 }
