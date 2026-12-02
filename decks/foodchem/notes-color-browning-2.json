@@ -107,9 +107,11 @@
     "lysine, arginine",
     "arginine, lysine",
     "라이신, 아르기닌",
-    "아르기닌, 라이신"
+    "리신, 아르기닌",
+    "아르기닌, 라이신",
+    "아르기닌, 리신"
    ],
-   "explanation": "정답: lysine, arginine (라이신, 아르기닌)\n인정하는 답: lysine, arginine / arginine, lysine / 라이신, 아르기닌 / 아르기닌, 라이신\n같은 줄 빈칸 정답: ① 염기성, ② lysine, arginine (라이신, 아르기닌)\n\n노트 원문 (빈칸 채움):\n· Maillard Reaction 영향 요인\n· (5) 아미노산의 종류\n▶ •「염기성」아미노산 (「lysine, arginine」)\n\n근거: 강의노트 p.69 (교수님 빈칸)"
+   "explanation": "정답: lysine, arginine (라이신, 아르기닌)\n인정하는 답: lysine, arginine / arginine, lysine / 라이신, 아르기닌 / 리신, 아르기닌 / 아르기닌, 라이신 / 아르기닌, 리신\n같은 줄 빈칸 정답: ① 염기성, ② lysine, arginine (라이신, 아르기닌)\n\n노트 원문 (빈칸 채움):\n· Maillard Reaction 영향 요인\n· (5) 아미노산의 종류\n▶ •「염기성」아미노산 (「lysine, arginine」)\n\n근거: 강의노트 p.69 (교수님 빈칸)"
   },
   {
    "id": 13,
