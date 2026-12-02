@@ -16,6 +16,20 @@
     "foodchem/notes-color-browning-1.json",
     "foodchem/notes-color-browning-2.json",
     "foodeng/ex-1-grind-mix.json",
-    "foodeng/ex-2-separation.json"
+    "foodeng/ex-2-separation.json",
+    "foodeng/r1-01-grinding.json",
+    "foodeng/r1-02-powder-mills.json",
+    "foodeng/r1-03-mills-mixing.json",
+    "foodeng/r1-04-mixers-agitators.json",
+    "foodeng/r1-05-power-emulsion.json",
+    "foodeng/r1-06-sedimentation.json",
+    "foodeng/r1-07-cleaning.json",
+    "foodeng/r1-08-centrifuge-filtration.json",
+    "foodeng/r1-09-filters-membrane.json",
+    "foodeng/r1-10-membrane-tech.json",
+    "foodeng/r1-11-fouling-dialysis.json",
+    "foodeng/r1-12-ionexchange-extraction.json",
+    "foodeng/r1-13-solvent.json",
+    "foodeng/r1-14-adsorption.json"
   ]
 }
