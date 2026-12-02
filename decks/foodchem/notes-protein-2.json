@@ -28,9 +28,12 @@
     "글로블린 (globulin)",
     "글로블린",
     "globulin",
-    "글로블린globulin"
+    "글로블린globulin",
+    "글로불린 (globulin)",
+    "글로불린",
+    "글로불린globulin"
    ],
-   "explanation": "정답: 글로블린 (globulin)\n인정하는 답: 글로블린 (globulin) / 글로블린 / globulin\n\n노트 원문 (빈칸 채움):\n▶ (2)「글로블린 (globulin)」\n   · 물에 잘 녹지 않음, 염류용액, 묽은 산/알칼리에 녹음\n   · 가열에 응고, 반포화 황산암모늄 ((NH )) SO 에 침전\n   · 알부민과 공존하는 경우가 많음\n\n근거: 강의노트 p.31 (교수님 빈칸)"
+   "explanation": "정답: 글로블린 (globulin)\n인정하는 답: 글로블린 (globulin) / 글로블린 / globulin / 글로불린\n\n노트 원문 (빈칸 채움):\n▶ (2)「글로블린 (globulin)」\n   · 물에 잘 녹지 않음, 염류용액, 묽은 산/알칼리에 녹음\n   · 가열에 응고, 반포화 황산암모늄 ((NH )) SO 에 침전\n   · 알부민과 공존하는 경우가 많음\n\n근거: 강의노트 p.31 (교수님 빈칸)"
   },
   {
    "id": 4,
@@ -45,27 +48,31 @@
    "question": "[단백질 · 단순단백질: 아미노산으로만 구성 · p.31] ①에 들어갈 말은?\n\n· (2)글로블린 (globulin)\n▶ 동물성:（①）(난백), livetin (난황),（②）(우유),（③）(혈청),（④） (근육), fibrinogen (혈장)",
    "answer": [
     "ovoglubulin",
-    "오보글로불린"
+    "오보글로블린",
+    "오보글로불린",
+    "ovoglobulin"
    ],
-   "explanation": "정답: ovoglubulin (오보글로불린)\n인정하는 답: ovoglubulin / 오보글로불린\n같은 줄 빈칸 정답: ① ovoglubulin (오보글로불린), ② lactoglobulin (락토글로불린), ③ serumglobulin (혈청글로불린), ④ myosin (미오신)\n\n노트 원문 (빈칸 채움):\n· (2)글로블린 (globulin)\n▶ 동물성:「ovoglubulin」(난백), livetin (난황),「lactoglobulin」(우유),「serumglobulin」(혈청),「myosin」 (근육), fibrinogen (혈장)\n\n근거: 강의노트 p.31 (교수님 빈칸)"
+   "explanation": "정답: ovoglubulin (오보글로블린)\n인정하는 답: ovoglubulin / 오보글로블린 / 오보글로불린 / ovoglobulin\n같은 줄 빈칸 정답: ① ovoglubulin (오보글로블린), ② lactoglobulin (락토글로블린), ③ serumglobulin (혈청글로블린), ④ myosin (미오신)\n\n노트 원문 (빈칸 채움):\n· (2)글로블린 (globulin)\n▶ 동물성:「ovoglubulin」(난백), livetin (난황),「lactoglobulin」(우유),「serumglobulin」(혈청),「myosin」 (근육), fibrinogen (혈장)\n\n근거: 강의노트 p.31 (교수님 빈칸)"
   },
   {
    "id": 6,
    "question": "[단백질 · 단순단백질: 아미노산으로만 구성 · p.31] ②에 들어갈 말은?\n\n· (2)글로블린 (globulin)\n▶ 동물성:（①）(난백), livetin (난황),（②）(우유),（③）(혈청),（④） (근육), fibrinogen (혈장)",
    "answer": [
     "lactoglobulin",
+    "락토글로블린",
     "락토글로불린"
    ],
-   "explanation": "정답: lactoglobulin (락토글로불린)\n인정하는 답: lactoglobulin / 락토글로불린\n같은 줄 빈칸 정답: ① ovoglubulin (오보글로불린), ② lactoglobulin (락토글로불린), ③ serumglobulin (혈청글로불린), ④ myosin (미오신)\n\n노트 원문 (빈칸 채움):\n· (2)글로블린 (globulin)\n▶ 동물성:「ovoglubulin」(난백), livetin (난황),「lactoglobulin」(우유),「serumglobulin」(혈청),「myosin」 (근육), fibrinogen (혈장)\n\n근거: 강의노트 p.31 (교수님 빈칸)"
+   "explanation": "정답: lactoglobulin (락토글로블린)\n인정하는 답: lactoglobulin / 락토글로블린 / 락토글로불린\n같은 줄 빈칸 정답: ① ovoglubulin (오보글로블린), ② lactoglobulin (락토글로블린), ③ serumglobulin (혈청글로블린), ④ myosin (미오신)\n\n노트 원문 (빈칸 채움):\n· (2)글로블린 (globulin)\n▶ 동물성:「ovoglubulin」(난백), livetin (난황),「lactoglobulin」(우유),「serumglobulin」(혈청),「myosin」 (근육), fibrinogen (혈장)\n\n근거: 강의노트 p.31 (교수님 빈칸)"
   },
   {
    "id": 7,
    "question": "[단백질 · 단순단백질: 아미노산으로만 구성 · p.31] ③에 들어갈 말은?\n\n· (2)글로블린 (globulin)\n▶ 동물성:（①）(난백), livetin (난황),（②）(우유),（③）(혈청),（④） (근육), fibrinogen (혈장)",
    "answer": [
     "serumglobulin",
+    "혈청글로블린",
     "혈청글로불린"
    ],
-   "explanation": "정답: serumglobulin (혈청글로불린)\n인정하는 답: serumglobulin / 혈청글로불린\n같은 줄 빈칸 정답: ① ovoglubulin (오보글로불린), ② lactoglobulin (락토글로불린), ③ serumglobulin (혈청글로불린), ④ myosin (미오신)\n\n노트 원문 (빈칸 채움):\n· (2)글로블린 (globulin)\n▶ 동물성:「ovoglubulin」(난백), livetin (난황),「lactoglobulin」(우유),「serumglobulin」(혈청),「myosin」 (근육), fibrinogen (혈장)\n\n근거: 강의노트 p.31 (교수님 빈칸)"
+   "explanation": "정답: serumglobulin (혈청글로블린)\n인정하는 답: serumglobulin / 혈청글로블린 / 혈청글로불린\n같은 줄 빈칸 정답: ① ovoglubulin (오보글로블린), ② lactoglobulin (락토글로블린), ③ serumglobulin (혈청글로블린), ④ myosin (미오신)\n\n노트 원문 (빈칸 채움):\n· (2)글로블린 (globulin)\n▶ 동물성:「ovoglubulin」(난백), livetin (난황),「lactoglobulin」(우유),「serumglobulin」(혈청),「myosin」 (근육), fibrinogen (혈장)\n\n근거: 강의노트 p.31 (교수님 빈칸)"
   },
   {
    "id": 8,
@@ -74,7 +81,7 @@
     "myosin",
     "미오신"
    ],
-   "explanation": "정답: myosin (미오신)\n인정하는 답: myosin / 미오신\n같은 줄 빈칸 정답: ① ovoglubulin (오보글로불린), ② lactoglobulin (락토글로불린), ③ serumglobulin (혈청글로불린), ④ myosin (미오신)\n\n노트 원문 (빈칸 채움):\n· (2)글로블린 (globulin)\n▶ 동물성:「ovoglubulin」(난백), livetin (난황),「lactoglobulin」(우유),「serumglobulin」(혈청),「myosin」 (근육), fibrinogen (혈장)\n\n근거: 강의노트 p.31 (교수님 빈칸)"
+   "explanation": "정답: myosin (미오신)\n인정하는 답: myosin / 미오신\n같은 줄 빈칸 정답: ① ovoglubulin (오보글로블린), ② lactoglobulin (락토글로블린), ③ serumglobulin (혈청글로블린), ④ myosin (미오신)\n\n노트 원문 (빈칸 채움):\n· (2)글로블린 (globulin)\n▶ 동물성:「ovoglubulin」(난백), livetin (난황),「lactoglobulin」(우유),「serumglobulin」(혈청),「myosin」 (근육), fibrinogen (혈장)\n\n근거: 강의노트 p.31 (교수님 빈칸)"
   },
   {
    "id": 9,
