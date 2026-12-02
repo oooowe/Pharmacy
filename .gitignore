@@ -10,3 +10,4 @@ Thumbs.db
 materials/
 # (2026-2 기말 자료와 정리 노트는 ~/study_system/materials 로 옮김)
 # (2026-2 중간고사 자료는 ../storage/2026-2_midterm_materials 로 옮김)
+__pycache__/
