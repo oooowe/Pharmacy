@@ -30,6 +30,9 @@
     "foodeng/r1-11-fouling-dialysis.json",
     "foodeng/r1-12-ionexchange-extraction.json",
     "foodeng/r1-13-solvent.json",
-    "foodeng/r1-14-adsorption.json"
+    "foodeng/r1-14-adsorption.json",
+    "haccp/past-2025.json",
+    "haccp/past-2024.json",
+    "haccp/past-2023.json"
   ]
 }
