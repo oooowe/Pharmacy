@@ -1,0 +1,196 @@
+{
+ "deckId": "foodchem-full-lipid-5",
+ "subject": "식품화학",
+ "title": "C · 전범위 암기 지방질 5 (p.45 산패·자동산화·효소적 산패)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[p.45] 유지의 품질 저하 현상은?",
+   "answer": [
+    "산패",
+    "rancidity"
+   ],
+   "explanation": "정답: 산패\n\n근거: 강의노트 p.45\n'산패 (rancidity): 유지의 품질 저하 현상'"
+  },
+  {
+   "id": 2,
+   "question": "[◆ p.45] 산화형 산패의 두 종류는?",
+   "answer": [
+    "비효소적 산화형 산패, 효소적 산화형 산패",
+    "비효소적 산화형 산패효소적 산화형 산패",
+    "효소적 산화형 산패,비효소적 산화형 산패",
+    "효소적 산화형 산패비효소적 산화형 산패",
+    "비효소적 산화형 산패,효소적",
+    "비효소적 산화형 산패효소적",
+    "효소적,비효소적 산화형 산패",
+    "효소적비효소적 산화형 산패",
+    "비효소적,효소적 산화형 산패",
+    "비효소적효소적 산화형 산패",
+    "효소적 산화형 산패,비효소적",
+    "효소적 산화형 산패비효소적",
+    "비효소적,효소적",
+    "비효소적효소적",
+    "효소적,비효소적",
+    "효소적비효소적"
+   ],
+   "explanation": "정답: 비효소적 산화형 산패, 효소적 산화형 산패\n\n근거: 강의노트 p.45\n'산화형 산패 (oxidative rancidity): 비효소적 산화형 산패 (non-enzymatic) / 효소적 산화형 산패 (enzymatic)'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 3,
+   "question": "[p.45] 비산화형 산패 두 가지는?",
+   "answer": [
+    "가수분해형 산패, 케톤 생성형 산패",
+    "가수분해형 산패케톤 생성형 산패",
+    "케톤 생성형 산패,가수분해형 산패",
+    "케톤 생성형 산패가수분해형 산패",
+    "가수분해형 산패,케톤생성형",
+    "가수분해형 산패케톤생성형",
+    "케톤생성형,가수분해형 산패",
+    "케톤생성형가수분해형 산패",
+    "가수분해형,케톤 생성형 산패",
+    "가수분해형케톤 생성형 산패",
+    "케톤 생성형 산패,가수분해형",
+    "케톤 생성형 산패가수분해형",
+    "가수분해형,케톤생성형",
+    "가수분해형케톤생성형",
+    "케톤생성형,가수분해형",
+    "케톤생성형가수분해형"
+   ],
+   "explanation": "정답: 가수분해형 산패, 케톤 생성형 산패\n\n근거: 강의노트 p.45\n'비산화형 산패: 가수분해형 산패 (hydrolytic) / 케톤 생성형 산패 (ketonic)'"
+  },
+  {
+   "id": 4,
+   "question": "[★ p.45] 비효소적 산화형 산패의 다른 이름은?",
+   "answer": [
+    "자동산화",
+    "autoxidation"
+   ],
+   "explanation": "정답: 자동산화\n\n근거: 강의노트 p.45\n'비효소적 산화형 산패: 자동산화 (Autoxidation)'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 5,
+   "question": "[★ p.45] 자동산화의 3단계를 순서대로 쓰시오.",
+   "answer": [
+    "개요, 전파, 종결",
+    "개요전파종결",
+    "개시,전파,종결",
+    "initiation,propagation,termination"
+   ],
+   "explanation": "정답: 개요, 전파, 종결\n\n근거: 강의노트 p.45\n'자동산화 (Autoxidation): 개요, 전파, 종결의 3단계로 진행'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 6,
+   "question": "[★ p.45] 자동산화는 지방질이 공기 중 (　　)와 반응하여 일어난다.",
+   "answer": [
+    "산소",
+    "O2",
+    "O₂"
+   ],
+   "explanation": "정답: 산소\n\n근거: 강의노트 p.45\n'자동산화: 지방질이 공기 중 산소와 반응하여 일어남'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 7,
+   "question": "[★ p.45] 유지를 저장하여 산패가 발생하기 직전까지의 기간은?",
+   "answer": [
+    "유도기간",
+    "induction period"
+   ],
+   "explanation": "정답: 유도기간\n\n근거: 강의노트 p.45\n'유도기간 (induction period): 유지를 저장하여 산패가 발생하기 직전까지의 기간'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 8,
+   "question": "[★ p.45] 자동산화의 초기 생성물로 먼저 축적되는 것은?",
+   "answer": [
+    "과산화물",
+    "peroxide",
+    "hydroperoxide"
+   ],
+   "explanation": "정답: 과산화물\n\n근거: 강의노트 p.45\n'유지 산화 → 과산화물 (peroxide, 초기 생성물) 축적'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 9,
+   "question": "[★ p.45] 자동산화 과정을 순서대로 쓰시오: 과산화물 축적 → (　　) → 저분자 알데히드·케톤 또는 중합물",
+   "answer": [
+    "과산화물 분해 또는 중합",
+    "분해또는중합",
+    "분해",
+    "중합"
+   ],
+   "explanation": "정답: 과산화물 분해 또는 중합\n\n근거: 강의노트 p.45\n'유지 산화 → 과산화물 (peroxide, 초기 생성물) 축적 → 과산화물 분해 또는 중합 → 저분자의 알데히드류, 케톤류 (나쁜 맛, 냄새) 또는 중합물 형성'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 10,
+   "question": "[★ p.45] 자동산화로 나쁜 맛과 냄새를 내는 저분자 물질 두 가지는?",
+   "answer": [
+    "알데히드류, 케톤류",
+    "알데히드류케톤류",
+    "케톤류,알데히드류",
+    "케톤류알데히드류",
+    "알데히드류,케톤",
+    "알데히드류케톤",
+    "케톤,알데히드류",
+    "케톤알데히드류",
+    "알데히드,케톤류",
+    "알데히드케톤류",
+    "케톤류,알데히드",
+    "케톤류알데히드",
+    "알데히드,케톤",
+    "알데히드케톤",
+    "케톤,알데히드",
+    "케톤알데히드"
+   ],
+   "explanation": "정답: 알데히드류, 케톤류\n\n근거: 강의노트 p.45\n'→ 저분자의 알데히드류, 케톤류 (나쁜 맛, 냄새) 또는 중합물 형성'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 11,
+   "question": "[★ p.45] 효소적 산화형 산패에서 불포화 지방산을 산화하여 hydroperoxide 생성을 촉매하는 효소는?",
+   "answer": [
+    "Lipoxygenase",
+    "리폭시게나아제",
+    "리폭시게나제"
+   ],
+   "explanation": "정답: Lipoxygenase\n\n근거: 강의노트 p.45\n'효소적 산화형 산패 / Lipoxygenase: 불포화 지방산을 산화 → hydroperoxide (과산화물) 생성 반응을 촉매'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 12,
+   "question": "[◆ p.45] Hydroperoxide 분해를 촉매하는 효소는?",
+   "answer": [
+    "Lipoxyhydroperoxidase",
+    "리폭시하이드로퍼옥시다아제"
+   ],
+   "explanation": "정답: Lipoxyhydroperoxidase\n\n근거: 강의노트 p.45\n'Lipoxyhydroperoxidase: Hydroperoxide 분해를 촉매'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 13,
+   "question": "[★ p.45] Lipoxygenase와 Lipoxyhydroperoxidase의 역할을 바르게 짝지은 것은?",
+   "answer": "Lipoxygenase – hydroperoxide 생성 / Lipoxyhydroperoxidase – hydroperoxide 분해",
+   "choices": [
+    "Lipoxygenase – hydroperoxide 생성 / Lipoxyhydroperoxidase – hydroperoxide 분해",
+    "Lipoxygenase – hydroperoxide 분해 / Lipoxyhydroperoxidase – hydroperoxide 생성",
+    "둘 다 hydroperoxide 생성",
+    "둘 다 가수분해형 산패 효소"
+   ],
+   "explanation": "정답: Lipoxygenase – hydroperoxide 생성 / Lipoxyhydroperoxidase – hydroperoxide 분해\n\n근거: 강의노트 p.45\n'Lipoxygenase: 불포화 지방산을 산화 → hydroperoxide 생성 반응을 촉매 / Lipoxyhydroperoxidase: Hydroperoxide 분해를 촉매'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 14,
+   "question": "[p.45] Triglyceride가 물, 산, 알칼리, 효소에 의해 유리지방산과 글리세롤로 분해되는 산패는?",
+   "answer": [
+    "가수분해형 산패",
+    "hydrolytic rancidity",
+    "가수분해형"
+   ],
+   "explanation": "정답: 가수분해형 산패\n\n근거: 강의노트 p.45\n'가수분해형 산패: Triglyceride는 물, 산, 알칼리, 효소에 의해 분해되어 유리지방산과 글리세롤 생성'"
+  },
+  {
+   "id": 15,
+   "question": "[p.45] 저급지방산이 케톤산을 거쳐 methyl ketone으로 분해되는 산패는?",
+   "answer": [
+    "케톤 생성형 산패",
+    "ketonic rancidity",
+    "케톤생성형"
+   ],
+   "explanation": "정답: 케톤 생성형 산패\n\n근거: 강의노트 p.45\n'케톤(ketone)생성형 산패: 저급지방산이 케톤산을 거쳐 methyl ketone으로 분해'"
+  }
+ ]
+}

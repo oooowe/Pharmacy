@@ -1,0 +1,416 @@
+{
+ "deckId": "foodchem-full-lipid-3",
+ "subject": "식품화학",
+ "title": "C · 전범위 암기 지방질 3 (p.40–42 인지방질·스테롤)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[p.40] Monoglyceride, Diglyceride, Triglyceride는 글리세롤 1분자에 지방산이 각각 몇 분자 결합한 것인가? (순서대로)",
+   "answer": [
+    "1, 2, 3",
+    "123"
+   ],
+   "explanation": "정답: 1, 2, 3\n\n근거: 강의노트 p.40\n'Monoglyceride = 1 Glycerol + 1 FA / Diglyceride = 1 Glycerol + 2 FA / Triglyceride = 1 Glycerol + 3 FA'"
+  },
+  {
+   "id": 2,
+   "question": "[p.40] 왁스류 = (　　) + (　　) → 에스테르화",
+   "answer": [
+    "고급 1가 알코올, 고급 지방산",
+    "고급 1가 알코올고급 지방산",
+    "고급 지방산,고급 1가 알코올",
+    "고급 지방산고급 1가 알코올",
+    "고급알코올,고급지방산"
+   ],
+   "explanation": "정답: 고급 1가 알코올, 고급 지방산\n\n근거: 강의노트 p.40\n'단순지방질: 왁스류 (Waxes) / 고급 1가 알코올 + 고급 지방산 → 에스테르화'"
+  },
+  {
+   "id": 3,
+   "question": "[p.40] 왁스류에 대한 설명으로 틀린 것은?",
+   "answer": "소화가 잘 되어 영양가가 높다",
+   "choices": [
+    "고급 1가 알코올과 고급 지방산의 에스테르이다",
+    "식물의 줄기, 잎, 종자에 분포한다",
+    "소화가 잘 되어 영양가가 높다",
+    "밀랍, 경랍이 있다"
+   ],
+   "explanation": "정답: 소화가 잘 되어 영양가가 높다\n\n근거: 강의노트 p.40\n'식물의 줄기, 잎, 종자 / 동물의 체표부 등에 분포 / 소화되지 않으므로 영양적 가치 없음 / 밀랍 (myricyl palmitate), 경랍 (cetyl palmitate)'"
+  },
+  {
+   "id": 4,
+   "question": "[p.40] 스테롤 에스테르 = 스테롤 + (　　) → 에스테르화",
+   "answer": [
+    "지방산",
+    "fatty acid"
+   ],
+   "explanation": "정답: 지방산\n\n근거: 강의노트 p.40\n'단순지방질: 스테롤 에스테르 / 스테롤 (유도지방질) + 지방산 → 에스테르화'"
+  },
+  {
+   "id": 5,
+   "question": "[p.40] 세포막이나 미토콘드리아 막의 중요 성분이며 콩에 많이 함유된 복합지방질은?",
+   "answer": [
+    "인지방질",
+    "phospholipid",
+    "인지질"
+   ],
+   "explanation": "정답: 인지방질\n\n근거: 강의노트 p.40\n'복합지방질: 인지방질 / 동, 식물 및 미생물의 세포막이나 미토콘드리아 막의 중요성분 / 뇌, 심장, 신장, 난황 등에 존재, 콩에 많이 함유'"
+  },
+  {
+   "id": 6,
+   "question": "[★ p.40] 레시틴(Lecithin)의 다른 이름은?",
+   "answer": [
+    "Phosphatidyl choline",
+    "포스파티딜콜린",
+    "PC"
+   ],
+   "explanation": "정답: Phosphatidyl choline\n\n퀴즈①에도 '레시틴 = (　)'로 나왔다.\n\n근거: 강의노트 p.40\n'레시틴 (Lecithin) / Phosphatidyl choline'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 7,
+   "question": "[★ p.40] Phosphatidyl choline의 일반 이름은?",
+   "answer": [
+    "레시틴",
+    "lecithin"
+   ],
+   "explanation": "정답: 레시틴\n\n근거: 강의노트 p.40\n'레시틴 (Lecithin) / Phosphatidyl choline'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 8,
+   "question": "[★ p.40] 레시틴이 유화제로 쓰이는 이유는?",
+   "answer": [
+    "친유성 + 친수성",
+    "양성물질",
+    "친유성과친수성",
+    "친수성과친유성"
+   ],
+   "explanation": "정답: 친유성 + 친수성\n\n뜻이 맞으면 '맞은 걸로 처리'.\n\n근거: 강의노트 p.40\n'양성물질: 친유성 + 친수성 / 유화제로 사용 (마가린, 샐러드드레싱, 마요네즈, 아이스크림)'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 9,
+   "question": "[★ p.40] 레시틴에 대한 설명으로 틀린 것은?",
+   "answer": "스핑고신을 함유한 스핑고인지방질이다",
+   "choices": [
+    "Phosphatidyl choline이라고도 한다",
+    "난황과 두류에 있다",
+    "친유성과 친수성을 모두 가진다",
+    "스핑고신을 함유한 스핑고인지방질이다"
+   ],
+   "explanation": "정답: 스핑고신을 함유한 스핑고인지방질이다\n\n레시틴은 글리세로인지방질이다. 스핑고신을 가진 것은 스핑고미엘린.\n\n근거: 강의노트 p.40\n'레시틴: Phosphatidyl choline / 동물의 뇌, 신경계, 간장, 심장, 난황 및 두류 / 양성물질: 친유성 + 친수성 / 유화제로 사용'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 10,
+   "question": "[◆ p.40] Phosphatidyl ethanolamine(PE)과 Phosphatidyl serine(PS)을 무엇이라 하는가?",
+   "answer": [
+    "세팔린",
+    "cephalin"
+   ],
+   "explanation": "정답: 세팔린\n\n근거: 강의노트 p.40\n'세팔린 (Cephalin): 동물의 조직 (뇌, 신경조직 중 지방질), 두류, 대두유 / Phosphatidyl ethanolamine (PE) / Phosphatidyl serine (PS)'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 11,
+   "question": "[◆ p.40] Phosphatidyl inositol을 무엇이라 하는가?",
+   "answer": [
+    "포스포이노시티드",
+    "phosphoinositide"
+   ],
+   "explanation": "정답: 포스포이노시티드\n\n근거: 강의노트 p.40\n'포스포이노시티드 (Phosphoinositide): 동물 조직, 곡류의 배아, 효모 / Phosphatidyl inositol'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 12,
+   "question": "[◆ p.40] 쌀이나 곡류에 미량 존재하며 용혈작용(hemolysis)을 가진 독성 인지방질은?",
+   "answer": [
+    "리소포스파티드",
+    "lysophosphatide"
+   ],
+   "explanation": "정답: 리소포스파티드\n\n근거: 강의노트 p.40\n'리소포스파티드 (Lysophosphatide): 쌀이나 기타곡류에 미량 존재 / 용혈작용 (hemolysis)을 가진 독성물질'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 13,
+   "question": "[◆ p.40] 글리세로인지방질 네 가지(레시틴 포함)를 쓰시오.",
+   "answer": [
+    "레시틴, 세팔린, 포스포이노시티드, 리소포스파티드",
+    "레시틴세팔린포스포이노시티드리소포스파티드",
+    "레시틴,세팔린,리소포스파티드,포스포이노시티드",
+    "레시틴세팔린리소포스파티드포스포이노시티드",
+    "레시틴,포스포이노시티드,세팔린,리소포스파티드",
+    "레시틴포스포이노시티드세팔린리소포스파티드",
+    "레시틴,포스포이노시티드,리소포스파티드,세팔린",
+    "레시틴포스포이노시티드리소포스파티드세팔린",
+    "레시틴,리소포스파티드,세팔린,포스포이노시티드",
+    "레시틴리소포스파티드세팔린포스포이노시티드",
+    "레시틴,리소포스파티드,포스포이노시티드,세팔린",
+    "레시틴리소포스파티드포스포이노시티드세팔린",
+    "세팔린,레시틴,포스포이노시티드,리소포스파티드",
+    "세팔린레시틴포스포이노시티드리소포스파티드",
+    "세팔린,레시틴,리소포스파티드,포스포이노시티드",
+    "세팔린레시틴리소포스파티드포스포이노시티드",
+    "세팔린,포스포이노시티드,레시틴,리소포스파티드",
+    "세팔린포스포이노시티드레시틴리소포스파티드",
+    "세팔린,포스포이노시티드,리소포스파티드,레시틴",
+    "세팔린포스포이노시티드리소포스파티드레시틴",
+    "세팔린,리소포스파티드,레시틴,포스포이노시티드",
+    "세팔린리소포스파티드레시틴포스포이노시티드",
+    "세팔린,리소포스파티드,포스포이노시티드,레시틴",
+    "세팔린리소포스파티드포스포이노시티드레시틴",
+    "포스포이노시티드,레시틴,세팔린,리소포스파티드",
+    "포스포이노시티드레시틴세팔린리소포스파티드",
+    "포스포이노시티드,레시틴,리소포스파티드,세팔린",
+    "포스포이노시티드레시틴리소포스파티드세팔린",
+    "포스포이노시티드,세팔린,레시틴,리소포스파티드",
+    "포스포이노시티드세팔린레시틴리소포스파티드",
+    "포스포이노시티드,세팔린,리소포스파티드,레시틴",
+    "포스포이노시티드세팔린리소포스파티드레시틴",
+    "포스포이노시티드,리소포스파티드,레시틴,세팔린",
+    "포스포이노시티드리소포스파티드레시틴세팔린",
+    "포스포이노시티드,리소포스파티드,세팔린,레시틴",
+    "포스포이노시티드리소포스파티드세팔린레시틴",
+    "리소포스파티드,레시틴,세팔린,포스포이노시티드",
+    "리소포스파티드레시틴세팔린포스포이노시티드",
+    "리소포스파티드,레시틴,포스포이노시티드,세팔린",
+    "리소포스파티드레시틴포스포이노시티드세팔린",
+    "리소포스파티드,세팔린,레시틴,포스포이노시티드",
+    "리소포스파티드세팔린레시틴포스포이노시티드",
+    "리소포스파티드,세팔린,포스포이노시티드,레시틴",
+    "리소포스파티드세팔린포스포이노시티드레시틴",
+    "리소포스파티드,포스포이노시티드,레시틴,세팔린",
+    "리소포스파티드포스포이노시티드레시틴세팔린",
+    "리소포스파티드,포스포이노시티드,세팔린,레시틴",
+    "리소포스파티드포스포이노시티드세팔린레시틴"
+   ],
+   "explanation": "정답: 레시틴, 세팔린, 포스포이노시티드, 리소포스파티드\n\n플라스마로겐을 넣어 써도 뜻이 맞으면 '맞은 걸로 처리'.\n\n근거: 강의노트 p.40\n'(1) 글리세로인지방질: 레시틴, 세팔린, 포스포이노시티드, 리소포스파티드 (+ 플라스마로겐 p.41)'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 14,
+   "question": "[◆ p.41] 스핑고미엘린 = (　　) + 지방산 + 인산 + 콜린",
+   "answer": [
+    "스핑고신",
+    "sphingosine"
+   ],
+   "explanation": "정답: 스핑고신\n\n근거: 강의노트 p.41\n'(2) 스핑고인지방질: 스핑고미엘린 (Sphingomyelin) / 스핑고신 (sphingosine) + 지방산 + 인산 + 콜린'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 15,
+   "question": "[◆ p.41] 스핑고신을 가진 인지방질 분류는?",
+   "answer": [
+    "스핑고인지방질",
+    "sphingophospholipid"
+   ],
+   "explanation": "정답: 스핑고인지방질\n\n근거: 강의노트 p.41\n'(2) 스핑고인지방질 (Sphingophospholipid) / 스핑고미엘린 / 뇌, 신경조직 중의 지방질에 존재'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 16,
+   "question": "[p.41] 당지방질 = 글리세롤 or 스핑고신 + 지방산 + (　　)",
+   "answer": [
+    "당질",
+    "당"
+   ],
+   "explanation": "정답: 당질\n\n근거: 강의노트 p.41\n'복합지방질: 당지방질 / 글리세롤 or 스핑고신 + 지방산 + 당질'"
+  },
+  {
+   "id": 17,
+   "question": "[p.41] 당지방질 두 가지는?",
+   "answer": [
+    "세레브로시드, 강그리오시드",
+    "세레브로시드강그리오시드",
+    "강그리오시드,세레브로시드",
+    "강그리오시드세레브로시드",
+    "세레브로시드,ganglioside",
+    "세레브로시드ganglioside",
+    "ganglioside,세레브로시드",
+    "ganglioside세레브로시드",
+    "cerebroside,강그리오시드",
+    "cerebroside강그리오시드",
+    "강그리오시드,cerebroside",
+    "강그리오시드cerebroside",
+    "cerebroside,ganglioside",
+    "cerebrosideganglioside",
+    "ganglioside,cerebroside",
+    "gangliosidecerebroside"
+   ],
+   "explanation": "정답: 세레브로시드, 강그리오시드\n\n근거: 강의노트 p.41\n'1) 세레브로시드 (Cerebroside): 인산기 없는 스핑고지방질 + 당 / 2) 강그리오시드 (Ganglioside): 신경질 세포'"
+  },
+  {
+   "id": 18,
+   "question": "[p.41] 지방질 + 단백질이 소수결합에 의해 결합된 복합지방질은?",
+   "answer": [
+    "단백지방질",
+    "proteolipids",
+    "proteolipid"
+   ],
+   "explanation": "정답: 단백지방질\n\n근거: 강의노트 p.41\n'복합지방질: 단백지방질 (Proteolipids) / 지방질 + 단백질 → 소수결합에 의해 결합'"
+  },
+  {
+   "id": 19,
+   "question": "[p.41] 동물성 스테롤의 대표는?",
+   "answer": [
+    "콜레스테롤",
+    "cholesterol"
+   ],
+   "explanation": "정답: 콜레스테롤\n\n근거: 강의노트 p.41\n'동물성 스테롤: 콜레스테롤 / 식물성 스테롤: 시토스테롤, 에르고스테롤, 스티그마스테롤'"
+  },
+  {
+   "id": 20,
+   "question": "[p.41] 식물성 스테롤 세 가지는?",
+   "answer": [
+    "시토스테롤, 에르고스테롤, 스티그마스테롤",
+    "시토스테롤에르고스테롤스티그마스테롤",
+    "시토스테롤,스티그마스테롤,에르고스테롤",
+    "시토스테롤스티그마스테롤에르고스테롤",
+    "에르고스테롤,시토스테롤,스티그마스테롤",
+    "에르고스테롤시토스테롤스티그마스테롤",
+    "에르고스테롤,스티그마스테롤,시토스테롤",
+    "에르고스테롤스티그마스테롤시토스테롤",
+    "스티그마스테롤,시토스테롤,에르고스테롤",
+    "스티그마스테롤시토스테롤에르고스테롤",
+    "스티그마스테롤,에르고스테롤,시토스테롤",
+    "스티그마스테롤에르고스테롤시토스테롤",
+    "시토스테롤,에르고스테롤,stigmasterol",
+    "시토스테롤에르고스테롤stigmasterol",
+    "시토스테롤,stigmasterol,에르고스테롤",
+    "시토스테롤stigmasterol에르고스테롤",
+    "에르고스테롤,시토스테롤,stigmasterol",
+    "에르고스테롤시토스테롤stigmasterol",
+    "에르고스테롤,stigmasterol,시토스테롤",
+    "에르고스테롤stigmasterol시토스테롤",
+    "stigmasterol,시토스테롤,에르고스테롤",
+    "stigmasterol시토스테롤에르고스테롤",
+    "stigmasterol,에르고스테롤,시토스테롤",
+    "stigmasterol에르고스테롤시토스테롤",
+    "시토스테롤,ergosterol,스티그마스테롤",
+    "시토스테롤ergosterol스티그마스테롤",
+    "시토스테롤,스티그마스테롤,ergosterol",
+    "시토스테롤스티그마스테롤ergosterol",
+    "ergosterol,시토스테롤,스티그마스테롤",
+    "ergosterol시토스테롤스티그마스테롤",
+    "ergosterol,스티그마스테롤,시토스테롤",
+    "ergosterol스티그마스테롤시토스테롤",
+    "스티그마스테롤,시토스테롤,ergosterol",
+    "스티그마스테롤시토스테롤ergosterol",
+    "스티그마스테롤,ergosterol,시토스테롤",
+    "스티그마스테롤ergosterol시토스테롤",
+    "시토스테롤,ergosterol,stigmasterol",
+    "시토스테롤ergosterolstigmasterol",
+    "시토스테롤,stigmasterol,ergosterol",
+    "시토스테롤stigmasterolergosterol",
+    "ergosterol,시토스테롤,stigmasterol",
+    "ergosterol시토스테롤stigmasterol",
+    "ergosterol,stigmasterol,시토스테롤",
+    "ergosterolstigmasterol시토스테롤",
+    "stigmasterol,시토스테롤,ergosterol",
+    "stigmasterol시토스테롤ergosterol",
+    "stigmasterol,ergosterol,시토스테롤",
+    "stigmasterolergosterol시토스테롤",
+    "sitosterol,에르고스테롤,스티그마스테롤",
+    "sitosterol에르고스테롤스티그마스테롤",
+    "sitosterol,스티그마스테롤,에르고스테롤",
+    "sitosterol스티그마스테롤에르고스테롤",
+    "에르고스테롤,sitosterol,스티그마스테롤",
+    "에르고스테롤sitosterol스티그마스테롤",
+    "에르고스테롤,스티그마스테롤,sitosterol",
+    "에르고스테롤스티그마스테롤sitosterol",
+    "스티그마스테롤,sitosterol,에르고스테롤",
+    "스티그마스테롤sitosterol에르고스테롤",
+    "스티그마스테롤,에르고스테롤,sitosterol",
+    "스티그마스테롤에르고스테롤sitosterol",
+    "sitosterol,에르고스테롤,stigmasterol",
+    "sitosterol에르고스테롤stigmasterol",
+    "sitosterol,stigmasterol,에르고스테롤",
+    "sitosterolstigmasterol에르고스테롤",
+    "에르고스테롤,sitosterol,stigmasterol",
+    "에르고스테롤sitosterolstigmasterol",
+    "에르고스테롤,stigmasterol,sitosterol",
+    "에르고스테롤stigmasterolsitosterol",
+    "stigmasterol,sitosterol,에르고스테롤",
+    "stigmasterolsitosterol에르고스테롤",
+    "stigmasterol,에르고스테롤,sitosterol",
+    "stigmasterol에르고스테롤sitosterol",
+    "sitosterol,ergosterol,스티그마스테롤",
+    "sitosterolergosterol스티그마스테롤",
+    "sitosterol,스티그마스테롤,ergosterol",
+    "sitosterol스티그마스테롤ergosterol",
+    "ergosterol,sitosterol,스티그마스테롤",
+    "ergosterolsitosterol스티그마스테롤",
+    "ergosterol,스티그마스테롤,sitosterol",
+    "ergosterol스티그마스테롤sitosterol",
+    "스티그마스테롤,sitosterol,ergosterol",
+    "스티그마스테롤sitosterolergosterol",
+    "스티그마스테롤,ergosterol,sitosterol",
+    "스티그마스테롤ergosterolsitosterol",
+    "sitosterol,ergosterol,stigmasterol",
+    "sitosterolergosterolstigmasterol",
+    "sitosterol,stigmasterol,ergosterol",
+    "sitosterolstigmasterolergosterol",
+    "ergosterol,sitosterol,stigmasterol",
+    "ergosterolsitosterolstigmasterol",
+    "ergosterol,stigmasterol,sitosterol",
+    "ergosterolstigmasterolsitosterol",
+    "stigmasterol,sitosterol,ergosterol",
+    "stigmasterolsitosterolergosterol",
+    "stigmasterol,ergosterol,sitosterol",
+    "stigmasterolergosterolsitosterol"
+   ],
+   "explanation": "정답: 시토스테롤, 에르고스테롤, 스티그마스테롤\n\n근거: 강의노트 p.41\n'식물성 스테롤: 시토스테롤, 에르고스테롤, 스티그마스테롤'"
+  },
+  {
+   "id": 21,
+   "question": "[p.42] 스테롤은 (　　)핵을 가진 고리 모양 알코올이다.",
+   "answer": [
+    "스테로이드",
+    "스테로이드핵",
+    "steroid"
+   ],
+   "explanation": "정답: 스테로이드\n\n근거: 강의노트 p.42\n'스테롤: 스테로이드핵을 가진 고리모양 알코올 (cyclic alcohol) / 불검화성 지방질'"
+  },
+  {
+   "id": 22,
+   "question": "[◆ p.42] 효모, 곰팡이, 버섯, 클로렐라에 함유되며 자외선 조사에 의해 비타민 D₂가 되는 스테롤은?",
+   "answer": [
+    "에르고스테롤",
+    "ergosterol"
+   ],
+   "explanation": "정답: 에르고스테롤\n\n근거: 강의노트 p.42\n'에르고스테롤 (ergosterol): 효모, 곰팡이, 버섯, 클로렐라 등에 함유 / 자외선 조사에 의해 비타민 D2로 됨'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 23,
+   "question": "[◆ p.42] 에르고스테롤에 자외선을 쬐면 무엇이 되는가?",
+   "answer": [
+    "비타민 D₂",
+    "비타민D2",
+    "D2",
+    "에르고칼시페롤",
+    "ergocalciferol"
+   ],
+   "explanation": "정답: 비타민 D₂\n\n근거: 강의노트 p.42\n'자외선 조사에 의해 비타민 D2로 됨'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 24,
+   "question": "[p.42] 밀의 배종유, 옥수수유에 함유된 식물성 스테롤은?",
+   "answer": [
+    "시토스테롤",
+    "sitosterol"
+   ],
+   "explanation": "정답: 시토스테롤\n\n근거: 강의노트 p.42\n'시토스테롤 (sitosterol): 밀의 배종유, 옥수수유에 함유'"
+  },
+  {
+   "id": 25,
+   "question": "[◆ p.42] 상어간유에 85% 존재하고 올리브유에도 있으며, isoprene 단위를 가져 스테롤의 전구물질인 불검화물은?",
+   "answer": [
+    "스쿠알렌",
+    "squalene"
+   ],
+   "explanation": "정답: 스쿠알렌\n\n근거: 강의노트 p.42\n'스쿠알렌 (squalene): 불검화물 / 상어간유 85% 존재 / 올리브유, 기타 미강유, 효모에 존재 / Isoprene 단위를 가지고 있어 스테롤의 전구물질'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 26,
+   "question": "[◆ p.42] 스쿠알렌이 들어 있는 식물성 기름으로 노트에 나온 것은?",
+   "answer": "올리브유",
+   "choices": [
+    "올리브유",
+    "참기름",
+    "면실유",
+    "아마인유"
+   ],
+   "explanation": "정답: 올리브유\n\n근거: 강의노트 p.42\n'스쿠알렌: 올리브유, 기타 미강유, 효모에 존재'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  }
+ ]
+}

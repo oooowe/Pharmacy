@@ -1,0 +1,178 @@
+{
+ "deckId": "foodchem-full-vitamin-2",
+ "subject": "식품화학",
+ "title": "C · 전범위 암기 비타민 2 (p.52–53 B1·B2·니아신·B6)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[p.52] 비타민 B₁의 이름은?",
+   "answer": [
+    "티아민",
+    "thiamin",
+    "thiamine"
+   ],
+   "explanation": "정답: 티아민\n\n근거: 강의노트 p.52\n'티아민 (비타민 B1) / Thiamin: 함유황성 아민'"
+  },
+  {
+   "id": 2,
+   "question": "[p.52] 티아민이 마늘의 알리신과 결합해 흡수가 잘 되는 형태는?",
+   "answer": [
+    "allithiamin",
+    "알리티아민"
+   ],
+   "explanation": "정답: allithiamin\n\n근거: 강의노트 p.52\n'마늘의 알리신 (allicin)과 결합하여 allithiamin (흡수가 잘 됨)'"
+  },
+  {
+   "id": 3,
+   "question": "[p.52] 티아민(B₁) 결핍증은?",
+   "answer": [
+    "각기병",
+    "beriberi"
+   ],
+   "explanation": "정답: 각기병\n\n근거: 강의노트 p.52\n'결핍증: 각기병 (beriberi), 신경염 증상, 피부 및 수족 마비되고 부종'"
+  },
+  {
+   "id": 4,
+   "question": "[p.52] 티아민이 탄수화물·에너지 대사에서 작용하는 조효소 형태는?",
+   "answer": [
+    "TPP",
+    "thiamin pyrophosphate"
+   ],
+   "explanation": "정답: TPP\n\n근거: 강의노트 p.52\n'탄수화물 및 에너지 대사에서 조효소인 TPP (thiamin pyrophosphate) 형태로 작용'"
+  },
+  {
+   "id": 5,
+   "question": "[p.52] 티아민을 분해하는 효소(조개류, 민물고기 내장 등)는?",
+   "answer": [
+    "thiaminase",
+    "aneurinase",
+    "티아미나제"
+   ],
+   "explanation": "정답: thiaminase\n\n근거: 강의노트 p.52\n'조개류, 민물고기 내장, 장내세균 등에 존재하는 thiaminase 또는 aneurinase에 의해 분해'"
+  },
+  {
+   "id": 6,
+   "question": "[◆ p.52] 비타민 B₂의 이름과, 이것이 구성성분인 조효소 두 가지를 쓰시오. (이름, 조효소)",
+   "answer": [
+    "리보플라빈, FAD, FMN",
+    "리보플라빈FADFMN",
+    "riboflavin,FAD,FMN",
+    "riboflavinFADFMN",
+    "리보플라빈,FMN,FAD"
+   ],
+   "explanation": "정답: 리보플라빈, FAD, FMN\n\n근거: 강의노트 p.52\n'리보플라빈 (비타민 B2): 생체 내의 산화환원효소에 관여하는 조효소 FAD와 FMN 구성성분'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 7,
+   "question": "[◆ p.52] 생체 내의 산화환원 효소에 관여하는 조효소 FAD와 FMN의 구성성분인 비타민은?",
+   "answer": [
+    "리보플라빈",
+    "riboflavin",
+    "비타민 B2",
+    "B2"
+   ],
+   "explanation": "정답: 리보플라빈\n\n근거: 강의노트 p.52\n'생체 내의 산화환원효소에 관여하는 조효소 FAD와 FMN 구성성분'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 8,
+   "question": "[p.52] 리보플라빈을 쉽게 파괴하는 두 가지는? (우유를 유리병에 두면 손실)",
+   "answer": [
+    "알칼리, 자외선",
+    "알칼리자외선",
+    "자외선,알칼리",
+    "자외선알칼리"
+   ],
+   "explanation": "정답: 알칼리, 자외선\n\n근거: 강의노트 p.52\n'알칼리와 자외선에 쉽게 파괴됨 / 우유나 유제품을 유리에 보관하면 자외선에 의해 리보플라빈 파괴'"
+  },
+  {
+   "id": 9,
+   "question": "[p.53] 리보플라빈 결핍증이 아닌 것은?",
+   "answer": "각기병",
+   "choices": [
+    "구순염",
+    "구각염",
+    "설염",
+    "각기병"
+   ],
+   "explanation": "정답: 각기병\n\n근거: 강의노트 p.53\n'결핍증: 구순염, 구각염, 설염, 피부염'"
+  },
+  {
+   "id": 10,
+   "question": "[◆ p.53] 비타민 B₃ 니아신의 화학명은?",
+   "answer": [
+    "nicotinic acid",
+    "니코틴산"
+   ],
+   "explanation": "정답: nicotinic acid\n\n근거: 강의노트 p.53\n'Niacin (니아신): nicotinic acid (nicotinic acid amide, nicotinamide로 존재)'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 11,
+   "question": "[◆ p.53] 니아신(nicotinamide)이 구성성분인 조효소 두 가지는?",
+   "answer": [
+    "NAD, NADP",
+    "NADNADP",
+    "NADP,NAD",
+    "NADPNAD"
+   ],
+   "explanation": "정답: NAD, NADP\n\n근거: 강의노트 p.53\n'Nicotinamide: NAD, NADP의 구성성분 / 체내 전자전달 반응에 쓰이는 조효소, 산화 환원 반응에 관여'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 12,
+   "question": "[◆ p.53] NAD, NADP의 구성성분인 비타민은?",
+   "answer": [
+    "니아신",
+    "niacin",
+    "비타민 B3",
+    "B3"
+   ],
+   "explanation": "정답: 니아신\n\n근거: 강의노트 p.53\n'NAD, NADP (체내 전자전달 반응에 쓰이는 조효소)의 구성성분으로 체내 산화 환원 반응에 관여'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 13,
+   "question": "[◆ p.53] 니아신 결핍증(피부염)은?",
+   "answer": [
+    "펠라그라",
+    "pellagra"
+   ],
+   "explanation": "정답: 펠라그라\n\n근거: 강의노트 p.53\n'결핍증: 피부염 펠라그라 발생, 설사, 소화장애, 지능저하'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 14,
+   "question": "[◆ p.53] 트립토판 몇 mg에서 니아신 1mg이 생성되는가?",
+   "answer": [
+    "60",
+    "60mg"
+   ],
+   "explanation": "정답: 60\n\n근거: 강의노트 p.53\n'(60mg 트립토판에서 1mg 니아신 생성)'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 15,
+   "question": "[◆ p.53] 비타민 B₆의 이름은?",
+   "answer": [
+    "pyridoxine",
+    "피리독신"
+   ],
+   "explanation": "정답: pyridoxine\n\n근거: 강의노트 p.53\n'Pyridoxine (피리독신): pyridine의 유도체 / PLP (pyridoxal-5-phosphate)의 구성원소'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 16,
+   "question": "[◆ p.53] Pyridoxine(B₆)은 무엇의 대사에 관여하는가?",
+   "answer": [
+    "아미노산, 단백질",
+    "아미노산",
+    "단백질",
+    "아미노산단백질"
+   ],
+   "explanation": "정답: 아미노산, 단백질\n\n근거: 강의노트 p.53\n'PLP의 구성원소 → 아미노산, 단백질 대사에 관여'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 17,
+   "question": "[◆ p.53] 비타민 B₆를 부르는 다른 이름(인자)은?",
+   "answer": [
+    "항피부병인자",
+    "adermin"
+   ],
+   "explanation": "정답: 항피부병인자\n\n근거: 강의노트 p.53\n'비타민 B6를 항피부병인자 (adermin)이라고도 함'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  }
+ ]
+}

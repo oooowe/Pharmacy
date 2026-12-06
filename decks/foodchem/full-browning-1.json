@@ -1,0 +1,192 @@
+{
+ "deckId": "foodchem-full-browning-1",
+ "subject": "식품화학",
+ "title": "C · 전범위 암기 갈변 1 (p.68–69 효소적 갈변·PPO ★)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[p.68] 가공 식품의 색깔이 가공, 저장 중 갈색 또는 흑갈색으로 변화하는 과정은?",
+   "answer": [
+    "갈변",
+    "browning"
+   ],
+   "explanation": "정답: 갈변\n\n근거: 강의노트 p.68\n'갈변 (Browning): 가공 식품의 색깔이 가공, 저장 중에 갈색 또는 흑갈색으로 변화하는 과정'"
+  },
+  {
+   "id": 2,
+   "question": "[p.68] 갈변 반응의 영향 두 가지는?",
+   "answer": [
+    "냄새와 맛에 영향, 필수 아미노산 감소",
+    "냄새와 맛에 영향필수 아미노산 감소",
+    "필수 아미노산 감소,냄새와 맛에 영향",
+    "필수 아미노산 감소냄새와 맛에 영향",
+    "냄새와맛,필수아미노산감소",
+    "냄새와맛필수아미노산감소",
+    "필수아미노산감소,냄새와맛",
+    "필수아미노산감소냄새와맛"
+   ],
+   "explanation": "정답: 냄새와 맛에 영향, 필수 아미노산 감소\n\n근거: 강의노트 p.68\n'식품의 냄새와 맛에 영향 / 필수 아미노산 감소'"
+  },
+  {
+   "id": 3,
+   "question": "[★ p.68] 비효소적 갈변(Non-Enzymatic Browning) 두 가지는?",
+   "answer": [
+    "Maillard Reaction, Caramelization",
+    "Maillard ReactionCaramelization",
+    "Caramelization,Maillard Reaction",
+    "CaramelizationMaillard Reaction",
+    "마이야르 반응,캐러멜화",
+    "마이야르 반응캐러멜화",
+    "캐러멜화,마이야르 반응",
+    "캐러멜화마이야르 반응",
+    "마이야르,카라멜화",
+    "마이야르카라멜화",
+    "카라멜화,마이야르",
+    "카라멜화마이야르"
+   ],
+   "explanation": "정답: Maillard Reaction, Caramelization\n\n근거: 강의노트 p.68\n'Non-Enzymatic Browning: Maillard Reaction, Caramelization'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 4,
+   "question": "[★ p.68] 효소적 갈변의 대표 효소는?",
+   "answer": [
+    "Polyphenol oxidase",
+    "PPO",
+    "폴리페놀 옥시다아제",
+    "폴리페놀산화효소"
+   ],
+   "explanation": "정답: Polyphenol oxidase\n\n근거: 강의노트 p.68\n'Enzymatic Browning / Polyphenol oxidase (PPO)에 의한 갈변 반응'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 5,
+   "question": "[★ p.68] PPO는 어떤 금속을 함유하며, 무엇에 의해 활성화되고 무엇에 의해 억제되는가? (금속, 활성화, 억제 순)",
+   "answer": [
+    "구리, Cu²⁺, Cl⁻",
+    "구리Cu²⁺Cl⁻",
+    "Cu,Cu2+,Cl-",
+    "CuCu2+Cl-",
+    "Cu,구리이온,염소이온",
+    "Cu구리이온염소이온",
+    "구리,Cu2+,Cl-"
+   ],
+   "explanation": "정답: 구리, Cu²⁺, Cl⁻\n\n근거: 강의노트 p.68\n'PPO: 구리를 함유, Cu2+에 의해 활성화, Cl-에 의해 억제'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 6,
+   "question": "[★ p.68] PPO를 억제하는 이온은?",
+   "answer": "Cl⁻",
+   "choices": [
+    "Cu²⁺",
+    "Cl⁻",
+    "Fe²⁺",
+    "Mg²⁺"
+   ],
+   "explanation": "정답: Cl⁻\n\n근거: 강의노트 p.68\n'PPO: 구리를 함유, Cu2+에 의해 활성화, Cl-에 의해 억제'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 7,
+   "question": "[★ p.69] 과일을 깎아 소금물에 담그면 갈변이 억제되는 이유는?",
+   "answer": [
+    "Cl-에 의해 효소 활성 억제",
+    "Cl-",
+    "염소이온",
+    "Cl⁻"
+   ],
+   "explanation": "정답: Cl-에 의해 효소 활성 억제\n\n근거: 강의노트 p.69\n'– 소금 첨가 – Cl-에 의해 효소 활성 억제'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 8,
+   "question": "[★ p.68] 감자 갈변의 원인 효소는?",
+   "answer": [
+    "Tyrosinase",
+    "티로시나아제",
+    "티로시나제"
+   ],
+   "explanation": "정답: Tyrosinase\n\n근거: 강의노트 p.68\n'Browning Reaction by Tyrosinase / 채소나 과실류, 특히 감자의 갈변 원인 / Tyrosinase: 구리를 함유, Cu2+에 의해 활성화, Cl-에 의해 억제'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 9,
+   "question": "[★ p.68] Tyrosinase에 의한 갈변 경로: Tyrosine → (　　) → DOPA quinone → (　　). 순서대로 쓰시오.",
+   "answer": [
+    "DOPA, Melanin",
+    "DOPAMelanin",
+    "DOPA,멜라닌",
+    "DOPA멜라닌"
+   ],
+   "explanation": "정답: DOPA, Melanin\n\n근거: 강의노트 p.68\n'Tyrosine → DOPA → DOPA quinone → Melanin'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 10,
+   "question": "[◆ p.68] Tyrosinase의 기질(출발 물질)인 아미노산은?",
+   "answer": [
+    "tyrosine",
+    "티로신"
+   ],
+   "explanation": "정답: tyrosine\n\n근거: 강의노트 p.68\n'Tyrosine → DOPA → DOPA quinone → Melanin'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 11,
+   "question": "[◆ p.69] PPO의 최적 pH는?",
+   "answer": [
+    "5.8~6.8",
+    "5.8-6.8"
+   ],
+   "explanation": "정답: 5.8~6.8\n\n근거: 강의노트 p.69\n'– 최적 조건 변동: PPO 최적 pH 5.8~6.8 → 변동'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 12,
+   "question": "[◆ p.69] 효소적 갈변 억제 방법 중 '효소 작용 억제'에 해당하는 것 세 가지는?",
+   "answer": [
+    "가열, 최적 조건 변동, 산소의 제거",
+    "가열최적 조건 변동산소의 제거",
+    "가열,산소의 제거,최적 조건 변동",
+    "가열산소의 제거최적 조건 변동",
+    "최적 조건 변동,가열,산소의 제거",
+    "최적 조건 변동가열산소의 제거",
+    "최적 조건 변동,산소의 제거,가열",
+    "최적 조건 변동산소의 제거가열",
+    "산소의 제거,가열,최적 조건 변동",
+    "산소의 제거가열최적 조건 변동",
+    "산소의 제거,최적 조건 변동,가열",
+    "산소의 제거최적 조건 변동가열",
+    "데치기,pH변동,산소제거",
+    "데치기pH변동산소제거",
+    "데치기,산소제거,pH변동",
+    "데치기산소제거pH변동",
+    "pH변동,데치기,산소제거",
+    "pH변동데치기산소제거",
+    "pH변동,산소제거,데치기",
+    "pH변동산소제거데치기",
+    "산소제거,데치기,pH변동",
+    "산소제거데치기pH변동",
+    "산소제거,pH변동,데치기",
+    "산소제거pH변동데치기"
+   ],
+   "explanation": "정답: 가열, 최적 조건 변동, 산소의 제거\n\n근거: 강의노트 p.68–69\n'효소 작용 억제: 효소의 불활성화: 가열 (데치기, blanching) / 최적 조건 변동: PPO 최적 pH 5.8~6.8 → 변동 / 산소의 제거'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 13,
+   "question": "[◆ p.69] 환원성 물질 첨가로 효소적 갈변을 막는 대표 물질(가스·용액)은?",
+   "answer": [
+    "아황산가스",
+    "SO2",
+    "아황산염",
+    "SO₂",
+    "아황산가스 또는 아황산염 용액"
+   ],
+   "explanation": "정답: 아황산가스\n\n근거: 강의노트 p.69\n'환원성 물질 첨가 – 아황산가스 (SO2) 또는 아황산염 용액 이용 / – SH화합물 (cysteine, glutathione)'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 14,
+   "question": "[p.69] 효소적 갈변 억제법 중 식품에는 쓰지 않는 것은?",
+   "answer": "주석이온 (Sn²⁺)",
+   "choices": [
+    "아황산염 용액",
+    "Ascorbic acid 첨가",
+    "주석이온 (Sn²⁺)",
+    "소금 첨가"
+   ],
+   "explanation": "정답: 주석이온 (Sn²⁺)\n\n근거: 강의노트 p.69\n'– 주석이온 (Sn2+): 강한 환원력 (식품 X) / – 붕산 및 붕산염 첨가 (식품 X)'"
+  }
+ ]
+}

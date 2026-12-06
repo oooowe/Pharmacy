@@ -1,0 +1,286 @@
+{
+ "deckId": "foodchem-full-star-2",
+ "subject": "식품화학",
+ "title": "C★ · 별표 모아보기 2 (p.39–46 지방산 이름·융점·산패)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[★ p.39] 9,12,15-octadecatrienoic acid의 탄소 수:이중결합 수 표기는?",
+   "answer": [
+    "C18:3",
+    "18:3"
+   ],
+   "explanation": "정답: C18:3\n\n근거: 수업 슬라이드 '불포화지방산 (Unsaturated FA)' 표\n'C18:3 | Linolenic | 9,12,15-octadecatrienoic'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 2,
+   "question": "[★ p.39] Linoleic acid의 표기는?",
+   "answer": "C18:2",
+   "choices": [
+    "C18:0",
+    "C18:1",
+    "C18:2",
+    "C18:3"
+   ],
+   "explanation": "정답: C18:2\n\n근거: 강의노트 p.39\n'리놀레산 (linoleic acid, C18:2, n-6)'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 3,
+   "question": "[★ p.39] Oleic acid의 표기는?",
+   "answer": "C18:1",
+   "choices": [
+    "C16:0",
+    "C18:0",
+    "C18:1",
+    "C18:3"
+   ],
+   "explanation": "정답: C18:1\n\n근거: 수업 슬라이드 '불포화지방산 (Unsaturated FA)' 표\n'C18:1 | Oleic | 9-octadecenoic'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 4,
+   "question": "[★ p.39] 계통명에서 이중결합 수를 나타내는 말: 1개 -en-, 2개 (　　), 3개 (　　). 순서대로 쓰시오.",
+   "answer": [
+    "dien, trien",
+    "dientrien",
+    "dienoic,trienoic",
+    "-dien-,-trien-"
+   ],
+   "explanation": "정답: dien, trien\n\n근거: 수업 슬라이드 '불포화지방산 (Unsaturated FA)' 표\n'9-octadecenoic (1개) / 9,12-octadecadienoic (2개) / 9,12,15-octadecatrienoic (3개)'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 5,
+   "question": "[★ p.42] [융점] 포화지방산은 탄소 수가 많을수록 융점이 (　　)진다.",
+   "answer": [
+    "높아",
+    "높아진다",
+    "높다",
+    "증가"
+   ],
+   "explanation": "정답: 높아\n\n노트 p.42 '(2) 융점' 그림 문제와 연결된다.\n\n근거: 수업 슬라이드 '포화지방산 (Saturated FA)' 표\n'C4 Butyric -7.9 / C8 Caprylic 16.3 / C12 Lauric 43.9 / C16 Palmitic 62.9 / C18 Stearic 69.6 / C30 Melissic 93.6 (°C)'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 6,
+   "question": "[★ p.42] [융점] 같은 C18이면 이중결합이 많을수록 융점이 (　　)진다.",
+   "answer": [
+    "낮아",
+    "낮아진다",
+    "낮다",
+    "감소"
+   ],
+   "explanation": "정답: 낮아\n\n근거: 수업 슬라이드 '포화지방산 (Saturated FA)' 표 / 수업 슬라이드 '불포화지방산 (Unsaturated FA)' 표\n'C18:0 Stearic 69.6 > C18:1 Oleic 16.3 > C18:2 Linoleic -5.0 > C18:3 Linolenic -11.0 (°C)'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 7,
+   "question": "[★ p.42] [융점] 융점이 가장 높은 것은?",
+   "answer": "Stearic acid (C18:0)",
+   "choices": [
+    "Stearic acid (C18:0)",
+    "Oleic acid (C18:1)",
+    "Linoleic acid (C18:2)",
+    "Linolenic acid (C18:3)"
+   ],
+   "explanation": "정답: Stearic acid (C18:0)\n\n근거: 수업 슬라이드 '포화지방산 (Saturated FA)' 표 / 수업 슬라이드 '불포화지방산 (Unsaturated FA)' 표\n'C18:0 Stearic 69.6 > C18:1 Oleic 16.3 > C18:2 Linoleic -5.0 > C18:3 Linolenic -11.0 (°C)'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 8,
+   "question": "[★ p.42] [융점] C18 지방산 네 가지(0~3)를 융점이 높은 것부터 관용명으로 쓰시오.",
+   "answer": [
+    "Stearic, Oleic, Linoleic, Linolenic",
+    "StearicOleicLinoleicLinolenic",
+    "stearicacid,oleicacid,linoleicacid,linolenicacid",
+    "스테아르산,올레산,리놀레산,리놀렌산"
+   ],
+   "explanation": "정답: Stearic, Oleic, Linoleic, Linolenic\n\n근거: 수업 슬라이드 '포화지방산 (Saturated FA)' 표 / 수업 슬라이드 '불포화지방산 (Unsaturated FA)' 표\n'C18:0 Stearic 69.6 > C18:1 Oleic 16.3 > C18:2 Linoleic -5.0 > C18:3 Linolenic -11.0 (°C)'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 9,
+   "question": "[★ p.42] [융점] Palmitic acid(C16:0)와 Stearic acid(C18:0) 중 융점이 높은 것은?",
+   "answer": "Stearic acid",
+   "choices": [
+    "Palmitic acid",
+    "Stearic acid"
+   ],
+   "explanation": "정답: Stearic acid\n\n근거: 수업 슬라이드 '포화지방산 (Saturated FA)' 표\n'C16 Palmitic 62.9 / C18 Stearic 69.6 (°C)'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 10,
+   "question": "[★ p.40] 레시틴(Lecithin)의 다른 이름은?",
+   "answer": [
+    "Phosphatidyl choline",
+    "포스파티딜콜린",
+    "PC"
+   ],
+   "explanation": "정답: Phosphatidyl choline\n\n퀴즈①에도 '레시틴 = (　)'로 나왔다.\n\n근거: 강의노트 p.40\n'레시틴 (Lecithin) / Phosphatidyl choline'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 11,
+   "question": "[★ p.40] Phosphatidyl choline의 일반 이름은?",
+   "answer": [
+    "레시틴",
+    "lecithin"
+   ],
+   "explanation": "정답: 레시틴\n\n근거: 강의노트 p.40\n'레시틴 (Lecithin) / Phosphatidyl choline'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 12,
+   "question": "[★ p.40] 레시틴이 유화제로 쓰이는 이유는?",
+   "answer": [
+    "친유성 + 친수성",
+    "양성물질",
+    "친유성과친수성",
+    "친수성과친유성"
+   ],
+   "explanation": "정답: 친유성 + 친수성\n\n뜻이 맞으면 '맞은 걸로 처리'.\n\n근거: 강의노트 p.40\n'양성물질: 친유성 + 친수성 / 유화제로 사용 (마가린, 샐러드드레싱, 마요네즈, 아이스크림)'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 13,
+   "question": "[★ p.40] 레시틴에 대한 설명으로 틀린 것은?",
+   "answer": "스핑고신을 함유한 스핑고인지방질이다",
+   "choices": [
+    "Phosphatidyl choline이라고도 한다",
+    "난황과 두류에 있다",
+    "친유성과 친수성을 모두 가진다",
+    "스핑고신을 함유한 스핑고인지방질이다"
+   ],
+   "explanation": "정답: 스핑고신을 함유한 스핑고인지방질이다\n\n레시틴은 글리세로인지방질이다. 스핑고신을 가진 것은 스핑고미엘린.\n\n근거: 강의노트 p.40\n'레시틴: Phosphatidyl choline / 동물의 뇌, 신경계, 간장, 심장, 난황 및 두류 / 양성물질: 친유성 + 친수성 / 유화제로 사용'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 14,
+   "question": "[★ p.45] 비효소적 산화형 산패의 다른 이름은?",
+   "answer": [
+    "자동산화",
+    "autoxidation"
+   ],
+   "explanation": "정답: 자동산화\n\n근거: 강의노트 p.45\n'비효소적 산화형 산패: 자동산화 (Autoxidation)'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 15,
+   "question": "[★ p.45] 자동산화의 3단계를 순서대로 쓰시오.",
+   "answer": [
+    "개요, 전파, 종결",
+    "개요전파종결",
+    "개시,전파,종결",
+    "initiation,propagation,termination"
+   ],
+   "explanation": "정답: 개요, 전파, 종결\n\n근거: 강의노트 p.45\n'자동산화 (Autoxidation): 개요, 전파, 종결의 3단계로 진행'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 16,
+   "question": "[★ p.45] 자동산화는 지방질이 공기 중 (　　)와 반응하여 일어난다.",
+   "answer": [
+    "산소",
+    "O2",
+    "O₂"
+   ],
+   "explanation": "정답: 산소\n\n근거: 강의노트 p.45\n'자동산화: 지방질이 공기 중 산소와 반응하여 일어남'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 17,
+   "question": "[★ p.45] 유지를 저장하여 산패가 발생하기 직전까지의 기간은?",
+   "answer": [
+    "유도기간",
+    "induction period"
+   ],
+   "explanation": "정답: 유도기간\n\n근거: 강의노트 p.45\n'유도기간 (induction period): 유지를 저장하여 산패가 발생하기 직전까지의 기간'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 18,
+   "question": "[★ p.45] 자동산화의 초기 생성물로 먼저 축적되는 것은?",
+   "answer": [
+    "과산화물",
+    "peroxide",
+    "hydroperoxide"
+   ],
+   "explanation": "정답: 과산화물\n\n근거: 강의노트 p.45\n'유지 산화 → 과산화물 (peroxide, 초기 생성물) 축적'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 19,
+   "question": "[★ p.45] 자동산화 과정을 순서대로 쓰시오: 과산화물 축적 → (　　) → 저분자 알데히드·케톤 또는 중합물",
+   "answer": [
+    "과산화물 분해 또는 중합",
+    "분해또는중합",
+    "분해",
+    "중합"
+   ],
+   "explanation": "정답: 과산화물 분해 또는 중합\n\n근거: 강의노트 p.45\n'유지 산화 → 과산화물 (peroxide, 초기 생성물) 축적 → 과산화물 분해 또는 중합 → 저분자의 알데히드류, 케톤류 (나쁜 맛, 냄새) 또는 중합물 형성'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 20,
+   "question": "[★ p.45] 자동산화로 나쁜 맛과 냄새를 내는 저분자 물질 두 가지는?",
+   "answer": [
+    "알데히드류, 케톤류",
+    "알데히드류케톤류",
+    "케톤류,알데히드류",
+    "케톤류알데히드류",
+    "알데히드류,케톤",
+    "알데히드류케톤",
+    "케톤,알데히드류",
+    "케톤알데히드류",
+    "알데히드,케톤류",
+    "알데히드케톤류",
+    "케톤류,알데히드",
+    "케톤류알데히드",
+    "알데히드,케톤",
+    "알데히드케톤",
+    "케톤,알데히드",
+    "케톤알데히드"
+   ],
+   "explanation": "정답: 알데히드류, 케톤류\n\n근거: 강의노트 p.45\n'→ 저분자의 알데히드류, 케톤류 (나쁜 맛, 냄새) 또는 중합물 형성'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 21,
+   "question": "[★ p.45] 효소적 산화형 산패에서 불포화 지방산을 산화하여 hydroperoxide 생성을 촉매하는 효소는?",
+   "answer": [
+    "Lipoxygenase",
+    "리폭시게나아제",
+    "리폭시게나제"
+   ],
+   "explanation": "정답: Lipoxygenase\n\n근거: 강의노트 p.45\n'효소적 산화형 산패 / Lipoxygenase: 불포화 지방산을 산화 → hydroperoxide (과산화물) 생성 반응을 촉매'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 22,
+   "question": "[★ p.45] Lipoxygenase와 Lipoxyhydroperoxidase의 역할을 바르게 짝지은 것은?",
+   "answer": "Lipoxygenase – hydroperoxide 생성 / Lipoxyhydroperoxidase – hydroperoxide 분해",
+   "choices": [
+    "Lipoxygenase – hydroperoxide 생성 / Lipoxyhydroperoxidase – hydroperoxide 분해",
+    "Lipoxygenase – hydroperoxide 분해 / Lipoxyhydroperoxidase – hydroperoxide 생성",
+    "둘 다 hydroperoxide 생성",
+    "둘 다 가수분해형 산패 효소"
+   ],
+   "explanation": "정답: Lipoxygenase – hydroperoxide 생성 / Lipoxyhydroperoxidase – hydroperoxide 분해\n\n근거: 강의노트 p.45\n'Lipoxygenase: 불포화 지방산을 산화 → hydroperoxide 생성 반응을 촉매 / Lipoxyhydroperoxidase: Hydroperoxide 분해를 촉매'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 23,
+   "question": "[★ p.46] 지방산화의 1차 생성물인 과산화물(hydroperoxide)을 측정하는 값은?",
+   "answer": [
+    "과산화물가",
+    "peroxide value",
+    "PV"
+   ],
+   "explanation": "정답: 과산화물가\n\n근거: 강의노트 p.46\n'과산화물가 (peroxide value): 지방산화의 1차 생성물인 과산화물 (hydroperoxide)을 측정 / 유지의 산패 정도와 유도기간 측정시 이용 / 유지 1 kg에 함유된 과산화물의 mmol, meq 수'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 24,
+   "question": "[★ p.46] 과산화물가의 단위는?",
+   "answer": [
+    "유지 1 kg에 함유된 과산화물의 mmol, meq 수",
+    "meq/kg",
+    "mmol/kg",
+    "meq"
+   ],
+   "explanation": "정답: 유지 1 kg에 함유된 과산화물의 mmol, meq 수\n\n근거: 강의노트 p.46\n'유지 1 kg에 함유된 과산화물의 mmol, meq 수'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 25,
+   "question": "[★ p.46] 과산화물가의 단점으로 옳은 것은?",
+   "answer": "산패가 진행되면 정점 후 오히려 감소한다",
+   "choices": [
+    "2차 생성물만 측정한다",
+    "산패가 진행되면 정점 후 오히려 감소한다",
+    "유도기간 측정에 쓸 수 없다",
+    "저온에서 과산화물이 분해된다"
+   ],
+   "explanation": "정답: 산패가 진행되면 정점 후 오히려 감소한다\n\n근거: 강의노트 p.46\n'단점: 산패 진행될수록 과산화물 함량이 증가하나 어느 정점에 이르면 감소됨 / 고온에서 과산화물 분해됨'\n\n★ 교수님 별표 항목"
+  }
+ ]
+}

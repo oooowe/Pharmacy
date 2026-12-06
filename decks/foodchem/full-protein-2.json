@@ -1,0 +1,489 @@
+{
+ "deckId": "foodchem-full-protein-2",
+ "subject": "식품화학",
+ "title": "C · 전범위 암기 단백질 2 (p.30–32 정색반응·단순단백질)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[p.30] 단백질 용액 + NaOH + CuSO₄ → 적자색. 이 정색 반응은?",
+   "answer": [
+    "뷰렛 반응",
+    "biuret",
+    "뷰렛",
+    "biuret 반응"
+   ],
+   "explanation": "정답: 뷰렛 반응\n\n근거: 강의노트 p.30\n'뷰렛 (Biuret): 단백질 용액 + NaOH (1~2 N) + 1% CuSO4 → 적자색 / 검출: 단백질, polypeptides'"
+  },
+  {
+   "id": 2,
+   "question": "[p.30] 단백질 용액 + conc-HNO₃ → 백색침전 → 가열 시 황색. 방향족 아미노산(tyr, tryp)을 검출하는 반응은?",
+   "answer": [
+    "잔토프로테인 반응",
+    "xanthoprotein",
+    "잔토프로테인",
+    "크산토프로테인"
+   ],
+   "explanation": "정답: 잔토프로테인 반응\n\n근거: 강의노트 p.30\n'잔토프로테인 (Xanthoprotein): 단백질용액 + conc-HNO3 → 백색침전 → 가열에 의해 황색 / 방향족 아미노산 (tyr, tryp)'"
+  },
+  {
+   "id": 3,
+   "question": "[p.30] 밀론(Millon) 반응으로 검출하는 것은?",
+   "answer": "페놀기 함유 아미노산 (tyr)",
+   "choices": [
+    "페놀기 함유 아미노산 (tyr)",
+    "트립토판",
+    "아르기닌",
+    "시스틴, 시스테인"
+   ],
+   "explanation": "정답: 페놀기 함유 아미노산 (tyr)\n\n근거: 강의노트 p.30\n'밀론 (Millon): 단백질용액 + 밀론시약 → 백색침전 → 가열에 의해 적색 / 페놀기 함유 아미노산 (tyr)'"
+  },
+  {
+   "id": 4,
+   "question": "[p.30] 닌히드린 반응의 색은?",
+   "answer": [
+    "적자색",
+    "청자색"
+   ],
+   "explanation": "정답: 적자색\n\n노트 p.28에는 '청자색 (@570 nm)'으로도 적혀 있어 둘 다 인정.\n\n근거: 강의노트 p.30\n'닌히드린 (Ninhydrin): 단백질용액 + 1% 닌히드린시약 → 중성, 가열에 의해 적자색 / α-아미노산(펩타이드, 단백질, 아민, 암모니아)'"
+  },
+  {
+   "id": 5,
+   "question": "[p.30] 홉킨스-콜(Hopkins-Cole) 반응으로 검출하는 아미노산은?",
+   "answer": [
+    "트립토판",
+    "tryptophan"
+   ],
+   "explanation": "정답: 트립토판\n\n근거: 강의노트 p.30\n'홉킨스-콜 (Hopkins-Cole): 적자색의 환 / 트립토판'"
+  },
+  {
+   "id": 6,
+   "question": "[p.30] 유황반응(흑색, PbS)으로 검출할 수 있는 것은? (메티오닌은 불가)",
+   "answer": [
+    "시스틴, 시스테인",
+    "시스틴시스테인",
+    "시스테인,시스틴",
+    "시스테인시스틴",
+    "시스틴",
+    "시스테인"
+   ],
+   "explanation": "정답: 시스틴, 시스테인\n\n근거: 강의노트 p.30\n'유황반응: 단백질용액 + NaOH → 가열 → + 초산납 → PbS 흑색 / 시스틴, 시스테인 (메티오닌 불가)'"
+  },
+  {
+   "id": 7,
+   "question": "[p.30] 사카구찌(Sakaguchi) 반응으로 검출하는 아미노산은?",
+   "answer": [
+    "아르기닌",
+    "arginine"
+   ],
+   "explanation": "정답: 아르기닌\n\n근거: 강의노트 p.30\n'사카구찌 (Sakaguchi): 단백질용액 + NaOH + 0.1% α-나프톨 + 5% 차아염소산나트륨 → 적색 / 아르기닌'"
+  },
+  {
+   "id": 8,
+   "question": "[p.31] 단백질을 분류하는 세 가지 기준은?",
+   "answer": [
+    "이화학적 성질, 구조, 출처",
+    "이화학적 성질구조출처",
+    "이화학적 성질,출처,구조",
+    "이화학적 성질출처구조",
+    "구조,이화학적 성질,출처",
+    "구조이화학적 성질출처",
+    "구조,출처,이화학적 성질",
+    "구조출처이화학적 성질",
+    "출처,이화학적 성질,구조",
+    "출처이화학적 성질구조",
+    "출처,구조,이화학적 성질",
+    "출처구조이화학적 성질"
+   ],
+   "explanation": "정답: 이화학적 성질, 구조, 출처\n\n근거: 강의노트 p.31\n'이화학적 성질에 따라 (단순·복합·유도) / 구조에 따라 (섬유상·구상) / 출처에 따라 (식물성·동물성)'"
+  },
+  {
+   "id": 9,
+   "question": "[p.31] 이화학적 성질에 따른 단백질 분류 세 가지는?",
+   "answer": [
+    "단순 단백질, 복합 단백질, 유도 단백질",
+    "단순 단백질복합 단백질유도 단백질",
+    "단순 단백질,유도 단백질,복합 단백질",
+    "단순 단백질유도 단백질복합 단백질",
+    "복합 단백질,단순 단백질,유도 단백질",
+    "복합 단백질단순 단백질유도 단백질",
+    "복합 단백질,유도 단백질,단순 단백질",
+    "복합 단백질유도 단백질단순 단백질",
+    "유도 단백질,단순 단백질,복합 단백질",
+    "유도 단백질단순 단백질복합 단백질",
+    "유도 단백질,복합 단백질,단순 단백질",
+    "유도 단백질복합 단백질단순 단백질"
+   ],
+   "explanation": "정답: 단순 단백질, 복합 단백질, 유도 단백질\n\n근거: 강의노트 p.31\n'단순 단백질 / 복합 단백질 / 유도 단백질'"
+  },
+  {
+   "id": 10,
+   "question": "[p.31] 아미노산으로만 구성된 단백질은?",
+   "answer": [
+    "단순단백질",
+    "simple protein"
+   ],
+   "explanation": "정답: 단순단백질\n\n근거: 강의노트 p.31\n'단순단백질: 아미노산으로만 구성'"
+  },
+  {
+   "id": 11,
+   "question": "[◆ p.31] 물, 염류용액, 묽은 산/알칼리에 잘 녹고, 가열에 의해 응고되며 포화 황산암모늄에 침전되는 단순단백질은?",
+   "answer": [
+    "알부민",
+    "albumin"
+   ],
+   "explanation": "정답: 알부민\n\n근거: 강의노트 p.31\n'(1) 알부민 (albumin): 물, 염류용액, 묽은 산/알칼리에 잘 녹음 / 가열에 의해 응고, 포화 황산암모늄 ((NH4)2SO4)에 침전'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 12,
+   "question": "[◆ p.31] 물에 잘 녹지 않고 염류용액, 묽은 산/알칼리에 녹으며 반포화 황산암모늄에 침전되는 단순단백질은?",
+   "answer": [
+    "글로블린",
+    "글로불린",
+    "globulin"
+   ],
+   "explanation": "정답: 글로블린\n\n근거: 강의노트 p.31\n'(2) 글로블린 (globulin): 물에 잘 녹지 않음, 염류용액, 묽은 산/알칼리에 녹음 / 가열에 응고, 반포화 황산암모늄에 침전'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 13,
+   "question": "[◆ p.31] 알부민과 글로블린의 차이로 옳은 것은?",
+   "answer": "알부민은 물에 잘 녹고, 글로블린은 물에 잘 녹지 않는다",
+   "choices": [
+    "알부민은 물에 잘 녹고, 글로블린은 물에 잘 녹지 않는다",
+    "알부민은 가열에 응고되지 않는다",
+    "글로블린은 포화 황산암모늄에서만 침전된다",
+    "알부민은 염류용액에 녹지 않는다"
+   ],
+   "explanation": "정답: 알부민은 물에 잘 녹고, 글로블린은 물에 잘 녹지 않는다\n\n침전: 알부민 = 포화 황산암모늄, 글로블린 = 반포화 황산암모늄. 둘 다 가열에 응고.\n\n근거: 강의노트 p.31\n'알부민: 물, 염류용액, 묽은 산/알칼리에 잘 녹음 / 글로블린: 물에 잘 녹지 않음, 염류용액, 묽은 산/알칼리에 녹음'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 14,
+   "question": "[◆ p.31] 동물성 알부민 네 가지를 쓰시오. (난백, 우유, 혈청, 근육)",
+   "answer": [
+    "ovalbumin, lactalbumin, serumalbumin, myogen",
+    "ovalbuminlactalbuminserumalbuminmyogen",
+    "ovalbumin,lactalbumin,myogen,serumalbumin",
+    "ovalbuminlactalbuminmyogenserumalbumin",
+    "ovalbumin,serumalbumin,lactalbumin,myogen",
+    "ovalbuminserumalbuminlactalbuminmyogen",
+    "ovalbumin,serumalbumin,myogen,lactalbumin",
+    "ovalbuminserumalbuminmyogenlactalbumin",
+    "ovalbumin,myogen,lactalbumin,serumalbumin",
+    "ovalbuminmyogenlactalbuminserumalbumin",
+    "ovalbumin,myogen,serumalbumin,lactalbumin",
+    "ovalbuminmyogenserumalbuminlactalbumin",
+    "lactalbumin,ovalbumin,serumalbumin,myogen",
+    "lactalbuminovalbuminserumalbuminmyogen",
+    "lactalbumin,ovalbumin,myogen,serumalbumin",
+    "lactalbuminovalbuminmyogenserumalbumin",
+    "lactalbumin,serumalbumin,ovalbumin,myogen",
+    "lactalbuminserumalbuminovalbuminmyogen",
+    "lactalbumin,serumalbumin,myogen,ovalbumin",
+    "lactalbuminserumalbuminmyogenovalbumin",
+    "lactalbumin,myogen,ovalbumin,serumalbumin",
+    "lactalbuminmyogenovalbuminserumalbumin",
+    "lactalbumin,myogen,serumalbumin,ovalbumin",
+    "lactalbuminmyogenserumalbuminovalbumin",
+    "serumalbumin,ovalbumin,lactalbumin,myogen",
+    "serumalbuminovalbuminlactalbuminmyogen",
+    "serumalbumin,ovalbumin,myogen,lactalbumin",
+    "serumalbuminovalbuminmyogenlactalbumin",
+    "serumalbumin,lactalbumin,ovalbumin,myogen",
+    "serumalbuminlactalbuminovalbuminmyogen",
+    "serumalbumin,lactalbumin,myogen,ovalbumin",
+    "serumalbuminlactalbuminmyogenovalbumin",
+    "serumalbumin,myogen,ovalbumin,lactalbumin",
+    "serumalbuminmyogenovalbuminlactalbumin",
+    "serumalbumin,myogen,lactalbumin,ovalbumin",
+    "serumalbuminmyogenlactalbuminovalbumin",
+    "myogen,ovalbumin,lactalbumin,serumalbumin",
+    "myogenovalbuminlactalbuminserumalbumin",
+    "myogen,ovalbumin,serumalbumin,lactalbumin",
+    "myogenovalbuminserumalbuminlactalbumin",
+    "myogen,lactalbumin,ovalbumin,serumalbumin",
+    "myogenlactalbuminovalbuminserumalbumin",
+    "myogen,lactalbumin,serumalbumin,ovalbumin",
+    "myogenlactalbuminserumalbuminovalbumin",
+    "myogen,serumalbumin,ovalbumin,lactalbumin",
+    "myogenserumalbuminovalbuminlactalbumin",
+    "myogen,serumalbumin,lactalbumin,ovalbumin",
+    "myogenserumalbuminlactalbuminovalbumin"
+   ],
+   "explanation": "정답: ovalbumin, lactalbumin, serumalbumin, myogen\n\n한국어: 오브알부민, 락트알부민, 혈청알부민, 미오겐\n\n근거: 강의노트 p.31\n'동물성: ovalbumin (난백), lactalbumin (우유), serumalbumin (혈청), myogen (근육)'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 15,
+   "question": "[◆ p.31] 근육의 알부민은?",
+   "answer": [
+    "myogen",
+    "미오겐",
+    "마이오젠"
+   ],
+   "explanation": "정답: myogen\n\n근거: 강의노트 p.31\n'동물성: ovalbumin (난백), lactalbumin (우유), serumalbumin (혈청), myogen (근육)'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 16,
+   "question": "[◆ p.31] 근육의 글로블린은?",
+   "answer": [
+    "myosin",
+    "미오신",
+    "마이오신"
+   ],
+   "explanation": "정답: myosin\n\n근거: 강의노트 p.31\n'동물성 글로블린: ovoglubulin (난백), livetin (난황), lactoglobulin (우유), serumglobulin (혈청), myosin (근육), fibrinogen (혈장)'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 17,
+   "question": "[◆ p.31] 대두의 글로블린은?",
+   "answer": [
+    "glycinin",
+    "글리시닌"
+   ],
+   "explanation": "정답: glycinin\n\n근거: 강의노트 p.31\n'식물성: glycinin (대두), legumin (완두), arachin (땅콩), edestin (대마), tuberin (감자), maysin (옥수수), pareolin (밀)'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 18,
+   "question": "[◆ p.31] 다음 중 알부민이 아닌 것은?",
+   "answer": "myosin",
+   "choices": [
+    "ovalbumin",
+    "lactalbumin",
+    "myogen",
+    "myosin"
+   ],
+   "explanation": "정답: myosin\n\n근거: 강의노트 p.31\n'알부민 동물성: ovalbumin, lactalbumin, serumalbumin, myogen / myosin (근육)은 글로블린'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 19,
+   "question": "[◆ p.31] 물, 염류용액에는 잘 녹지 않으나 묽은 산/알칼리에 잘 녹고, 가열에 의해 응고되지 않는 곡류 단백질은?",
+   "answer": [
+    "글루테린",
+    "glutelin"
+   ],
+   "explanation": "정답: 글루테린\n\n근거: 강의노트 p.31\n'(3) 글루테린 (glutelin): 물, 염류용액에 잘 녹지 않음 / 묽은 산/알칼리에 잘 녹음, 가열에 의해 응고되지 않음'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 20,
+   "question": "[◆ p.31] 글루테린의 주 아미노산 두 가지는?",
+   "answer": [
+    "glycine, glutamic acid",
+    "glycineglutamic acid",
+    "glutamic acid,glycine",
+    "glutamic acidglycine",
+    "glycine,글루탐산",
+    "glycine글루탐산",
+    "글루탐산,glycine",
+    "글루탐산glycine",
+    "글리신,glutamic acid",
+    "글라이신,glutamic acid",
+    "글리신glutamic acid",
+    "글라이신glutamic acid",
+    "glutamic acid,글리신",
+    "glutamic acid,글라이신",
+    "glutamic acid글리신",
+    "glutamic acid글라이신",
+    "글리신,글루탐산",
+    "글라이신,글루탐산",
+    "글리신글루탐산",
+    "글라이신글루탐산",
+    "글루탐산,글리신",
+    "글루탐산,글라이신",
+    "글루탐산글리신",
+    "글루탐산글라이신"
+   ],
+   "explanation": "정답: glycine, glutamic acid\n\n근거: 강의노트 p.31\n'글루테린 주 아미노산: glycine, glutamic acid'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 21,
+   "question": "[◆ p.31] 글루테린의 예 세 가지는? (밀, 쌀, 보리)",
+   "answer": [
+    "glutenin, oryzenin, hordenin",
+    "gluteninoryzeninhordenin",
+    "glutenin,hordenin,oryzenin",
+    "gluteninhordeninoryzenin",
+    "oryzenin,glutenin,hordenin",
+    "oryzeningluteninhordenin",
+    "oryzenin,hordenin,glutenin",
+    "oryzeninhordeninglutenin",
+    "hordenin,glutenin,oryzenin",
+    "hordeningluteninoryzenin",
+    "hordenin,oryzenin,glutenin",
+    "hordeninoryzeninglutenin"
+   ],
+   "explanation": "정답: glutenin, oryzenin, hordenin\n\n한국어: 글루테닌, 오리제닌, 호르데닌\n\n근거: 강의노트 p.31\n'glutenin (밀), oryzenin (쌀), hordenin (보리)'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 22,
+   "question": "[◆ p.31] (　　)% 알코올에 녹는 단백질이 프롤라민이다.",
+   "answer": [
+    "70~80",
+    "70-80",
+    "70~80%",
+    "7080"
+   ],
+   "explanation": "정답: 70~80\n\n근거: 강의노트 p.31\n'(4) 프롤라민: 70~80% 알코올에 녹음 (글루테린 알코올에 불용성)'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 23,
+   "question": "[◆ p.31] 70~80% 알코올에 녹으며 식물성(곡류)에 있는 단순단백질은?",
+   "answer": [
+    "프롤라민",
+    "prolamin",
+    "prolamine"
+   ],
+   "explanation": "정답: 프롤라민\n\n근거: 강의노트 p.31\n'(4) 프롤라민 (Prolimine): 글루테린과 용해성이 비슷 / 70~80% 알코올에 녹음 (글루테린 알코올에 불용성)'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 24,
+   "question": "[◆ p.31] 프롤라민의 주 아미노산 두 가지는?",
+   "answer": [
+    "proline, glutamic acid",
+    "prolineglutamic acid",
+    "glutamic acid,proline",
+    "glutamic acidproline",
+    "proline,글루탐산",
+    "proline글루탐산",
+    "글루탐산,proline",
+    "글루탐산proline",
+    "프롤린,glutamic acid",
+    "프롤린glutamic acid",
+    "glutamic acid,프롤린",
+    "glutamic acid프롤린",
+    "프롤린,글루탐산",
+    "프롤린글루탐산",
+    "글루탐산,프롤린",
+    "글루탐산프롤린"
+   ],
+   "explanation": "정답: proline, glutamic acid\n\n글루테린(glycine, glutamic acid)과 헷갈리지 말 것.\n\n근거: 강의노트 p.31\n'프롤라민 주 아미노산: proline, glutamic acid'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 25,
+   "question": "[◆ p.31] 프롤라민의 예 세 가지는? (밀, 보리, 옥수수)",
+   "answer": [
+    "gliadin, hordein, zein",
+    "gliadinhordeinzein",
+    "gliadin,zein,hordein",
+    "gliadinzeinhordein",
+    "hordein,gliadin,zein",
+    "hordeingliadinzein",
+    "hordein,zein,gliadin",
+    "hordeinzeingliadin",
+    "zein,gliadin,hordein",
+    "zeingliadinhordein",
+    "zein,hordein,gliadin",
+    "zeinhordeingliadin"
+   ],
+   "explanation": "정답: gliadin, hordein, zein\n\n한국어: 글리아딘, 호르데인, 제인\n\n근거: 강의노트 p.31\n'식물성: gliadin (밀), hordein (보리), zein (옥수수)'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 26,
+   "question": "[◆ p.31] 물, 염류용액, 묽은 산/알칼리에 녹지 않는 경단백질(scleroprotein)로 영양가가 낮은 것은?",
+   "answer": [
+    "알부미노이드",
+    "albuminoid"
+   ],
+   "explanation": "정답: 알부미노이드\n\n근거: 강의노트 p.31\n'(5) 알부미노이드 (albuminoid): 물, 염류용액, 묽은 산/알칼리에 녹지 않음 / 경단백질 (scleroprotein), 영양가 낮음'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 27,
+   "question": "[◆ p.32] 알부미노이드의 예를 쓰시오. (인대·건 3가지)",
+   "answer": [
+    "콜라겐, 케라틴, 엘라스틴",
+    "콜라겐케라틴엘라스틴",
+    "콜라겐,엘라스틴,케라틴",
+    "콜라겐엘라스틴케라틴",
+    "케라틴,콜라겐,엘라스틴",
+    "케라틴콜라겐엘라스틴",
+    "케라틴,엘라스틴,콜라겐",
+    "케라틴엘라스틴콜라겐",
+    "엘라스틴,콜라겐,케라틴",
+    "엘라스틴콜라겐케라틴",
+    "엘라스틴,케라틴,콜라겐",
+    "엘라스틴케라틴콜라겐",
+    "콜라겐,케라틴,elastin",
+    "콜라겐케라틴elastin",
+    "콜라겐,elastin,케라틴",
+    "콜라겐elastin케라틴",
+    "케라틴,콜라겐,elastin",
+    "케라틴콜라겐elastin",
+    "케라틴,elastin,콜라겐",
+    "케라틴elastin콜라겐",
+    "elastin,콜라겐,케라틴",
+    "elastin콜라겐케라틴",
+    "elastin,케라틴,콜라겐",
+    "elastin케라틴콜라겐",
+    "콜라겐,keratin,엘라스틴",
+    "콜라겐keratin엘라스틴",
+    "콜라겐,엘라스틴,keratin",
+    "콜라겐엘라스틴keratin",
+    "keratin,콜라겐,엘라스틴",
+    "keratin콜라겐엘라스틴",
+    "keratin,엘라스틴,콜라겐",
+    "keratin엘라스틴콜라겐",
+    "엘라스틴,콜라겐,keratin",
+    "엘라스틴콜라겐keratin",
+    "엘라스틴,keratin,콜라겐",
+    "엘라스틴keratin콜라겐",
+    "콜라겐,keratin,elastin",
+    "콜라겐keratinelastin",
+    "콜라겐,elastin,keratin",
+    "콜라겐elastinkeratin",
+    "keratin,콜라겐,elastin",
+    "keratin콜라겐elastin",
+    "keratin,elastin,콜라겐",
+    "keratinelastin콜라겐",
+    "elastin,콜라겐,keratin",
+    "elastin콜라겐keratin",
+    "elastin,keratin,콜라겐",
+    "elastinkeratin콜라겐",
+    "collagen,케라틴,엘라스틴",
+    "collagen케라틴엘라스틴",
+    "collagen,엘라스틴,케라틴",
+    "collagen엘라스틴케라틴",
+    "케라틴,collagen,엘라스틴",
+    "케라틴collagen엘라스틴",
+    "케라틴,엘라스틴,collagen",
+    "케라틴엘라스틴collagen",
+    "엘라스틴,collagen,케라틴",
+    "엘라스틴collagen케라틴",
+    "엘라스틴,케라틴,collagen",
+    "엘라스틴케라틴collagen",
+    "collagen,케라틴,elastin",
+    "collagen케라틴elastin",
+    "collagen,elastin,케라틴",
+    "collagenelastin케라틴",
+    "케라틴,collagen,elastin",
+    "케라틴collagenelastin",
+    "케라틴,elastin,collagen",
+    "케라틴elastincollagen",
+    "elastin,collagen,케라틴",
+    "elastincollagen케라틴",
+    "elastin,케라틴,collagen",
+    "elastin케라틴collagen",
+    "collagen,keratin,엘라스틴",
+    "collagenkeratin엘라스틴",
+    "collagen,엘라스틴,keratin",
+    "collagen엘라스틴keratin",
+    "keratin,collagen,엘라스틴",
+    "keratincollagen엘라스틴",
+    "keratin,엘라스틴,collagen",
+    "keratin엘라스틴collagen",
+    "엘라스틴,collagen,keratin",
+    "엘라스틴collagenkeratin",
+    "엘라스틴,keratin,collagen",
+    "엘라스틴keratincollagen",
+    "collagen,keratin,elastin",
+    "collagenkeratinelastin",
+    "collagen,elastin,keratin",
+    "collagenelastinkeratin",
+    "keratin,collagen,elastin",
+    "keratincollagenelastin",
+    "keratin,elastin,collagen",
+    "keratinelastincollagen",
+    "elastin,collagen,keratin",
+    "elastincollagenkeratin",
+    "elastin,keratin,collagen",
+    "elastinkeratincollagen"
+   ],
+   "explanation": "정답: 콜라겐, 케라틴, 엘라스틴\n\n근거: 강의노트 p.32\n'콜라겐, 케라틴, 엘라스틴 (인대, 건), 피브로인 (명주실)'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  }
+ ]
+}

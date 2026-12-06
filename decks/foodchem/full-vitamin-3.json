@@ -1,0 +1,212 @@
+{
+ "deckId": "foodchem-full-vitamin-3",
+ "subject": "식품화학",
+ "title": "C · 전범위 암기 비타민 3 (p.54–55 판토텐산·비오틴·엽산·B12·C)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[◆ p.54] Pantothenic acid(비타민 B₅)의 구성은?",
+   "answer": [
+    "pantoic acid + β-alanine",
+    "pantoic acid,β-alanine",
+    "pantoic acidβ-alanine",
+    "판토산,베타알라닌"
+   ],
+   "explanation": "정답: pantoic acid + β-alanine\n\n근거: 강의노트 p.54\n'판토텐산 (비타민 B5) / Pantothenic acid: pantoic acid + β-alanine / Coenzyme A 형성'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 2,
+   "question": "[◆ p.54] 동식물계에 널리 분포하여 모든 식품에 골고루 함유되고 Coenzyme A를 형성하는 비타민은?",
+   "answer": [
+    "판토텐산",
+    "pantothenic acid",
+    "비타민 B5",
+    "B5"
+   ],
+   "explanation": "정답: 판토텐산\n\n근거: 강의노트 p.54\n'Coenzyme A 형성 (아세틸 CoA로 되어 당질, 지방질대사에 관여) / 동식물계에 널리 분포, 모든 식품에 골고루 함유'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 3,
+   "question": "[◆ p.54] 난백 단백질 avidin이 흡수를 방해하는 비타민은?",
+   "answer": [
+    "비오틴",
+    "biotin",
+    "비타민 H",
+    "H"
+   ],
+   "explanation": "정답: 비오틴\n\n근거: 강의노트 p.54\n'비오틴 (비타민 H) / 난백 중 단백질인 avidin이 biotin의 흡수 방해 → 항난백장해 인자'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 4,
+   "question": "[◆ p.54] 비오틴을 부르는 다른 이름(인자)은? (avidin 관련)",
+   "answer": [
+    "항난백장해 인자",
+    "anti-egg white injury factor"
+   ],
+   "explanation": "정답: 항난백장해 인자\n\n근거: 강의노트 p.54\n'난백 중 단백질인 avidin이 biotin의 흡수 방해 → 항난백장해 인자 (anti-egg white injury factor) / → 항피부염 인자 (haupto factor)'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 5,
+   "question": "[★ p.54] 결핍 시 악성 빈혈, 임산부의 빈혈, 성장 불량이 생겨 임산부에게 특히 중요한 비타민은?",
+   "answer": [
+    "엽산",
+    "folic acid",
+    "비타민 B9",
+    "B9",
+    "비타민 M"
+   ],
+   "explanation": "정답: 엽산\n\n근거: 강의노트 p.54\n'엽산 (Folic acid): 비타민 B9, 비타민 M / 결핍증: 악성 빈혈, 임산부의 빈혈, 성장 불량 / 급원식품: 채소류 (브로콜리, 아스파라거스)'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 6,
+   "question": "[★ p.54] 엽산의 다른 이름 두 가지는?",
+   "answer": [
+    "비타민 B9, 비타민 M",
+    "비타민 B9비타민 M",
+    "비타민 M,비타민 B9",
+    "비타민 M비타민 B9",
+    "비타민 B9,M",
+    "비타민 B9M",
+    "M,비타민 B9",
+    "M비타민 B9",
+    "B9,비타민 M",
+    "B9비타민 M",
+    "비타민 M,B9",
+    "비타민 MB9",
+    "B9,M",
+    "B9M",
+    "M,B9",
+    "MB9"
+   ],
+   "explanation": "정답: 비타민 B9, 비타민 M\n\n근거: 강의노트 p.54\n'엽산 (Folic acid): 비타민 B9, 비타민 M'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 7,
+   "question": "[★ p.54] 엽산의 급원식품으로 노트에 나온 것은?",
+   "answer": "브로콜리, 아스파라거스",
+   "choices": [
+    "돼지 간",
+    "브로콜리, 아스파라거스",
+    "우유, 달걀",
+    "풋고추, 피망"
+   ],
+   "explanation": "정답: 브로콜리, 아스파라거스\n\n근거: 강의노트 p.54\n'급원식품: 채소류 (브로콜리, 아스파라거스)'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 8,
+   "question": "[◆ p.54] 분자 중 Cobalt를 함유한 비타민 B₁₂의 이름은?",
+   "answer": [
+    "코발아민",
+    "cobalamine",
+    "cobalamin",
+    "코발라민"
+   ],
+   "explanation": "정답: 코발아민\n\n근거: 강의노트 p.54\n'Cobalamine (코발아민): 분자 중 Cobalt 함유'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 9,
+   "question": "[◆ p.54] 코발아민(B₁₂)을 부르는 대표적인 인자 이름은?",
+   "answer": [
+    "항악성빈혈 인자",
+    "항악성빈혈"
+   ],
+   "explanation": "정답: 항악성빈혈 인자\n\n근거: 강의노트 p.54\n'항악성빈혈인자, 동물성장 인자, 동물단백질 인자, 유산균발육촉진 인자 / 결핍증: 악성빈혈'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 10,
+   "question": "[◆ p.54] 비타민 B₁₂가 거의 함유되어 있지 않은 식품은?",
+   "answer": "식물성 식품",
+   "choices": [
+    "소 간",
+    "돼지 간",
+    "식물성 식품",
+    "동물성 식품"
+   ],
+   "explanation": "정답: 식물성 식품\n\n근거: 강의노트 p.54\n'동물성 식품: 소, 돼지 간 / 식물성 식품에는 거의 함유되어 있지 않음'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 11,
+   "question": "[◆ p.55] 식물조직 중에 있어 비타민 C를 산화시켜 dehydroascorbic acid로 만드는 효소는?",
+   "answer": [
+    "ascorbinase",
+    "아스코르비나아제",
+    "아스코르비나제"
+   ],
+   "explanation": "정답: ascorbinase\n\n근거: 강의노트 p.55\n'식물조직 중에 있는 ascorbinase에 의해 산화되어 dehydroascorbic acid가 됨'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 12,
+   "question": "[◆ p.55] 비타민 C의 산화를 촉진하는 금속 두 가지와, 그중 더 촉진하는 것은?",
+   "answer": [
+    "철, 구리",
+    "철구리",
+    "구리,철",
+    "구리철",
+    "철,Cu",
+    "철Cu",
+    "Cu,철",
+    "Cu철",
+    "Fe,구리",
+    "Fe구리",
+    "구리,Fe",
+    "구리Fe",
+    "Fe,Cu",
+    "FeCu",
+    "Cu,Fe",
+    "CuFe",
+    "철,구리,구리",
+    "구리"
+   ],
+   "explanation": "정답: 철, 구리\n\n철·구리 두 개를 쓰면 정답. 더 촉진하는 것은 구리(Cu²⁺).\n\n근거: 강의노트 p.55\n'철이나 구리에 의해 산화 촉진됨 / 특히, 구리이온 (Cu2+)에 의해 더욱 촉진됨'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 13,
+   "question": "[◆ p.55] 환원형 비타민 C의 이름은?",
+   "answer": [
+    "L-ascorbic acid",
+    "아스코르브산",
+    "ascorbic acid"
+   ],
+   "explanation": "정답: L-ascorbic acid\n\n근거: 강의노트 p.55\n'환원형 (L-ascorbic acid): 비타민 C 작용 강함 / 산화형 (L-dehydroascorbic acid): 1/2활성만 나타냄'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 14,
+   "question": "[◆ p.55] 비타민 C는 환원성이 강하여 무엇으로 이용되는가?",
+   "answer": [
+    "산화방지제",
+    "항산화제"
+   ],
+   "explanation": "정답: 산화방지제\n\n근거: 강의노트 p.55\n'환원성이 강하여 산화방지제로 이용'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 15,
+   "question": "[◆ p.55] 비타민 C 결핍증의 대표는?",
+   "answer": [
+    "괴혈병",
+    "scurvy"
+   ],
+   "explanation": "정답: 괴혈병\n\n근거: 강의노트 p.55\n'결핍증: 괴혈병, 빈혈, 치근/점막/피부의 출혈, 체중 감소 ...'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 16,
+   "question": "[◆ p.55] 비타민 C 성인 남녀 하루 권장량은?",
+   "answer": [
+    "100mg",
+    "100"
+   ],
+   "explanation": "정답: 100mg\n\n근거: 강의노트 p.55\n'→ 성인남녀 하루권장량 100mg'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 17,
+   "question": "[p.52] 비타민과 조효소의 짝이 틀린 것은?",
+   "answer": "니아신 – FAD",
+   "choices": [
+    "티아민 – TPP",
+    "리보플라빈 – FMN",
+    "니아신 – FAD",
+    "판토텐산 – Coenzyme A"
+   ],
+   "explanation": "정답: 니아신 – FAD\n\n근거: 강의노트 p.52–54\n'티아민: TPP / 리보플라빈: FAD, FMN / 니아신: NAD, NADP / 판토텐산: Coenzyme A'"
+  }
+ ]
+}

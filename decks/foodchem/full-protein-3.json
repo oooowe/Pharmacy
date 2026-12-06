@@ -1,0 +1,576 @@
+{
+ "deckId": "foodchem-full-protein-3",
+ "subject": "식품화학",
+ "title": "C · 전범위 암기 단백질 3 (p.32–34 복합·유도·식물성)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[p.32] 물, 염류용액, 묽은 산/알칼리에 녹고 묽은 암모니아에 침전되며, 세포핵·DNA에 공존하는 염기성 단백질은?",
+   "answer": [
+    "히스톤",
+    "histone"
+   ],
+   "explanation": "정답: 히스톤\n\n근거: 강의노트 p.32\n'(6) 히스톤 (Histone): 물, 염류용액, 묽은 산/알칼리에 녹음 / 묽은 암모니아에 침전됨 / 염기성 단백질 / 동물의 세포핵, 정자핵, DNA에 공존'"
+  },
+  {
+   "id": 2,
+   "question": "[p.32] 히스톤과 비슷한 염기성 단백질로 어류에서 발견되는 것은?",
+   "answer": [
+    "프로타민",
+    "protamine"
+   ],
+   "explanation": "정답: 프로타민\n\n근거: 강의노트 p.32\n'(7) 프로타민 (Protamine): 히스톤과 비슷, 염기성 단백질, 어류에서 발견'"
+  },
+  {
+   "id": 3,
+   "question": "[p.32] 복합단백질 = 단순단백질 + (　　　)",
+   "answer": [
+    "비단백성 물질",
+    "보결분자단",
+    "prosthetic group",
+    "접합족"
+   ],
+   "explanation": "정답: 비단백성 물질\n\n근거: 강의노트 p.32\n'Conjugated protein: 단순단백질 + 비단백성 물질 (접합족; prosthetic group; 보결분자단)'"
+  },
+  {
+   "id": 4,
+   "question": "[◆ p.32] 단순단백질 + 인산으로 된 인단백질의 예로, 우유에 있는 것은?",
+   "answer": [
+    "카세인",
+    "casein",
+    "카제인"
+   ],
+   "explanation": "정답: 카세인\n\n근거: 강의노트 p.32\n'(1) 인단백질 (Phosphoprotein): 단순단백질 + 인산 / 물에 녹지 않고, 알칼리/암모니아에 녹음, 산에서 침전 / 카세인 (casein, 우유), 비텔린 (난황), 이튜린 (물고기알)'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 5,
+   "question": "[p.32] 인단백질은 (　　)에서 침전된다.",
+   "answer": [
+    "산",
+    "산성"
+   ],
+   "explanation": "정답: 산\n\n근거: 강의노트 p.32\n'물에 녹지 않고, 알칼리/암모니아에 녹음, 산에서 침전'"
+  },
+  {
+   "id": 6,
+   "question": "[p.32] 핵단백질 = 단순단백질(히스톤 or 프로타민) + (　　)",
+   "answer": [
+    "핵산",
+    "nucleic acid"
+   ],
+   "explanation": "정답: 핵산\n\n근거: 강의노트 p.32\n'(2) 핵단백질 (Nucleoprotein): 단순단백질 (히스톤 or 프로타민) + 핵산 (nucleic acid)'"
+  },
+  {
+   "id": 7,
+   "question": "[p.32] 당단백질 = 단순단백질 + (　　)",
+   "answer": [
+    "다당류",
+    "당"
+   ],
+   "explanation": "정답: 다당류\n\n근거: 강의노트 p.32\n'(3) 당단백질 (Glucoprotein, mucoprotein): 단순단백질 + 다당류'"
+  },
+  {
+   "id": 8,
+   "question": "[◆ p.32] 초산으로 침전되며 침, 소화액, 난백, 곡류에 있는 당단백질은?",
+   "answer": [
+    "뮤신",
+    "mucin"
+   ],
+   "explanation": "정답: 뮤신\n\n근거: 강의노트 p.32\n'뮤신 (mucin): 초산으로 침전, 침, 소화액, 난백, 곡류'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 9,
+   "question": "[◆ p.32] 초산으로 침전되지 않으며 난백, 혈청, 연골, 건 등에 있는 당단백질은?",
+   "answer": [
+    "뮤코이드",
+    "mucoid"
+   ],
+   "explanation": "정답: 뮤코이드\n\n근거: 강의노트 p.32\n'뮤코이드 (mucoid): 초산으로 침전되지 않음, 난백, 혈청, 연골, 건 등에 존재'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 10,
+   "question": "[◆ p.32] 뮤신과 뮤코이드를 구별하는 기준은?",
+   "answer": [
+    "초산에 의한 침전",
+    "초산으로침전",
+    "초산",
+    "초산침전여부"
+   ],
+   "explanation": "정답: 초산에 의한 침전\n\n근거: 강의노트 p.32\n'뮤신: 초산으로 침전 / 뮤코이드: 초산으로 침전되지 않음'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 11,
+   "question": "[p.32] 단순단백질 + 지방질(lecithin, cephalin)로 된 복합단백질은?",
+   "answer": [
+    "지단백질",
+    "lipoprotein",
+    "지단백"
+   ],
+   "explanation": "정답: 지단백질\n\n근거: 강의노트 p.32\n'(4) 지단백질 (Lipoprotein): 단순단백질 + 지방질 (lecithin, cephalin; 인지방질)'"
+  },
+  {
+   "id": 12,
+   "question": "[p.32] hemoglobin, myoglobin, cytochrome이 속하는 복합단백질은?",
+   "answer": [
+    "색소단백질",
+    "chromoprotein"
+   ],
+   "explanation": "정답: 색소단백질\n\n근거: 강의노트 p.32\n'(5) 색소단백질 (Chromoprotein): 단순단백질 + 색소 (heme, chlorophyll, carotenoid) / Hemeprotein: hemoglobin, myoglobin, cytochrome, catalase, peroxidase'"
+  },
+  {
+   "id": 13,
+   "question": "[p.32] Fe, Cu, Zn, Co 등 금속을 함유하며 주로 효소인 복합단백질은?",
+   "answer": [
+    "금속단백질",
+    "metalloprotein"
+   ],
+   "explanation": "정답: 금속단백질\n\n근거: 강의노트 p.32\n'(6) 금속단백질 (Metalloprotein): 금속 함유 (Fe, Cu, Zn, Co) / 주로 효소'"
+  },
+  {
+   "id": 14,
+   "question": "[◆ p.33] 단순단백질이나 복합단백질이 물리적, 화학적 요인에 의해 변형된 단백질은?",
+   "answer": [
+    "유도단백질",
+    "derived protein"
+   ],
+   "explanation": "정답: 유도단백질\n\n근거: 강의노트 p.33\n'유도단백질: 단순단백질 or 복합단백질이 물리적, 화학적 요인에 의해 변형된 단백질'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 15,
+   "question": "[◆ p.33] 제1차 유도 단백질(변성 단백질)은 (　　)의 단백질이 변성된 것이다.",
+   "answer": [
+    "천연",
+    "천연의 단백질"
+   ],
+   "explanation": "정답: 천연\n\n근거: 강의노트 p.33\n'(1) 제1차 유도 단백질 (변성 단백질): 천연의 단백질이 변성'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 16,
+   "question": "[★ p.33] 젤라틴(gelatin)은 무엇을 물로 장시간 끓일 때 생성되는가?",
+   "answer": [
+    "콜라겐",
+    "collagen"
+   ],
+   "explanation": "정답: 콜라겐\n\np.35에도: 콜라겐 → 물과 함께 가열하면 젤라틴으로 액화되어 용출됨\n\n근거: 강의노트 p.33\n'젤라틴 (gelatin): 콜라겐을 물로 장시간 끓일 때 생성'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 17,
+   "question": "[★ p.33] 콜라겐을 물로 장시간 끓일 때 생성되는 제1차 유도 단백질은?",
+   "answer": [
+    "젤라틴",
+    "gelatin"
+   ],
+   "explanation": "정답: 젤라틴\n\n근거: 강의노트 p.33\n'젤라틴 (gelatin): 콜라겐을 물로 장시간 끓일 때 생성'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 18,
+   "question": "[p.33] 열, 자외선, 알코올 등에 의해 변성, 응고된 제1차 유도 단백질은?",
+   "answer": [
+    "응고 단백질",
+    "coagulated proteins",
+    "coagulated protein"
+   ],
+   "explanation": "정답: 응고 단백질\n\n근거: 강의노트 p.33\n'응고 단백질 (coagulated proteins): 열, 자외선, 알코올등에 의해 변성, 응고됨'"
+  },
+  {
+   "id": 19,
+   "question": "[p.33] 제2차 유도단백질(분해 단백질)을 가수분해가 덜 된 것부터 순서대로 쓰시오.",
+   "answer": [
+    "프로테오즈 → 펩톤 → 펩티드",
+    "프로테오즈 → 펩톤 → 펩타이드",
+    "프로테오즈,펩톤,펩티드",
+    "프로테오즈,펩톤,펩타이드",
+    "프로테오즈펩톤펩티드",
+    "프로테오즈펩톤펩타이드",
+    "proteose,peptone,peptide"
+   ],
+   "explanation": "정답: 프로테오즈 → 펩톤 → 펩타이드\n\n순서가 중요한 문제라 순서대로 써야 정답.\n\n근거: 강의노트 p.33\n'프로테오즈 (proteose): 부분적으로 가수분해 / 펩톤 (peptone): proteose보다 더 진행 / 펩타이드 (peptide): peptone보다 더 분해'"
+  },
+  {
+   "id": 20,
+   "question": "[◆ p.33] 섬유상 단백질의 예 세 가지는?",
+   "answer": [
+    "콜라겐, 엘라스틴, 케라틴",
+    "콜라겐엘라스틴케라틴",
+    "콜라겐,케라틴,엘라스틴",
+    "콜라겐케라틴엘라스틴",
+    "엘라스틴,콜라겐,케라틴",
+    "엘라스틴콜라겐케라틴",
+    "엘라스틴,케라틴,콜라겐",
+    "엘라스틴케라틴콜라겐",
+    "케라틴,콜라겐,엘라스틴",
+    "케라틴콜라겐엘라스틴",
+    "케라틴,엘라스틴,콜라겐",
+    "케라틴엘라스틴콜라겐",
+    "콜라겐,엘라스틴,keratin",
+    "콜라겐엘라스틴keratin",
+    "콜라겐,keratin,엘라스틴",
+    "콜라겐keratin엘라스틴",
+    "엘라스틴,콜라겐,keratin",
+    "엘라스틴콜라겐keratin",
+    "엘라스틴,keratin,콜라겐",
+    "엘라스틴keratin콜라겐",
+    "keratin,콜라겐,엘라스틴",
+    "keratin콜라겐엘라스틴",
+    "keratin,엘라스틴,콜라겐",
+    "keratin엘라스틴콜라겐",
+    "콜라겐,elastin,케라틴",
+    "콜라겐elastin케라틴",
+    "콜라겐,케라틴,elastin",
+    "콜라겐케라틴elastin",
+    "elastin,콜라겐,케라틴",
+    "elastin콜라겐케라틴",
+    "elastin,케라틴,콜라겐",
+    "elastin케라틴콜라겐",
+    "케라틴,콜라겐,elastin",
+    "케라틴콜라겐elastin",
+    "케라틴,elastin,콜라겐",
+    "케라틴elastin콜라겐",
+    "콜라겐,elastin,keratin",
+    "콜라겐elastinkeratin",
+    "콜라겐,keratin,elastin",
+    "콜라겐keratinelastin",
+    "elastin,콜라겐,keratin",
+    "elastin콜라겐keratin",
+    "elastin,keratin,콜라겐",
+    "elastinkeratin콜라겐",
+    "keratin,콜라겐,elastin",
+    "keratin콜라겐elastin",
+    "keratin,elastin,콜라겐",
+    "keratinelastin콜라겐",
+    "collagen,엘라스틴,케라틴",
+    "collagen엘라스틴케라틴",
+    "collagen,케라틴,엘라스틴",
+    "collagen케라틴엘라스틴",
+    "엘라스틴,collagen,케라틴",
+    "엘라스틴collagen케라틴",
+    "엘라스틴,케라틴,collagen",
+    "엘라스틴케라틴collagen",
+    "케라틴,collagen,엘라스틴",
+    "케라틴collagen엘라스틴",
+    "케라틴,엘라스틴,collagen",
+    "케라틴엘라스틴collagen",
+    "collagen,엘라스틴,keratin",
+    "collagen엘라스틴keratin",
+    "collagen,keratin,엘라스틴",
+    "collagenkeratin엘라스틴",
+    "엘라스틴,collagen,keratin",
+    "엘라스틴collagenkeratin",
+    "엘라스틴,keratin,collagen",
+    "엘라스틴keratincollagen",
+    "keratin,collagen,엘라스틴",
+    "keratincollagen엘라스틴",
+    "keratin,엘라스틴,collagen",
+    "keratin엘라스틴collagen",
+    "collagen,elastin,케라틴",
+    "collagenelastin케라틴",
+    "collagen,케라틴,elastin",
+    "collagen케라틴elastin",
+    "elastin,collagen,케라틴",
+    "elastincollagen케라틴",
+    "elastin,케라틴,collagen",
+    "elastin케라틴collagen",
+    "케라틴,collagen,elastin",
+    "케라틴collagenelastin",
+    "케라틴,elastin,collagen",
+    "케라틴elastincollagen",
+    "collagen,elastin,keratin",
+    "collagenelastinkeratin",
+    "collagen,keratin,elastin",
+    "collagenkeratinelastin",
+    "elastin,collagen,keratin",
+    "elastincollagenkeratin",
+    "elastin,keratin,collagen",
+    "elastinkeratincollagen",
+    "keratin,collagen,elastin",
+    "keratincollagenelastin",
+    "keratin,elastin,collagen",
+    "keratinelastincollagen"
+   ],
+   "explanation": "정답: 콜라겐, 엘라스틴, 케라틴\n\n근거: 강의노트 p.33\n'(1) 섬유상 단백질 (Fibrous protein): 긴 섬유상의 polypeptide 사슬이 disulfide 결합이나 수소결합에 의해 일정한 방향으로 규칙적인 배열 / 콜라겐, 엘라스틴, 케라틴'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 21,
+   "question": "[p.33] 구상 단백질의 예가 아닌 것은?",
+   "answer": "케라틴",
+   "choices": [
+    "인슐린",
+    "헤모글로빈",
+    "케라틴",
+    "알부민"
+   ],
+   "explanation": "정답: 케라틴\n\n근거: 강의노트 p.33\n'(2) 구상 단백질: 인슐린, 헤모글로빈, 알부민, 글로불린 및 효소'"
+  },
+  {
+   "id": 22,
+   "question": "[◆ p.33] 쌀의 글루테린으로, (　　) 함량이 낮은 단백질은? 단백질 이름과 아미노산을 쓰시오.",
+   "answer": [
+    "오리제닌, lysine",
+    "오리제닌lysine",
+    "오리제닌,리신",
+    "오리제닌,라이신",
+    "오리제닌리신",
+    "오리제닌라이신",
+    "oryzenin,lysine",
+    "oryzeninlysine",
+    "oryzenin,리신",
+    "oryzenin,라이신",
+    "oryzenin리신",
+    "oryzenin라이신"
+   ],
+   "explanation": "정답: 오리제닌, lysine\n\n근거: 강의노트 p.33\n'오리제닌 (글루테린): lysine 함량 낮음'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 23,
+   "question": "[p.34] 글루텐 = 글리아딘(　　) + 글루테닌(　　). 괄호에 들어갈 단백질 분류를 순서대로 쓰시오.",
+   "answer": [
+    "프롤라민, 글루테린",
+    "프롤라민글루테린",
+    "prolamin,glutelin"
+   ],
+   "explanation": "정답: 프롤라민, 글루테린\n\n근거: 강의노트 p.34\n'글리아딘 (프롤라민) + 글루테닌 (글루테린) → 글루텐'"
+  },
+  {
+   "id": 24,
+   "question": "[p.34] 글루텐 함량 13% 이상으로 식빵, 마카로니 제조에 쓰는 밀가루는?",
+   "answer": "강력분",
+   "explanation": "정답: 강력분\n\n근거: 강의노트 p.34\n'글루텐 >13%: 강력분 (식빵, 마카로니 제조) / 10~13%: 중력분 (국수) / 박력분 (쿠키와 튀김옷)'"
+  },
+  {
+   "id": 25,
+   "question": "[p.34] 밀 단백질에 적은 필수 아미노산 세 가지는?",
+   "answer": [
+    "리신, 메티오닌, 트립토판",
+    "라이신, 메티오닌, 트립토판",
+    "리신메티오닌트립토판",
+    "라이신메티오닌트립토판",
+    "리신,트립토판,메티오닌",
+    "라이신,트립토판,메티오닌",
+    "리신트립토판메티오닌",
+    "라이신트립토판메티오닌",
+    "메티오닌,리신,트립토판",
+    "메티오닌,라이신,트립토판",
+    "메티오닌리신트립토판",
+    "메티오닌라이신트립토판",
+    "메티오닌,트립토판,리신",
+    "메티오닌,트립토판,라이신",
+    "메티오닌트립토판리신",
+    "메티오닌트립토판라이신",
+    "트립토판,리신,메티오닌",
+    "트립토판,라이신,메티오닌",
+    "트립토판리신메티오닌",
+    "트립토판라이신메티오닌",
+    "트립토판,메티오닌,리신",
+    "트립토판,메티오닌,라이신",
+    "트립토판메티오닌리신",
+    "트립토판메티오닌라이신",
+    "리신,메티오닌,tryptophan",
+    "라이신,메티오닌,tryptophan",
+    "리신메티오닌tryptophan",
+    "라이신메티오닌tryptophan",
+    "리신,tryptophan,메티오닌",
+    "라이신,tryptophan,메티오닌",
+    "리신tryptophan메티오닌",
+    "라이신tryptophan메티오닌",
+    "메티오닌,리신,tryptophan",
+    "메티오닌,라이신,tryptophan",
+    "메티오닌리신tryptophan",
+    "메티오닌라이신tryptophan",
+    "메티오닌,tryptophan,리신",
+    "메티오닌,tryptophan,라이신",
+    "메티오닌tryptophan리신",
+    "메티오닌tryptophan라이신",
+    "tryptophan,리신,메티오닌",
+    "tryptophan,라이신,메티오닌",
+    "tryptophan리신메티오닌",
+    "tryptophan라이신메티오닌",
+    "tryptophan,메티오닌,리신",
+    "tryptophan,메티오닌,라이신",
+    "tryptophan메티오닌리신",
+    "tryptophan메티오닌라이신",
+    "리신,methionine,트립토판",
+    "라이신,methionine,트립토판",
+    "리신methionine트립토판",
+    "라이신methionine트립토판",
+    "리신,트립토판,methionine",
+    "라이신,트립토판,methionine",
+    "리신트립토판methionine",
+    "라이신트립토판methionine",
+    "methionine,리신,트립토판",
+    "methionine,라이신,트립토판",
+    "methionine리신트립토판",
+    "methionine라이신트립토판",
+    "methionine,트립토판,리신",
+    "methionine,트립토판,라이신",
+    "methionine트립토판리신",
+    "methionine트립토판라이신",
+    "트립토판,리신,methionine",
+    "트립토판,라이신,methionine",
+    "트립토판리신methionine",
+    "트립토판라이신methionine",
+    "트립토판,methionine,리신",
+    "트립토판,methionine,라이신",
+    "트립토판methionine리신",
+    "트립토판methionine라이신",
+    "리신,methionine,tryptophan",
+    "라이신,methionine,tryptophan",
+    "리신methioninetryptophan",
+    "라이신methioninetryptophan",
+    "리신,tryptophan,methionine",
+    "라이신,tryptophan,methionine",
+    "리신tryptophanmethionine",
+    "라이신tryptophanmethionine",
+    "methionine,리신,tryptophan",
+    "methionine,라이신,tryptophan",
+    "methionine리신tryptophan",
+    "methionine라이신tryptophan",
+    "methionine,tryptophan,리신",
+    "methionine,tryptophan,라이신",
+    "methioninetryptophan리신",
+    "methioninetryptophan라이신",
+    "tryptophan,리신,methionine",
+    "tryptophan,라이신,methionine",
+    "tryptophan리신methionine",
+    "tryptophan라이신methionine",
+    "tryptophan,methionine,리신",
+    "tryptophan,methionine,라이신",
+    "tryptophanmethionine리신",
+    "tryptophanmethionine라이신",
+    "lysine,메티오닌,트립토판",
+    "lysine메티오닌트립토판",
+    "lysine,트립토판,메티오닌",
+    "lysine트립토판메티오닌",
+    "메티오닌,lysine,트립토판",
+    "메티오닌lysine트립토판",
+    "메티오닌,트립토판,lysine",
+    "메티오닌트립토판lysine",
+    "트립토판,lysine,메티오닌",
+    "트립토판lysine메티오닌",
+    "트립토판,메티오닌,lysine",
+    "트립토판메티오닌lysine",
+    "lysine,메티오닌,tryptophan",
+    "lysine메티오닌tryptophan",
+    "lysine,tryptophan,메티오닌",
+    "lysinetryptophan메티오닌",
+    "메티오닌,lysine,tryptophan",
+    "메티오닌lysinetryptophan",
+    "메티오닌,tryptophan,lysine",
+    "메티오닌tryptophanlysine",
+    "tryptophan,lysine,메티오닌",
+    "tryptophanlysine메티오닌",
+    "tryptophan,메티오닌,lysine",
+    "tryptophan메티오닌lysine",
+    "lysine,methionine,트립토판",
+    "lysinemethionine트립토판",
+    "lysine,트립토판,methionine",
+    "lysine트립토판methionine",
+    "methionine,lysine,트립토판",
+    "methioninelysine트립토판",
+    "methionine,트립토판,lysine",
+    "methionine트립토판lysine",
+    "트립토판,lysine,methionine",
+    "트립토판lysinemethionine",
+    "트립토판,methionine,lysine",
+    "트립토판methioninelysine",
+    "lysine,methionine,tryptophan",
+    "lysinemethioninetryptophan",
+    "lysine,tryptophan,methionine",
+    "lysinetryptophanmethionine",
+    "methionine,lysine,tryptophan",
+    "methioninelysinetryptophan",
+    "methionine,tryptophan,lysine",
+    "methioninetryptophanlysine",
+    "tryptophan,lysine,methionine",
+    "tryptophanlysinemethionine",
+    "tryptophan,methionine,lysine",
+    "tryptophanmethioninelysine"
+   ],
+   "explanation": "정답: 리신, 메티오닌, 트립토판\n\n근거: 강의노트 p.34\n'글루타민 함량 높고, 필수 아미노산인 리신, 메티오닌, 트립토판 함량 적음'"
+  },
+  {
+   "id": 26,
+   "question": "[◆ p.34] 대두 단백질은 초원심분리에 의해 4가지 부분으로 분리된다. 4가지는?",
+   "answer": [
+    "2S, 7S, 11S, 15S",
+    "2S7S11S15S",
+    "2S,7S,15S,11S",
+    "2S7S15S11S",
+    "2S,11S,7S,15S",
+    "2S11S7S15S",
+    "2S,11S,15S,7S",
+    "2S11S15S7S",
+    "2S,15S,7S,11S",
+    "2S15S7S11S",
+    "2S,15S,11S,7S",
+    "2S15S11S7S",
+    "7S,2S,11S,15S",
+    "7S2S11S15S",
+    "7S,2S,15S,11S",
+    "7S2S15S11S",
+    "7S,11S,2S,15S",
+    "7S11S2S15S",
+    "7S,11S,15S,2S",
+    "7S11S15S2S",
+    "7S,15S,2S,11S",
+    "7S15S2S11S",
+    "7S,15S,11S,2S",
+    "7S15S11S2S",
+    "11S,2S,7S,15S",
+    "11S2S7S15S",
+    "11S,2S,15S,7S",
+    "11S2S15S7S",
+    "11S,7S,2S,15S",
+    "11S7S2S15S",
+    "11S,7S,15S,2S",
+    "11S7S15S2S",
+    "11S,15S,2S,7S",
+    "11S15S2S7S",
+    "11S,15S,7S,2S",
+    "11S15S7S2S",
+    "15S,2S,7S,11S",
+    "15S2S7S11S",
+    "15S,2S,11S,7S",
+    "15S2S11S7S",
+    "15S,7S,2S,11S",
+    "15S7S2S11S",
+    "15S,7S,11S,2S",
+    "15S7S11S2S",
+    "15S,11S,2S,7S",
+    "15S11S2S7S",
+    "15S,11S,7S,2S",
+    "15S11S7S2S",
+    "2,7,11,15S",
+    "2,7,11,15"
+   ],
+   "explanation": "정답: 2S, 7S, 11S, 15S\n\n근거: 강의노트 p.34\n'초원심분리에 의해 4가지 부분으로 분리 → 2, 7, 11, 15S → 11S 글로블린 = glycinin'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 27,
+   "question": "[◆ p.34] 대두 단백질 중 11S 글로블린의 이름은?",
+   "answer": [
+    "glycinin",
+    "글리시닌"
+   ],
+   "explanation": "정답: glycinin\n\n근거: 강의노트 p.34\n'→ 11S 글로블린 = glycinin'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 28,
+   "question": "[◆ p.34] 대두 단백질에서 메티오닌, 트립토판을 제외한 필수 아미노산 중 함량이 특히 높은 것은?",
+   "answer": [
+    "리신",
+    "라이신",
+    "lysine"
+   ],
+   "explanation": "정답: 리신\n\n쌀(오리제닌)은 리신이 낮고, 대두는 리신이 높다 — 짝으로 기억.\n\n근거: 강의노트 p.34\n'메티오닌, 트립토판 제외한 필수 아미노산, 리신 함량이 특히 높음'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 29,
+   "question": "[◆ p.34] 대두의 트립신 저해물질(trypsin inhibitor)을 불활성화하는 방법은?",
+   "answer": [
+    "가열처리",
+    "가열"
+   ],
+   "explanation": "정답: 가열처리\n\n근거: 강의노트 p.34\n'대두에 함유된 일부 알부민 단백질은 trypsin의 작용을 억제하는 트립신 저해 물질 → 단백질 소화 흡수를 어렵게 함 → 가열처리에 의해 트립신 저해물질 불활성화'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  }
+ ]
+}

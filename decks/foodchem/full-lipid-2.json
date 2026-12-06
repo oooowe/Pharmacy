@@ -1,0 +1,334 @@
+{
+ "deckId": "foodchem-full-lipid-2",
+ "subject": "식품화학",
+ "title": "C · 전범위 암기 지방질 2 (p.39 명명법·C16/C18·융점 ★)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[◆ p.39] 계통명(IUPAC)을 만드는 규칙: 모체 탄화수소 끝의 'e'를 빼고 (　　)를 붙인다. (hexane → hexanoic acid)",
+   "answer": [
+    "oic",
+    "-oic",
+    "oic acid"
+   ],
+   "explanation": "정답: oic\n\n근거: 강의노트 p.39\n'(1) Remove terminal 'e' from parent and add suffix 'oic' / hexane → hexanoic acid'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 2,
+   "question": "[◆ p.39] hexanoic acid에 이중결합이 1개 있으면 (　　), 2개 있으면 (　　)이다. 순서대로 쓰시오.",
+   "answer": [
+    "hexenoic acid, hexadienoic acid",
+    "hexenoic acidhexadienoic acid",
+    "hexenoic,hexadienoic"
+   ],
+   "explanation": "정답: hexenoic acid, hexadienoic acid\n\n근거: 강의노트 p.39\n'(2) 1 double bond, hexanoic acid → hexenoic acid / (3) 2 double bonds → hexadienoic acid'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 3,
+   "question": "[★ p.39] C16 포화지방산의 관용명과 계통명은? (관용명, 계통명 순)",
+   "answer": [
+    "Palmitic acid, Hexadecanoic acid",
+    "Palmitic acidHexadecanoic acid",
+    "palmitic,hexadecanoic",
+    "palmitichexadecanoic",
+    "팔미트산,hexadecanoic",
+    "팔미트산hexadecanoic"
+   ],
+   "explanation": "정답: Palmitic acid, Hexadecanoic acid\n\n슬라이드: 융점 62.9°C, 일반 동식물 유지\n\n근거: 강의노트 p.39\n'C16, Hexadecanoic acid = Palmitic acid'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 4,
+   "question": "[★ p.39] C18 포화지방산(C18:0)의 관용명과 계통명은? (관용명, 계통명 순)",
+   "answer": [
+    "Stearic acid, Octadecanoic acid",
+    "Stearic acidOctadecanoic acid",
+    "stearic,octadecanoic",
+    "stearicoctadecanoic",
+    "스테아르산,octadecanoic",
+    "스테아르산octadecanoic"
+   ],
+   "explanation": "정답: Stearic acid, Octadecanoic acid\n\n슬라이드: 융점 69.6°C\n\n근거: 강의노트 p.39\n'C18, Octadecanoic acid = Stearic acid / C18:0 계통명: Octadecane → Octadecanoic acid'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 5,
+   "question": "[★ p.39] Palmitic acid의 탄소 수:이중결합 수 표기는?",
+   "answer": [
+    "C16:0",
+    "16:0",
+    "C16"
+   ],
+   "explanation": "정답: C16:0\n\n근거: 강의노트 p.39\n'C16, Hexadecanoic acid = Palmitic acid'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 6,
+   "question": "[★ p.39] Hexadecanoic acid의 관용명은?",
+   "answer": [
+    "Palmitic acid",
+    "palmitic",
+    "팔미트산",
+    "팔미틱산"
+   ],
+   "explanation": "정답: Palmitic acid\n\n근거: 강의노트 p.39\n'C16, Hexadecanoic acid = Palmitic acid'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 7,
+   "question": "[★ p.39] Octadecanoic acid의 관용명은?",
+   "answer": [
+    "Stearic acid",
+    "stearic",
+    "스테아르산",
+    "스테아린산"
+   ],
+   "explanation": "정답: Stearic acid\n\n근거: 강의노트 p.39\n'C18, Octadecanoic acid = Stearic acid'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 8,
+   "question": "[★ p.39] C18:1 지방산(9번 탄소에 이중결합)의 관용명과 계통명은? (관용명, 계통명 순)",
+   "answer": [
+    "Oleic acid, 9-octadecenoic acid",
+    "Oleic acid9-octadecenoic acid",
+    "oleic,9-octadecenoic",
+    "oleic9-octadecenoic",
+    "올레산,9-octadecenoic",
+    "올레산9-octadecenoic"
+   ],
+   "explanation": "정답: Oleic acid, 9-octadecenoic acid\n\n근거: 수업 슬라이드 '불포화지방산 (Unsaturated FA)' 표\n'C18:1 | Oleic | 9-octadecenoic | 융점 16.3°C | 일반 동,식물유지'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 9,
+   "question": "[★ p.39] 9-octadecenoic acid의 관용명은?",
+   "answer": [
+    "Oleic acid",
+    "oleic",
+    "올레산",
+    "올레인산"
+   ],
+   "explanation": "정답: Oleic acid\n\n근거: 수업 슬라이드 '불포화지방산 (Unsaturated FA)' 표\n'C18:1 | Oleic | 9-octadecenoic'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 10,
+   "question": "[★ p.39] C18:2 지방산의 관용명과 계통명은? (관용명, 계통명 순)",
+   "answer": [
+    "Linoleic acid, 9,12-octadecadienoic acid",
+    "Linoleic acid9,12-octadecadienoic acid",
+    "linoleic,9,12-octadecadienoic",
+    "linoleic9,12-octadecadienoic",
+    "리놀레산,9,12-octadecadienoic",
+    "리놀레산9,12-octadecadienoic"
+   ],
+   "explanation": "정답: Linoleic acid, 9,12-octadecadienoic acid\n\n근거: 강의노트 p.39\n'이중결합 9, 12번째 C에 있음 / 계통명: 9,12-octadecadienoic acid / 관용명: Linoleic acid'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 11,
+   "question": "[★ p.39] 9,12-octadecadienoic acid의 관용명은?",
+   "answer": [
+    "Linoleic acid",
+    "linoleic",
+    "리놀레산"
+   ],
+   "explanation": "정답: Linoleic acid\n\n근거: 강의노트 p.39\n'계통명: 9,12-octadecadienoic acid / 관용명: Linoleic acid'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 12,
+   "question": "[★ p.39] C18:3 지방산의 관용명과 계통명은? (관용명, 계통명 순)",
+   "answer": [
+    "Linolenic acid, 9,12,15-octadecatrienoic acid",
+    "Linolenic acid9,12,15-octadecatrienoic acid",
+    "linolenic,9,12,15-octadecatrienoic",
+    "linolenic9,12,15-octadecatrienoic",
+    "리놀렌산,9,12,15-octadecatrienoic",
+    "리놀렌산9,12,15-octadecatrienoic",
+    "리노렌산,9,12,15-octadecatrienoic",
+    "리노렌산9,12,15-octadecatrienoic"
+   ],
+   "explanation": "정답: Linolenic acid, 9,12,15-octadecatrienoic acid\n\n근거: 수업 슬라이드 '불포화지방산 (Unsaturated FA)' 표\n'C18:3 | Linolenic | 9,12,15-octadecatrienoic | 융점 -11.0°C'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 13,
+   "question": "[★ p.39] 9,12,15-octadecatrienoic acid의 탄소 수:이중결합 수 표기는?",
+   "answer": [
+    "C18:3",
+    "18:3"
+   ],
+   "explanation": "정답: C18:3\n\n근거: 수업 슬라이드 '불포화지방산 (Unsaturated FA)' 표\n'C18:3 | Linolenic | 9,12,15-octadecatrienoic'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 14,
+   "question": "[★ p.39] Linoleic acid의 표기는?",
+   "answer": "C18:2",
+   "choices": [
+    "C18:0",
+    "C18:1",
+    "C18:2",
+    "C18:3"
+   ],
+   "explanation": "정답: C18:2\n\n근거: 강의노트 p.39\n'리놀레산 (linoleic acid, C18:2, n-6)'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 15,
+   "question": "[★ p.39] Oleic acid의 표기는?",
+   "answer": "C18:1",
+   "choices": [
+    "C16:0",
+    "C18:0",
+    "C18:1",
+    "C18:3"
+   ],
+   "explanation": "정답: C18:1\n\n근거: 수업 슬라이드 '불포화지방산 (Unsaturated FA)' 표\n'C18:1 | Oleic | 9-octadecenoic'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 16,
+   "question": "[★ p.39] 계통명에서 이중결합 수를 나타내는 말: 1개 -en-, 2개 (　　), 3개 (　　). 순서대로 쓰시오.",
+   "answer": [
+    "dien, trien",
+    "dientrien",
+    "dienoic,trienoic",
+    "-dien-,-trien-"
+   ],
+   "explanation": "정답: dien, trien\n\n근거: 수업 슬라이드 '불포화지방산 (Unsaturated FA)' 표\n'9-octadecenoic (1개) / 9,12-octadecadienoic (2개) / 9,12,15-octadecatrienoic (3개)'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 17,
+   "question": "[★ p.42] [융점] 포화지방산은 탄소 수가 많을수록 융점이 (　　)진다.",
+   "answer": [
+    "높아",
+    "높아진다",
+    "높다",
+    "증가"
+   ],
+   "explanation": "정답: 높아\n\n노트 p.42 '(2) 융점' 그림 문제와 연결된다.\n\n근거: 수업 슬라이드 '포화지방산 (Saturated FA)' 표\n'C4 Butyric -7.9 / C8 Caprylic 16.3 / C12 Lauric 43.9 / C16 Palmitic 62.9 / C18 Stearic 69.6 / C30 Melissic 93.6 (°C)'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 18,
+   "question": "[★ p.42] [융점] 같은 C18이면 이중결합이 많을수록 융점이 (　　)진다.",
+   "answer": [
+    "낮아",
+    "낮아진다",
+    "낮다",
+    "감소"
+   ],
+   "explanation": "정답: 낮아\n\n근거: 수업 슬라이드 '포화지방산 (Saturated FA)' 표 / 수업 슬라이드 '불포화지방산 (Unsaturated FA)' 표\n'C18:0 Stearic 69.6 > C18:1 Oleic 16.3 > C18:2 Linoleic -5.0 > C18:3 Linolenic -11.0 (°C)'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 19,
+   "question": "[★ p.42] [융점] 융점이 가장 높은 것은?",
+   "answer": "Stearic acid (C18:0)",
+   "choices": [
+    "Stearic acid (C18:0)",
+    "Oleic acid (C18:1)",
+    "Linoleic acid (C18:2)",
+    "Linolenic acid (C18:3)"
+   ],
+   "explanation": "정답: Stearic acid (C18:0)\n\n근거: 수업 슬라이드 '포화지방산 (Saturated FA)' 표 / 수업 슬라이드 '불포화지방산 (Unsaturated FA)' 표\n'C18:0 Stearic 69.6 > C18:1 Oleic 16.3 > C18:2 Linoleic -5.0 > C18:3 Linolenic -11.0 (°C)'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 20,
+   "question": "[★ p.42] [융점] C18 지방산 네 가지(0~3)를 융점이 높은 것부터 관용명으로 쓰시오.",
+   "answer": [
+    "Stearic, Oleic, Linoleic, Linolenic",
+    "StearicOleicLinoleicLinolenic",
+    "stearicacid,oleicacid,linoleicacid,linolenicacid",
+    "스테아르산,올레산,리놀레산,리놀렌산"
+   ],
+   "explanation": "정답: Stearic, Oleic, Linoleic, Linolenic\n\n근거: 수업 슬라이드 '포화지방산 (Saturated FA)' 표 / 수업 슬라이드 '불포화지방산 (Unsaturated FA)' 표\n'C18:0 Stearic 69.6 > C18:1 Oleic 16.3 > C18:2 Linoleic -5.0 > C18:3 Linolenic -11.0 (°C)'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 21,
+   "question": "[★ p.42] [융점] Palmitic acid(C16:0)와 Stearic acid(C18:0) 중 융점이 높은 것은?",
+   "answer": "Stearic acid",
+   "choices": [
+    "Palmitic acid",
+    "Stearic acid"
+   ],
+   "explanation": "정답: Stearic acid\n\n근거: 수업 슬라이드 '포화지방산 (Saturated FA)' 표\n'C16 Palmitic 62.9 / C18 Stearic 69.6 (°C)'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 22,
+   "question": "[◆ p.39] 지방산 표기법 '탄소 수:이중결합 수'로 EPA와 DHA를 쓰시오. (EPA, DHA 순)",
+   "answer": [
+    "20:5, 22:6",
+    "20:522:6",
+    "C20:5,C22:6"
+   ],
+   "explanation": "정답: 20:5, 22:6\n\n근거: 강의노트 p.39\n'EPA (Eicosapentaenoic acid) 20:5 (n-3) / DHA (Docosahexaenoic acid) 22:6 (n-3)'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 23,
+   "question": "[p.39] EPA와 DHA의 정식 이름은? (EPA, DHA 순)",
+   "answer": [
+    "Eicosapentaenoic acid, Docosahexaenoic acid",
+    "Eicosapentaenoic acidDocosahexaenoic acid",
+    "eicosapentaenoic,docosahexaenoic"
+   ],
+   "explanation": "정답: Eicosapentaenoic acid, Docosahexaenoic acid\n\n한국어: 에이코사펜타엔산, 도코사헥사엔산\n\n근거: 강의노트 p.39\n'EPA (Eicosapentaenoic acid) / DHA (Docosahexaenoic acid)'"
+  },
+  {
+   "id": 24,
+   "question": "[p.39] 이중결합 위치를 세는 두 방식은? (카르복실기 쪽부터 / 메틸기 끝부터)",
+   "answer": [
+    "델타, 오메가",
+    "델타오메가",
+    "delta,omega",
+    "deltaomega",
+    "Δ,ω",
+    "Δω"
+   ],
+   "explanation": "정답: 델타, 오메가\n\n근거: 강의노트 p.39\n'델타 (delta, Δ)방식 vs. 오메가 (omega, ω)방식 / Series methyl (CH3) terminal'"
+  },
+  {
+   "id": 25,
+   "question": "[p.39] 체내에서 생합성되지 않거나 충분히 합성되지 않는 필수 지방산 세 가지는?",
+   "answer": [
+    "리놀레산, 리노렌산, 아라키돈산",
+    "리놀레산리노렌산아라키돈산",
+    "리놀레산,아라키돈산,리노렌산",
+    "리놀레산아라키돈산리노렌산",
+    "리노렌산,리놀레산,아라키돈산",
+    "리노렌산리놀레산아라키돈산",
+    "리노렌산,아라키돈산,리놀레산",
+    "리노렌산아라키돈산리놀레산",
+    "아라키돈산,리놀레산,리노렌산",
+    "아라키돈산리놀레산리노렌산",
+    "아라키돈산,리노렌산,리놀레산",
+    "아라키돈산리노렌산리놀레산",
+    "linoleic acid,linolenic acid,arachidonic acid",
+    "linoleic acidlinolenic acidarachidonic acid",
+    "linoleic acid,arachidonic acid,linolenic acid",
+    "linoleic acidarachidonic acidlinolenic acid",
+    "linolenic acid,linoleic acid,arachidonic acid",
+    "linolenic acidlinoleic acidarachidonic acid",
+    "linolenic acid,arachidonic acid,linoleic acid",
+    "linolenic acidarachidonic acidlinoleic acid",
+    "arachidonic acid,linoleic acid,linolenic acid",
+    "arachidonic acidlinoleic acidlinolenic acid",
+    "arachidonic acid,linolenic acid,linoleic acid",
+    "arachidonic acidlinolenic acidlinoleic acid",
+    "linoleic acid,리놀렌산,arachidonic acid",
+    "linoleic acid리놀렌산arachidonic acid",
+    "linoleic acid,arachidonic acid,리놀렌산",
+    "linoleic acidarachidonic acid리놀렌산",
+    "리놀렌산,linoleic acid,arachidonic acid",
+    "리놀렌산linoleic acidarachidonic acid",
+    "리놀렌산,arachidonic acid,linoleic acid",
+    "리놀렌산arachidonic acidlinoleic acid",
+    "arachidonic acid,linoleic acid,리놀렌산",
+    "arachidonic acidlinoleic acid리놀렌산",
+    "arachidonic acid,리놀렌산,linoleic acid",
+    "arachidonic acid리놀렌산linoleic acid"
+   ],
+   "explanation": "정답: 리놀레산, 리노렌산, 아라키돈산\n\n근거: 강의노트 p.39\n'필수 지방산: 리놀레산 (C18:2, n-6), 리노렌산 (C18:3, n-3), 아라키돈산 (C20:4, n-6)'"
+  },
+  {
+   "id": 26,
+   "question": "[p.39] 필수 지방산 중 n-3(ω-3)인 것은?",
+   "answer": "리노렌산 (C18:3)",
+   "choices": [
+    "리놀레산 (C18:2)",
+    "리노렌산 (C18:3)",
+    "아라키돈산 (C20:4)",
+    "올레산 (C18:1)"
+   ],
+   "explanation": "정답: 리노렌산 (C18:3)\n\n근거: 강의노트 p.39\n'리놀레산 (C18:2, n-6) / 리노렌산 (C18:3, n-3) / 아라키돈산 (C20:4, n-6)'"
+  }
+ ]
+}

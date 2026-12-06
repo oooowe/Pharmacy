@@ -1,0 +1,290 @@
+{
+ "deckId": "foodchem-full-color",
+ "subject": "식품화학",
+ "title": "C · 전범위 암기 식품의 색 (p.65–67)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[p.65] 식품색소를 화학적 구조에 따라 나눈 세 가지 유도체는?",
+   "answer": [
+    "tetrapyrrole, isoprenoid, benzopyran",
+    "tetrapyrroleisoprenoidbenzopyran",
+    "tetrapyrrole,benzopyran,isoprenoid",
+    "tetrapyrrolebenzopyranisoprenoid",
+    "isoprenoid,tetrapyrrole,benzopyran",
+    "isoprenoidtetrapyrrolebenzopyran",
+    "isoprenoid,benzopyran,tetrapyrrole",
+    "isoprenoidbenzopyrantetrapyrrole",
+    "benzopyran,tetrapyrrole,isoprenoid",
+    "benzopyrantetrapyrroleisoprenoid",
+    "benzopyran,isoprenoid,tetrapyrrole",
+    "benzopyranisoprenoidtetrapyrrole"
+   ],
+   "explanation": "정답: tetrapyrrole, isoprenoid, benzopyran\n\n근거: 강의노트 p.65\n'화학적 구조에 따라: tetrapyrrole 유도체 / isoprenoid 유도체 / benzopyran 유도체'"
+  },
+  {
+   "id": 2,
+   "question": "[◆ p.65] 다음 색소와 화학적 구조(유도체)의 짝으로 옳은 것은?",
+   "answer": "Chlorophyll – tetrapyrrole 유도체",
+   "choices": [
+    "Chlorophyll – tetrapyrrole 유도체",
+    "Carotenoid – benzopyran 유도체",
+    "Flavonoid – isoprenoid 유도체",
+    "Heme – isoprenoid 유도체"
+   ],
+   "explanation": "정답: Chlorophyll – tetrapyrrole 유도체\n\n괄호 속 예시는 각 색소 단원 내용으로 채운 것.\n\n근거: 강의노트 p.65\n'화학적 구조에 따라: tetrapyrrole 유도체 (chlorophyll, heme) / isoprenoid 유도체 (carotenoid) / benzopyran 유도체 (flavonoid)'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 3,
+   "question": "[p.65] Chlorophyll은 (지용성 / 수용성) 색소이다.",
+   "answer": "지용성",
+   "choices": [
+    "지용성",
+    "수용성"
+   ],
+   "explanation": "정답: 지용성\n\n근거: 강의노트 p.65\n'Chlorophyll (엽록소): 식물의 광합성 작용 / 지용성 색소'"
+  },
+  {
+   "id": 4,
+   "question": "[p.65] Chlorophyll a와 b의 색과 비율은?",
+   "answer": [
+    "청록색:황록색=3:1",
+    "3:1"
+   ],
+   "explanation": "정답: 청록색:황록색=3:1\n\n근거: 강의노트 p.65\n'Chlorophyll a (청록색) : Chlorophyll b (황록색) = 3:1'"
+  },
+  {
+   "id": 5,
+   "question": "[◆ p.65] Chlorophyll + 알칼리 → phytyl ester 결합 가수분해 → 무엇 + phytol? (색도 쓰시오)",
+   "answer": [
+    "클로로필리드, 선명한 녹색",
+    "클로로필리드선명한 녹색",
+    "선명한 녹색,클로로필리드",
+    "선명한 녹색클로로필리드",
+    "클로로필리드",
+    "chlorophyllide"
+   ],
+   "explanation": "정답: 클로로필리드, 선명한 녹색\n\n근거: 강의노트 p.65\n'Chlorophyll + 알칼리 → phytyl ester 결합이 가수분해 → 클로로필리드 (선명한 녹색) + phytol'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 6,
+   "question": "[◆ p.65] 알칼리로 methyl ester 결합까지 가수분해되어 생기는 선명한 녹색 물질은?",
+   "answer": [
+    "클로로필린",
+    "chlorophylline",
+    "chlorophyllin"
+   ],
+   "explanation": "정답: 클로로필린\n\n근거: 강의노트 p.65\n'→ 알칼리, methyl ester 결합이 가수분해 → 클로로필린 (chlorophylline, 선명한 녹색)'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 7,
+   "question": "[◆ p.65] 클로로필이 알칼리와 반응할 때의 색은? (녹색 / 갈색)",
+   "answer": "녹색 (선명한 녹색)",
+   "choices": [
+    "녹색 (선명한 녹색)",
+    "갈색"
+   ],
+   "explanation": "정답: 녹색 (선명한 녹색)\n\n근거: 강의노트 p.65\n'알칼리: 클로로필리드, 클로로필린 → 선명한 녹색 / 알칼리 농도가 높을 때 → 클로로필 염 (청녹색) / 가열(산): 클로로필 → 페오피틴 (갈색)'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 8,
+   "question": "[◆ p.65] 클로로필을 가열하면 Mg이 빠져 생기는 갈색 물질은?",
+   "answer": [
+    "페오피틴",
+    "pheophytin"
+   ],
+   "explanation": "정답: 페오피틴\n\n근거: 강의노트 p.65\n'가열: 클로로필 → 페오피틴 (갈색) / 60~80°C 촉진'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 9,
+   "question": "[◆ p.65] 클로로필의 알칼리 반응과 산(가열) 반응의 색을 바르게 짝지은 것은?",
+   "answer": "알칼리 – 녹색 / 산(가열) – 갈색",
+   "choices": [
+    "알칼리 – 녹색 / 산(가열) – 갈색",
+    "알칼리 – 갈색 / 산(가열) – 녹색",
+    "둘 다 녹색",
+    "둘 다 갈색"
+   ],
+   "explanation": "정답: 알칼리 – 녹색 / 산(가열) – 갈색\n\n근거: 강의노트 p.65\n'알칼리 → 클로로필리드·클로로필린 (선명한 녹색) / 가열 → 페오피틴 (갈색)'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 10,
+   "question": "[◆ p.65] 클로로필리드에서 Mg이 빠진 갈색 물질은? (산과의 반응)",
+   "answer": [
+    "페오포비드",
+    "pheophorbide"
+   ],
+   "explanation": "정답: 페오포비드\n\n⚠ 노트 글자에는 '페오피틴'만 있고 '페오포비드'는 그림 속 내용 — 수업 필기(빨간 밑줄) 기준으로 넣음.\n\n근거: 강의노트 p.65\n'산과의 반응: 클로로필 → 페오피틴 / 클로로필리드 → 페오포비드'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 11,
+   "question": "[p.65] 녹색 채소를 선명한 색으로 유지하는 데치기(Blanching) 조건은?",
+   "answer": [
+    "100°C 짧은 시간",
+    "100도짧은시간",
+    "100°C에서 짧게"
+   ],
+   "explanation": "정답: 100°C 짧은 시간\n\n근거: 강의노트 p.65\n'Blanching (데치기) / 60~80°C 촉진 / 100°C 짧은 시간 데치기 → 선명한 색 유지'"
+  },
+  {
+   "id": 12,
+   "question": "[p.65] 클로로필의 Mg²⁺를 치환해 선명한 녹색을 내는 금속은?",
+   "answer": [
+    "Cu",
+    "구리"
+   ],
+   "explanation": "정답: Cu\n\n근거: 강의노트 p.65\n'Cu, Fe, Zn → Mg2+와 치환, 안정 / Cu-Chlorophyll: 선명한 녹색 / Fe-Chlorophyll, Zn-Chlorophyll: 선명한 갈색'"
+  },
+  {
+   "id": 13,
+   "question": "[◆ p.66] Carotenoid는 몇 개의 isoprene 단위로 된 Tetraterpene 구조인가?",
+   "answer": [
+    "8",
+    "8개"
+   ],
+   "explanation": "정답: 8\n\n근거: 강의노트 p.66\n'Tetraterpene 구조: 8개의 isoprene 단위가 결합'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 14,
+   "question": "[◆ p.66] Carotenoid 색깔의 원인은?",
+   "answer": [
+    "conjugated double bonds",
+    "공액이중결합"
+   ],
+   "explanation": "정답: conjugated double bonds\n\n근거: 강의노트 p.66\n'색깔의 원인: conjugated double bonds / 황색: 최소 7개 이상의 이중결합 필요 / 적색: 이중결합 수 많을수록'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 15,
+   "question": "[◆ p.66] Carotenoid는 (　　)에 매우 약하다.",
+   "answer": "산화",
+   "explanation": "정답: 산화\n\n근거: 강의노트 p.66\n'산화에 매우 약함'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 16,
+   "question": "[p.66] 탄화수소로만 이루어진 carotenoid와 산소를 함유한 carotenoid를 순서대로 쓰시오.",
+   "answer": [
+    "Carotenes, Xanthophylls",
+    "CarotenesXanthophylls",
+    "Carotenes,잔토필",
+    "Carotenes잔토필",
+    "카로텐,Xanthophylls",
+    "카로텐Xanthophylls",
+    "카로텐,잔토필",
+    "카로텐잔토필",
+    "carotene,xanthophyll"
+   ],
+   "explanation": "정답: Carotenes, Xanthophylls\n\n근거: 강의노트 p.66\n'Carotenes: 탄화수소로만 이루어짐 / Xanthophylls: 산소 함유하는 carotene의 유도체'"
+  },
+  {
+   "id": 17,
+   "question": "[◆ p.66] Anthoxanthin을 가열 조리하면 배당체가 가수분해되어 식품의 색은 어떻게 되는가?",
+   "answer": [
+    "짙어진다",
+    "짙어짐",
+    "진해진다"
+   ],
+   "explanation": "정답: 짙어진다\n\n근거: 강의노트 p.66\n'Anthoxanthin 배당체: 산에 안정, 알칼리에 불안정 / 가열 조리시 배당체 가수분해 → 식품의 색이 짙어짐'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 18,
+   "question": "[◆ p.66] Anthoxanthin 배당체는 (산 / 알칼리)에 안정하다.",
+   "answer": "산",
+   "choices": [
+    "산",
+    "알칼리"
+   ],
+   "explanation": "정답: 산\n\n근거: 강의노트 p.66\n'Anthoxanthin 배당체: 산에 안정, 알칼리에 불안정'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 19,
+   "question": "[◆ p.66] Anthocyanin의 pH에 따른 색을 산성, 중성, 알칼리성 순으로 쓰시오.",
+   "answer": [
+    "적색, 자색, 청색",
+    "적색자색청색",
+    "빨강,보라,파랑",
+    "적색,자색,청녹색"
+   ],
+   "explanation": "정답: 적색, 자색, 청색\n\n근거: 강의노트 p.66\n'Anthocyanins: 적색, 자색 또는 청색의 수용성 색소 / 산성: 적색, 중성: 자색, 알칼리성: 청색 또는 청녹색'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 20,
+   "question": "[◆ p.66] Anthocyanin을 알칼리성으로 하면 무슨 색이 되는가?",
+   "answer": "청색 또는 청녹색",
+   "choices": [
+    "적색",
+    "자색",
+    "청색 또는 청녹색",
+    "황색"
+   ],
+   "explanation": "정답: 청색 또는 청녹색\n\n근거: 강의노트 p.66\n'산성: 적색, 중성: 자색, 알칼리성: 청색 또는 청녹색'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 21,
+   "question": "[◆ p.66] 차 등에 널리 분포하며 수렴성 떫은맛과 쓴맛을 내는 색소는?",
+   "answer": [
+    "탄닌",
+    "tannin",
+    "타닌"
+   ],
+   "explanation": "정답: 탄닌\n\n근거: 강의노트 p.66\n'Tannin: 식물의 줄기, 잎, 뿌리, 차 등에 널리 분포 / 수렴성 떫은 맛과 쓴맛을 형성하는 원인 물질'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 22,
+   "question": "[◆ p.66] 탄닌의 분류에 속하는 대표 물질(차에 많음)은?",
+   "answer": [
+    "Catechin",
+    "카테킨"
+   ],
+   "explanation": "정답: Catechin\n\n⚠ 노트 '분류' 아래는 그림이라 글자로는 안 보인다. 수업 필기(빨간 밑줄 'Catechin') 기준.\n\n근거: 강의노트 p.66\n'Tannin: ... 차 등에 널리 분포 / 분류'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 23,
+   "question": "[◆ p.67] 탄닌이 반응하여 복합체를 형성하는 금속이온은?",
+   "answer": [
+    "철",
+    "Fe"
+   ],
+   "explanation": "정답: 철\n\n근거: 강의노트 p.67\n'탄닌의 산화: Polyphenoloxidase에 의해 쉽게 산화됨 / 갈변 현상 / 철 등의 금속이온과 반응하여 복합체 형성'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 24,
+   "question": "[p.67] Fe을 함유한 porphyrin ring 유도체인 heme을 가지고 산소를 저장하는 근육 색소 단백질은?",
+   "answer": [
+    "Myoglobin",
+    "미오글로빈",
+    "마이오글로빈"
+   ],
+   "explanation": "정답: Myoglobin\n\n근거: 강의노트 p.67\n'Myoglobin: Fe을 함유하고 있는 porphyrin ring 유도체인 heme을 가진 색소 단백질 / hemoglobin에 의해 운반된 산소를 저장'"
+  },
+  {
+   "id": 25,
+   "question": "[p.67] Hemoglobin의 구성은?",
+   "answer": [
+    "4 분자 heme + 1 분자 globin",
+    "4 분자 heme,1 분자 globin",
+    "4 분자 heme1 분자 globin",
+    "4heme+1globin",
+    "헴4분자,글로빈1분자"
+   ],
+   "explanation": "정답: 4 분자 heme + 1 분자 globin\n\n근거: 강의노트 p.67\n'Hemoglobin: 4 분자 heme + 1 분자 globin'"
+  },
+  {
+   "id": 26,
+   "question": "[p.67] 갑각류의 astaxanthin을 가열하면 생기는 홍색 물질은?",
+   "answer": [
+    "astacin",
+    "아스타신"
+   ],
+   "explanation": "정답: astacin\n\n근거: 강의노트 p.67\n'astaxanthin (적색) (단백질과 결합: 청녹색) → 가열 → astacin (홍색)'"
+  },
+  {
+   "id": 27,
+   "question": "[p.67] 오징어, 문어 먹물의 색소는?",
+   "answer": [
+    "melanin",
+    "멜라닌"
+   ],
+   "explanation": "정답: melanin\n\n근거: 강의노트 p.67\n'기타: 미황색 형광: 리보플라빈 / 생선 표면의 은빛: guanine / 오징어, 문어의 먹물: melanin'"
+  }
+ ]
+}

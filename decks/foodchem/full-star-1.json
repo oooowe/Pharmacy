@@ -1,0 +1,428 @@
+{
+ "deckId": "foodchem-full-star-1",
+ "subject": "식품화학",
+ "title": "C★ · 별표 모아보기 1 (p.29–39 단백질·지방산)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[★ p.29] 용액 중의 단백질은 등전점보다 산성 쪽에서는 (　)로, 알칼리성 쪽에서는 (　)로 하전된다. 순서대로 쓰시오.",
+   "answer": [
+    "양, 음",
+    "양음",
+    "+,-",
+    "+-",
+    "양(+),음(-)",
+    "양(+)음(-)",
+    "양전하,음전하",
+    "양전하음전하"
+   ],
+   "explanation": "정답: 양, 음\n\n근거: 강의노트 p.29\n'용액 중의 단백질은 등전점보다 산성 쪽에서는 양(+)으로, 알칼리성에서는 음(-)으로 하전됨'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 2,
+   "question": "[★ p.29] 등전점보다 산성 쪽의 단백질(양전하)은 전기영동에서 어느 극으로 이동하는가?",
+   "answer": "음극",
+   "choices": [
+    "음극",
+    "양극",
+    "이동하지 않음",
+    "경우에 따라 다름"
+   ],
+   "explanation": "정답: 음극\n\n근거: 강의노트 p.29\n'→ 각각 음극과 양극으로 이동, 등전점에서는 이동x'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 3,
+   "question": "[★ p.29] 등전점에 있는 단백질에 전류를 흘리면 어떻게 되는가?",
+   "answer": "움직이지 않음",
+   "choices": [
+    "+쪽으로 이동",
+    "-쪽으로 이동",
+    "움직이지 않음",
+    "경우에 따라 다름"
+   ],
+   "explanation": "정답: 움직이지 않음\n\n중간고사 59번과 같은 문제.\n\n근거: 강의노트 p.29\n'→ 각각 음극과 양극으로 이동, 등전점에서는 이동x'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 4,
+   "question": "[★ p.29] 단백질의 이동현상을 이용해 등전점 측정, 단백질 분리, 정제, 순도 검정에 이용하는 분석 기술은?",
+   "answer": [
+    "전기영동",
+    "electrophoresis",
+    "전기영동(electrophoresis)"
+   ],
+   "explanation": "정답: 전기영동\n\n중간고사 61번에 그대로 나왔다.\n\n근거: 강의노트 p.29\n'→ 단백질의 이동현상 → 전기영동 (electrophoresis) / 단백질의 등전점 측정, 단백질 분리, 정제, 순도 검정에 이용'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 5,
+   "question": "[★ p.29] 전기영동에서 이동 정도에 관계하는 요인 네 가지는?",
+   "answer": [
+    "전하의 대소, 분자의 크기, 모양, 수화",
+    "전하의 대소분자의 크기모양수화",
+    "전하의 대소,분자의 크기,수화,모양",
+    "전하의 대소분자의 크기수화모양",
+    "전하의 대소,모양,분자의 크기,수화",
+    "전하의 대소모양분자의 크기수화",
+    "전하의 대소,모양,수화,분자의 크기",
+    "전하의 대소모양수화분자의 크기",
+    "전하의 대소,수화,분자의 크기,모양",
+    "전하의 대소수화분자의 크기모양",
+    "전하의 대소,수화,모양,분자의 크기",
+    "전하의 대소수화모양분자의 크기",
+    "분자의 크기,전하의 대소,모양,수화",
+    "분자의 크기전하의 대소모양수화",
+    "분자의 크기,전하의 대소,수화,모양",
+    "분자의 크기전하의 대소수화모양",
+    "분자의 크기,모양,전하의 대소,수화",
+    "분자의 크기모양전하의 대소수화",
+    "분자의 크기,모양,수화,전하의 대소",
+    "분자의 크기모양수화전하의 대소",
+    "분자의 크기,수화,전하의 대소,모양",
+    "분자의 크기수화전하의 대소모양",
+    "분자의 크기,수화,모양,전하의 대소",
+    "분자의 크기수화모양전하의 대소",
+    "모양,전하의 대소,분자의 크기,수화",
+    "모양전하의 대소분자의 크기수화",
+    "모양,전하의 대소,수화,분자의 크기",
+    "모양전하의 대소수화분자의 크기",
+    "모양,분자의 크기,전하의 대소,수화",
+    "모양분자의 크기전하의 대소수화",
+    "모양,분자의 크기,수화,전하의 대소",
+    "모양분자의 크기수화전하의 대소",
+    "모양,수화,전하의 대소,분자의 크기",
+    "모양수화전하의 대소분자의 크기",
+    "모양,수화,분자의 크기,전하의 대소",
+    "모양수화분자의 크기전하의 대소",
+    "수화,전하의 대소,분자의 크기,모양",
+    "수화전하의 대소분자의 크기모양",
+    "수화,전하의 대소,모양,분자의 크기",
+    "수화전하의 대소모양분자의 크기",
+    "수화,분자의 크기,전하의 대소,모양",
+    "수화분자의 크기전하의 대소모양",
+    "수화,분자의 크기,모양,전하의 대소",
+    "수화분자의 크기모양전하의 대소",
+    "수화,모양,전하의 대소,분자의 크기",
+    "수화모양전하의 대소분자의 크기",
+    "수화,모양,분자의 크기,전하의 대소",
+    "수화모양분자의 크기전하의 대소",
+    "전하,크기,모양,수화",
+    "전하크기모양수화",
+    "전하,크기,수화,모양",
+    "전하크기수화모양",
+    "전하,모양,크기,수화",
+    "전하모양크기수화",
+    "전하,모양,수화,크기",
+    "전하모양수화크기",
+    "전하,수화,크기,모양",
+    "전하수화크기모양",
+    "전하,수화,모양,크기",
+    "전하수화모양크기",
+    "크기,전하,모양,수화",
+    "크기전하모양수화",
+    "크기,전하,수화,모양",
+    "크기전하수화모양",
+    "크기,모양,전하,수화",
+    "크기모양전하수화",
+    "크기,모양,수화,전하",
+    "크기모양수화전하",
+    "크기,수화,전하,모양",
+    "크기수화전하모양",
+    "크기,수화,모양,전하",
+    "크기수화모양전하",
+    "모양,전하,크기,수화",
+    "모양전하크기수화",
+    "모양,전하,수화,크기",
+    "모양전하수화크기",
+    "모양,크기,전하,수화",
+    "모양크기전하수화",
+    "모양,크기,수화,전하",
+    "모양크기수화전하",
+    "모양,수화,전하,크기",
+    "모양수화전하크기",
+    "모양,수화,크기,전하",
+    "모양수화크기전하",
+    "수화,전하,크기,모양",
+    "수화전하크기모양",
+    "수화,전하,모양,크기",
+    "수화전하모양크기",
+    "수화,크기,전하,모양",
+    "수화크기전하모양",
+    "수화,크기,모양,전하",
+    "수화크기모양전하",
+    "수화,모양,전하,크기",
+    "수화모양전하크기",
+    "수화,모양,크기,전하",
+    "수화모양크기전하"
+   ],
+   "explanation": "정답: 전하의 대소, 분자의 크기, 모양, 수화\n\n근거: 강의노트 p.29\n'전기영동 이동정도는 전하의 대소, 분자의 크기, 모양, 수화 등에 관계'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 6,
+   "question": "[★ p.29] 전기영동의 용도가 아닌 것은?",
+   "answer": "단백질의 분자 내 S-S 결합 형성",
+   "choices": [
+    "단백질의 등전점 측정",
+    "단백질 분리, 정제",
+    "순도 검정",
+    "단백질의 분자 내 S-S 결합 형성"
+   ],
+   "explanation": "정답: 단백질의 분자 내 S-S 결합 형성\n\n근거: 강의노트 p.29\n'단백질의 등전점 측정, 단백질 분리, 정제, 순도 검정에 이용'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 7,
+   "question": "[★ p.33] 젤라틴(gelatin)은 무엇을 물로 장시간 끓일 때 생성되는가?",
+   "answer": [
+    "콜라겐",
+    "collagen"
+   ],
+   "explanation": "정답: 콜라겐\n\np.35에도: 콜라겐 → 물과 함께 가열하면 젤라틴으로 액화되어 용출됨\n\n근거: 강의노트 p.33\n'젤라틴 (gelatin): 콜라겐을 물로 장시간 끓일 때 생성'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 8,
+   "question": "[★ p.33] 콜라겐을 물로 장시간 끓일 때 생성되는 제1차 유도 단백질은?",
+   "answer": [
+    "젤라틴",
+    "gelatin"
+   ],
+   "explanation": "정답: 젤라틴\n\n근거: 강의노트 p.33\n'젤라틴 (gelatin): 콜라겐을 물로 장시간 끓일 때 생성'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 9,
+   "question": "[★ p.37] 구조에 따른 지방질 분류 세 가지는?",
+   "answer": [
+    "단순지방질, 복합지방질, 유도지방질",
+    "단순지방질복합지방질유도지방질",
+    "단순지방질,유도지방질,복합지방질",
+    "단순지방질유도지방질복합지방질",
+    "복합지방질,단순지방질,유도지방질",
+    "복합지방질단순지방질유도지방질",
+    "복합지방질,유도지방질,단순지방질",
+    "복합지방질유도지방질단순지방질",
+    "유도지방질,단순지방질,복합지방질",
+    "유도지방질단순지방질복합지방질",
+    "유도지방질,복합지방질,단순지방질",
+    "유도지방질복합지방질단순지방질"
+   ],
+   "explanation": "정답: 단순지방질, 복합지방질, 유도지방질\n\n근거: 강의노트 p.37\n'지방질의 분류 – 구조: 단순지방질 / 복합지방질 / 유도지방질'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 10,
+   "question": "[★ p.37] 지방산 + 알코올의 에스테르 화합물인 지방질은?",
+   "answer": [
+    "단순지방질",
+    "simple lipids",
+    "simple lipid"
+   ],
+   "explanation": "정답: 단순지방질\n\n근거: 강의노트 p.37\n'단순지방질 (simple lipids): 지방산+알코올의 에스테르 화합물 / 유지(fats and oil), 왁스류, 스테롤 에스테르'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 11,
+   "question": "[★ p.37] 단순지방질의 종류 세 가지는?",
+   "answer": [
+    "유지, 왁스류, 스테롤 에스테르",
+    "유지왁스류스테롤 에스테르",
+    "유지,스테롤 에스테르,왁스류",
+    "유지스테롤 에스테르왁스류",
+    "왁스류,유지,스테롤 에스테르",
+    "왁스류유지스테롤 에스테르",
+    "왁스류,스테롤 에스테르,유지",
+    "왁스류스테롤 에스테르유지",
+    "스테롤 에스테르,유지,왁스류",
+    "스테롤 에스테르유지왁스류",
+    "스테롤 에스테르,왁스류,유지",
+    "스테롤 에스테르왁스류유지",
+    "fats and oils,waxes,sterol ester",
+    "fats and oilswaxessterol ester",
+    "fats and oils,sterol ester,waxes",
+    "fats and oilssterol esterwaxes",
+    "waxes,fats and oils,sterol ester",
+    "waxesfats and oilssterol ester",
+    "waxes,sterol ester,fats and oils",
+    "waxessterol esterfats and oils",
+    "sterol ester,fats and oils,waxes",
+    "sterol esterfats and oilswaxes",
+    "sterol ester,waxes,fats and oils",
+    "sterol esterwaxesfats and oils",
+    "fats and oils,왁스,sterol ester",
+    "fats and oils왁스sterol ester",
+    "fats and oils,sterol ester,왁스",
+    "fats and oilssterol ester왁스",
+    "왁스,fats and oils,sterol ester",
+    "왁스fats and oilssterol ester",
+    "왁스,sterol ester,fats and oils",
+    "왁스sterol esterfats and oils",
+    "sterol ester,fats and oils,왁스",
+    "sterol esterfats and oils왁스",
+    "sterol ester,왁스,fats and oils",
+    "sterol ester왁스fats and oils"
+   ],
+   "explanation": "정답: 유지, 왁스류, 스테롤 에스테르\n\n근거: 강의노트 p.37\n'단순지방질: 유지(fats and oil), 왁스류, 스테롤 에스테르'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 12,
+   "question": "[★ p.37] 다음 중 단순지방질이 아닌 것은?",
+   "answer": "인지방질",
+   "choices": [
+    "유지",
+    "왁스류",
+    "스테롤 에스테르",
+    "인지방질"
+   ],
+   "explanation": "정답: 인지방질\n\n근거: 강의노트 p.37\n'단순지방질: 유지, 왁스류, 스테롤 에스테르 / 복합지방질: 인지방질, 당지방질, 단백지방질, 황지방질'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 13,
+   "question": "[★ p.37] Triglyceride = 1 (　　) + 3 (　　). 순서대로 쓰시오.",
+   "answer": [
+    "Glycerol, Fatty acids",
+    "GlycerolFatty acids",
+    "Glycerol,지방산",
+    "Glycerol지방산",
+    "글리세롤,Fatty acids",
+    "글리세롤Fatty acids",
+    "글리세롤,지방산",
+    "글리세롤지방산"
+   ],
+   "explanation": "정답: Glycerol, Fatty acids\n\n근거: 강의노트 p.37\n'Triglyceride = 1 Glycerol + 3 Fatty acids (FA) / Triglyceride = ESTERS of glycerol and 3 fatty acids'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 14,
+   "question": "[★ p.37] Triglyceride에서 글리세롤과 지방산 사이의 결합은?",
+   "answer": [
+    "에스테르 결합",
+    "ester",
+    "에스테르",
+    "ester 결합"
+   ],
+   "explanation": "정답: 에스테르 결합\n\n근거: 강의노트 p.37\n'Triglyceride = ESTERS of glycerol and 3 fatty acids'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 15,
+   "question": "[★ p.37] [그리기] 글리세롤 1분자와 지방산 3분자로 Triglyceride가 만들어지는 결합을 그리고 설명하시오. (머릿속으로 그린 뒤 '정답 보기')",
+   "answer": [
+    "에스테르 결합",
+    "에스테르"
+   ],
+   "explanation": "정답: 에스테르 결합\n\n모범답안 (그림을 글로 옮김):\n\n  H₂C–O–CO–R₁\n   |\n   HC–O–CO–R₂      ← 글리세롤 뼈대(C 3개)\n   |\n  H₂C–O–CO–R₃\n\n· 글리세롤의 –OH 3개 + 지방산 3분자의 –COOH(carboxyl기) 가 반응\n· 물(H₂O) 3분자가 빠지면서 에스테르(ester) 결합 3개 형성\n· 1 Glycerol + 3 Fatty acids → Triglyceride + 3 H₂O\n\n채점 핵심어: 글리세롤 1 + 지방산 3 / 에스테르 결합 / 물 3분자 제거\n직접 써 본 뒤 핵심어가 다 들어갔으면 '맞은 걸로 처리'.\n\n근거: 강의노트 p.37\n'Triglyceride = 1 Glycerol + 3 Fatty acids (FA) / ESTERS of glycerol and 3 fatty acids'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 16,
+   "question": "[★ p.39] C16 포화지방산의 관용명과 계통명은? (관용명, 계통명 순)",
+   "answer": [
+    "Palmitic acid, Hexadecanoic acid",
+    "Palmitic acidHexadecanoic acid",
+    "palmitic,hexadecanoic",
+    "palmitichexadecanoic",
+    "팔미트산,hexadecanoic",
+    "팔미트산hexadecanoic"
+   ],
+   "explanation": "정답: Palmitic acid, Hexadecanoic acid\n\n슬라이드: 융점 62.9°C, 일반 동식물 유지\n\n근거: 강의노트 p.39\n'C16, Hexadecanoic acid = Palmitic acid'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 17,
+   "question": "[★ p.39] C18 포화지방산(C18:0)의 관용명과 계통명은? (관용명, 계통명 순)",
+   "answer": [
+    "Stearic acid, Octadecanoic acid",
+    "Stearic acidOctadecanoic acid",
+    "stearic,octadecanoic",
+    "stearicoctadecanoic",
+    "스테아르산,octadecanoic",
+    "스테아르산octadecanoic"
+   ],
+   "explanation": "정답: Stearic acid, Octadecanoic acid\n\n슬라이드: 융점 69.6°C\n\n근거: 강의노트 p.39\n'C18, Octadecanoic acid = Stearic acid / C18:0 계통명: Octadecane → Octadecanoic acid'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 18,
+   "question": "[★ p.39] Palmitic acid의 탄소 수:이중결합 수 표기는?",
+   "answer": [
+    "C16:0",
+    "16:0",
+    "C16"
+   ],
+   "explanation": "정답: C16:0\n\n근거: 강의노트 p.39\n'C16, Hexadecanoic acid = Palmitic acid'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 19,
+   "question": "[★ p.39] Hexadecanoic acid의 관용명은?",
+   "answer": [
+    "Palmitic acid",
+    "palmitic",
+    "팔미트산",
+    "팔미틱산"
+   ],
+   "explanation": "정답: Palmitic acid\n\n근거: 강의노트 p.39\n'C16, Hexadecanoic acid = Palmitic acid'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 20,
+   "question": "[★ p.39] Octadecanoic acid의 관용명은?",
+   "answer": [
+    "Stearic acid",
+    "stearic",
+    "스테아르산",
+    "스테아린산"
+   ],
+   "explanation": "정답: Stearic acid\n\n근거: 강의노트 p.39\n'C18, Octadecanoic acid = Stearic acid'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 21,
+   "question": "[★ p.39] C18:1 지방산(9번 탄소에 이중결합)의 관용명과 계통명은? (관용명, 계통명 순)",
+   "answer": [
+    "Oleic acid, 9-octadecenoic acid",
+    "Oleic acid9-octadecenoic acid",
+    "oleic,9-octadecenoic",
+    "oleic9-octadecenoic",
+    "올레산,9-octadecenoic",
+    "올레산9-octadecenoic"
+   ],
+   "explanation": "정답: Oleic acid, 9-octadecenoic acid\n\n근거: 수업 슬라이드 '불포화지방산 (Unsaturated FA)' 표\n'C18:1 | Oleic | 9-octadecenoic | 융점 16.3°C | 일반 동,식물유지'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 22,
+   "question": "[★ p.39] 9-octadecenoic acid의 관용명은?",
+   "answer": [
+    "Oleic acid",
+    "oleic",
+    "올레산",
+    "올레인산"
+   ],
+   "explanation": "정답: Oleic acid\n\n근거: 수업 슬라이드 '불포화지방산 (Unsaturated FA)' 표\n'C18:1 | Oleic | 9-octadecenoic'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 23,
+   "question": "[★ p.39] C18:2 지방산의 관용명과 계통명은? (관용명, 계통명 순)",
+   "answer": [
+    "Linoleic acid, 9,12-octadecadienoic acid",
+    "Linoleic acid9,12-octadecadienoic acid",
+    "linoleic,9,12-octadecadienoic",
+    "linoleic9,12-octadecadienoic",
+    "리놀레산,9,12-octadecadienoic",
+    "리놀레산9,12-octadecadienoic"
+   ],
+   "explanation": "정답: Linoleic acid, 9,12-octadecadienoic acid\n\n근거: 강의노트 p.39\n'이중결합 9, 12번째 C에 있음 / 계통명: 9,12-octadecadienoic acid / 관용명: Linoleic acid'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 24,
+   "question": "[★ p.39] 9,12-octadecadienoic acid의 관용명은?",
+   "answer": [
+    "Linoleic acid",
+    "linoleic",
+    "리놀레산"
+   ],
+   "explanation": "정답: Linoleic acid\n\n근거: 강의노트 p.39\n'계통명: 9,12-octadecadienoic acid / 관용명: Linoleic acid'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 25,
+   "question": "[★ p.39] C18:3 지방산의 관용명과 계통명은? (관용명, 계통명 순)",
+   "answer": [
+    "Linolenic acid, 9,12,15-octadecatrienoic acid",
+    "Linolenic acid9,12,15-octadecatrienoic acid",
+    "linolenic,9,12,15-octadecatrienoic",
+    "linolenic9,12,15-octadecatrienoic",
+    "리놀렌산,9,12,15-octadecatrienoic",
+    "리놀렌산9,12,15-octadecatrienoic",
+    "리노렌산,9,12,15-octadecatrienoic",
+    "리노렌산9,12,15-octadecatrienoic"
+   ],
+   "explanation": "정답: Linolenic acid, 9,12,15-octadecatrienoic acid\n\n근거: 수업 슬라이드 '불포화지방산 (Unsaturated FA)' 표\n'C18:3 | Linolenic | 9,12,15-octadecatrienoic | 융점 -11.0°C'\n\n★ 교수님 별표 항목"
+  }
+ ]
+}

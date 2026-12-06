@@ -1,0 +1,262 @@
+{
+ "deckId": "foodchem-full-browning-2",
+ "subject": "식품화학",
+ "title": "C · 전범위 암기 갈변 2 (p.69–70 마이야르·캐러멜화 ★)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[★ p.69] Maillard Reaction 초기단계 (1)의 반응: Free carbonyl group + NH₂R (Free Amino Group) − H₂O → (　　)",
+   "answer": [
+    "N-Glycosylamine",
+    "N-글리코실아민",
+    "글리코실아민"
+   ],
+   "explanation": "정답: N-Glycosylamine\n\n근거: 강의노트 p.69\n'초기단계 – (1) 당류+아미노 화합물의 축합반응 / Free carbonyl group + NH2R (Free Amino Group) - H2O → N-Glycosylamine'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 2,
+   "question": "[★ p.69] [쓰기] Maillard Reaction 초기단계 (1)의 반응식을 쓰시오. (머릿속으로 쓴 뒤 '정답 보기')",
+   "answer": [
+    "N-Glycosylamine",
+    "N-글리코실아민"
+   ],
+   "explanation": "정답: N-Glycosylamine\n\n모범답안:\nFree carbonyl group + NH₂R (Free Amino Group) − H₂O → N-Glycosylamine\n(당류 + 아미노 화합물의 축합반응, 물 1분자가 빠짐)\n→ 다음 초기단계 (2) Amadori rearrangement\n\n채점 핵심어: free carbonyl group / NH₂R(free amino group) / − H₂O / N-glycosylamine\n직접 써 본 뒤 핵심어가 다 들어갔으면 '맞은 걸로 처리'.\n\n근거: 강의노트 p.69\n'초기단계 – (1) 당류+아미노 화합물의 축합반응 / Free carbonyl group + NH2R (Free Amino Group) - H2O → N-Glycosylamine'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 3,
+   "question": "[★ p.69] Maillard Reaction 초기단계 (1)은 무엇과 무엇의 축합반응인가?",
+   "answer": [
+    "당류, 아미노 화합물",
+    "당류아미노 화합물",
+    "아미노 화합물,당류",
+    "아미노 화합물당류"
+   ],
+   "explanation": "정답: 당류, 아미노 화합물\n\n근거: 강의노트 p.69\n'초기단계 – (1) 당류+아미노 화합물의 축합반응'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 4,
+   "question": "[★ p.69] Maillard Reaction 초기단계 (2)는?",
+   "answer": [
+    "Amadori rearrangement",
+    "아마도리 전위",
+    "아마도리"
+   ],
+   "explanation": "정답: Amadori rearrangement\n\n근거: 강의노트 p.69\n'초기단계 – (2) Amadori rearrangement'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 5,
+   "question": "[★ p.69] Maillard Reaction의 최종 생성물(갈색 색소)은?",
+   "answer": [
+    "Melanoidins",
+    "melanoidin",
+    "멜라노이딘"
+   ],
+   "explanation": "정답: Melanoidins\n\n근거: 강의노트 p.69\n'최종단계 – Aldol 축합 반응, Strecker Reaction → Melanoidins'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 6,
+   "question": "[★ p.69] Maillard Reaction 단계와 내용의 짝이 틀린 것은?",
+   "answer": "초기단계 – Strecker Reaction",
+   "choices": [
+    "초기단계 – N-Glycosylamine 형성",
+    "초기단계 – Amadori rearrangement",
+    "중간단계 – Reductone 형성",
+    "초기단계 – Strecker Reaction"
+   ],
+   "explanation": "정답: 초기단계 – Strecker Reaction\n\n근거: 강의노트 p.69\n'초기단계 – 축합반응(N-Glycosylamine), Amadori rearrangement / 중간단계 – Reductone, Dideoxyhexone, HMF 형성 / 최종단계 – Aldol 축합, Strecker Reaction → Melanoidins'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 7,
+   "question": "[◆ p.69] Maillard Reaction이 최대인 수분활성도는?",
+   "answer": [
+    "0.6~0.7",
+    "0.6-0.7"
+   ],
+   "explanation": "정답: 0.6~0.7\n\n중간고사 수분 단원(0.6~0.7)과 같은 숫자.\n\n근거: 강의노트 p.69\n'(3) 수분활성도: Aw 0.6~0.7에서 최대, Aw 0.8~1에서 반응 저하'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 8,
+   "question": "[◆ p.69] Maillard Reaction이 잘 일어나는 pH 조건은?",
+   "answer": "pH가 높을수록",
+   "choices": [
+    "pH 6 이하",
+    "pH가 높을수록",
+    "pH와 무관",
+    "pH 3 부근"
+   ],
+   "explanation": "정답: pH가 높을수록\n\n근거: 강의노트 p.69\n'(2) pH: pH 6 이하: 잘 일어나지 않음 / pH 높아질수록 갈변 현저히 일어남'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 9,
+   "question": "[◆ p.69] Maillard Reaction이 잘 일어나는 당의 순서로 옳은 것은?",
+   "answer": "오탄당 > 육탄당 > 환원성 2당류",
+   "choices": [
+    "오탄당 > 육탄당 > 환원성 2당류",
+    "육탄당 > 오탄당 > 환원성 2당류",
+    "환원성 2당류 > 육탄당 > 오탄당",
+    "육탄당 > 환원성 2당류 > 오탄당"
+   ],
+   "explanation": "정답: 오탄당 > 육탄당 > 환원성 2당류\n\n근거: 강의노트 p.69\n'(4) 당의 종류: 오탄당>육탄당>환원성 2당류 / D-ribose>D-xylose>D-arabinose>육탄당>2당류'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 10,
+   "question": "[◆ p.69] Maillard Reaction이 잘 일어나는 아미노산 종류와 예 두 가지는?",
+   "answer": [
+    "염기성, lysine, arginine",
+    "염기성lysinearginine",
+    "염기성,arginine,lysine",
+    "염기성argininelysine",
+    "lysine,염기성,arginine",
+    "lysine염기성arginine",
+    "lysine,arginine,염기성",
+    "lysinearginine염기성",
+    "arginine,염기성,lysine",
+    "arginine염기성lysine",
+    "arginine,lysine,염기성",
+    "argininelysine염기성",
+    "lysine,arginine",
+    "lysinearginine",
+    "arginine,lysine",
+    "argininelysine",
+    "리신,아르기닌",
+    "라이신,아르기닌",
+    "리신아르기닌",
+    "라이신아르기닌",
+    "아르기닌,리신",
+    "아르기닌,라이신",
+    "아르기닌리신",
+    "아르기닌라이신"
+   ],
+   "explanation": "정답: 염기성, lysine, arginine\n\n근거: 강의노트 p.69\n'(5) 아미노산의 종류: 염기성 아미노산 (lysine, arginine)'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 11,
+   "question": "[◆ p.69] Maillard Reaction을 촉진하는 금속이온 두 가지는?",
+   "answer": [
+    "구리, 철",
+    "구리철",
+    "철,구리",
+    "철구리",
+    "구리,Fe",
+    "구리Fe",
+    "Fe,구리",
+    "Fe구리",
+    "Cu,철",
+    "Cu철",
+    "철,Cu",
+    "철Cu",
+    "Cu,Fe",
+    "CuFe",
+    "Fe,Cu",
+    "FeCu"
+   ],
+   "explanation": "정답: 구리, 철\n\n근거: 강의노트 p.69\n'(6) 금속이온: 구리, 철 → 반응촉진'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 12,
+   "question": "[◆ p.70] Maillard Reaction의 화학적 저해 물질이 아닌 것은?",
+   "answer": "구리",
+   "choices": [
+    "아황산염",
+    "thiol",
+    "칼슘염",
+    "구리"
+   ],
+   "explanation": "정답: 구리\n\n근거: 강의노트 p.70\n'(8) 화학적 저해 물질: 아황산염, 황산염, thiol, 칼슘염'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 13,
+   "question": "[◆ p.70] Caramelization 중간단계 순서: Ketose enol형 → 3-deoxyosone → (　　) → 5-hydroxymethyl furfural",
+   "answer": [
+    "3,4-dideoxyoxone",
+    "3,4-dideoxyosone"
+   ],
+   "explanation": "정답: 3,4-dideoxyoxone\n\n근거: 강의노트 p.70\n'Ketose enol형 → 산화 진행 → 3-deoxyosone → 3,4-dideoxyoxone → 5-hydroxymethyl furfural, 다양한 furfural 형성 → 산화되어 reducton, 레블린산, lactone 형성 → dicarbonyl 화합물 형성'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 14,
+   "question": "[◆ p.70] Caramelization 중간단계에서 furfural이 산화되어 생기는 물질 세 가지는?",
+   "answer": [
+    "reductone, 레블린산, lactone",
+    "reductone레블린산lactone",
+    "reductone,lactone,레블린산",
+    "reductonelactone레블린산",
+    "레블린산,reductone,lactone",
+    "레블린산reductonelactone",
+    "레블린산,lactone,reductone",
+    "레블린산lactonereductone",
+    "lactone,reductone,레블린산",
+    "lactonereductone레블린산",
+    "lactone,레블린산,reductone",
+    "lactone레블린산reductone",
+    "reducton,levulinic acid,락톤",
+    "reductonlevulinic acid락톤",
+    "reducton,락톤,levulinic acid",
+    "reducton락톤levulinic acid",
+    "levulinic acid,reducton,락톤",
+    "levulinic acidreducton락톤",
+    "levulinic acid,락톤,reducton",
+    "levulinic acid락톤reducton",
+    "락톤,reducton,levulinic acid",
+    "락톤reductonlevulinic acid",
+    "락톤,levulinic acid,reducton",
+    "락톤levulinic acidreducton",
+    "리덕톤,levulinic acid,락톤",
+    "리덕톤levulinic acid락톤",
+    "리덕톤,락톤,levulinic acid",
+    "리덕톤락톤levulinic acid",
+    "levulinic acid,리덕톤,락톤",
+    "levulinic acid리덕톤락톤",
+    "levulinic acid,락톤,리덕톤",
+    "levulinic acid락톤리덕톤",
+    "락톤,리덕톤,levulinic acid",
+    "락톤리덕톤levulinic acid",
+    "락톤,levulinic acid,리덕톤",
+    "락톤levulinic acid리덕톤"
+   ],
+   "explanation": "정답: reductone, 레블린산, lactone\n\n근거: 강의노트 p.70\n'→ 산화되어 reducton, 레블린산, lactone 형성 → dicarbonyl 화합물 형성 (휘발성, 풍미)'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 15,
+   "question": "[★ p.70] Caramelization이 일어나는 조건 세 가지와, Maillard와 다른 점은?",
+   "answer": [
+    "High temperature, Low water content, High sugar",
+    "High temperatureLow water contentHigh sugar",
+    "High temperature,High sugar,Low water content",
+    "High temperatureHigh sugarLow water content",
+    "Low water content,High temperature,High sugar",
+    "Low water contentHigh temperatureHigh sugar",
+    "Low water content,High sugar,High temperature",
+    "Low water contentHigh sugarHigh temperature",
+    "High sugar,High temperature,Low water content",
+    "High sugarHigh temperatureLow water content",
+    "High sugar,Low water content,High temperature",
+    "High sugarLow water contentHigh temperature",
+    "No Amines",
+    "아미노화합물없음"
+   ],
+   "explanation": "정답: High temperature, Low water content, High sugar\n\n핵심: 고온(~150°C), 낮은 수분, 높은 당 — 그러나 아민(아미노 화합물)이 없다(But, No Amines). Maillard는 당 + 아미노 화합물.\n\n근거: 강의노트 p.70\n'Caramelization occurs at – High temperature (~150°C) – Low water content – High sugar (But, No Amines)'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 16,
+   "question": "[★ p.70] Maillard Reaction과 Caramelization을 구분하는 것은?",
+   "answer": "아민(아미노 화합물)의 유무",
+   "choices": [
+    "아민(아미노 화합물)의 유무",
+    "효소의 유무",
+    "산소의 유무",
+    "금속이온의 유무"
+   ],
+   "explanation": "정답: 아민(아미노 화합물)의 유무\n\n근거: 강의노트 p.69–70\n'Caramelization: High sugar (But, No Amines) / Maillard: 당류 + 아미노 화합물의 축합반응'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 17,
+   "question": "[p.70] Ascorbic acid + 산소 → (　　). 감귤류 가공품(오렌지 주스) 갈변의 원인",
+   "answer": [
+    "Dehydroascorbic acid",
+    "디하이드로아스코르브산"
+   ],
+   "explanation": "정답: Dehydroascorbic acid\n\n근거: 강의노트 p.70\n'Ascorbic Acid Oxidation: Ascorbic acid + 산소 → Dehydroascorbic acid / 감귤류 가공품 (오렌지 주스, 분말주스)의 갈변 현상 초래'"
+  }
+ ]
+}

@@ -1,0 +1,329 @@
+{
+ "deckId": "foodchem-full-lipid-6",
+ "subject": "식품화학",
+ "title": "C · 전범위 암기 지방질 6 (p.46–48 산패 측정·항산화제)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[p.46] 다가불포화지방산 함유 지방질의 초기 산화정도를 자외선 분광광도법(공액 diene @ 230 nm)으로 측정하는 방법은?",
+   "answer": [
+    "CDA",
+    "conjugated dienoic acid",
+    "CDA측정법"
+   ],
+   "explanation": "정답: CDA\n\n근거: 강의노트 p.46\n'CDA (conjugated dienoic acid) 측정법: 이중결합 2개 이상인 다가불포화지방산 함유 지방질의 초기 산화정도 측정 / 공액 이중결합 @ 230 nm'"
+  },
+  {
+   "id": 2,
+   "question": "[★ p.46] 지방산화의 1차 생성물인 과산화물(hydroperoxide)을 측정하는 값은?",
+   "answer": [
+    "과산화물가",
+    "peroxide value",
+    "PV"
+   ],
+   "explanation": "정답: 과산화물가\n\n근거: 강의노트 p.46\n'과산화물가 (peroxide value): 지방산화의 1차 생성물인 과산화물 (hydroperoxide)을 측정 / 유지의 산패 정도와 유도기간 측정시 이용 / 유지 1 kg에 함유된 과산화물의 mmol, meq 수'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 3,
+   "question": "[★ p.46] 과산화물가의 단위는?",
+   "answer": [
+    "유지 1 kg에 함유된 과산화물의 mmol, meq 수",
+    "meq/kg",
+    "mmol/kg",
+    "meq"
+   ],
+   "explanation": "정답: 유지 1 kg에 함유된 과산화물의 mmol, meq 수\n\n근거: 강의노트 p.46\n'유지 1 kg에 함유된 과산화물의 mmol, meq 수'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 4,
+   "question": "[★ p.46] 과산화물가의 단점으로 옳은 것은?",
+   "answer": "산패가 진행되면 정점 후 오히려 감소한다",
+   "choices": [
+    "2차 생성물만 측정한다",
+    "산패가 진행되면 정점 후 오히려 감소한다",
+    "유도기간 측정에 쓸 수 없다",
+    "저온에서 과산화물이 분해된다"
+   ],
+   "explanation": "정답: 산패가 진행되면 정점 후 오히려 감소한다\n\n근거: 강의노트 p.46\n'단점: 산패 진행될수록 과산화물 함량이 증가하나 어느 정점에 이르면 감소됨 / 고온에서 과산화물 분해됨'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 5,
+   "question": "[◆ p.46] malonaldehyde를 측정하며 적자색 복합체를 538 nm에서 재는 2차 생성물 측정값은?",
+   "answer": [
+    "TBA가",
+    "TBA",
+    "thiobarbituric acid"
+   ],
+   "explanation": "정답: TBA가\n\n근거: 강의노트 p.46\n'TBA (Thiobabituric acid)가: 2차 지방생성물질 측정 / malonaldehyde + thiobabituric acid → 적자색 복합체 → 흡광도 @ 538 nm'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 6,
+   "question": "[◆ p.47] 총 카르보닐 화합물 측정에서 유지에 작용시키는 시약과 생기는 결정의 색은? (시약, 색 순)",
+   "answer": [
+    "2,4-dinitro phenyl hydrazine, 적색",
+    "2,4-dinitro phenyl hydrazine적색",
+    "DNPH,적색"
+   ],
+   "explanation": "정답: 2,4-dinitro phenyl hydrazine, 적색\n\n근거: 강의노트 p.47\n'2,4-dinitro phenyl hydrazine 을 유지에 작용 → 카보닐 화합물을 phenyl hydrazone 유도체 형성 → 적색 결정, KOH 용액에 용해'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 7,
+   "question": "[p.47] 공기를 일정 속도로 주입해 자동산화를 촉진시키며 시간에 따른 PV를 재서 유도기간을 조사하는 방법은?",
+   "answer": [
+    "AOM",
+    "active oxygen method",
+    "AOM법"
+   ],
+   "explanation": "정답: AOM\n\n근거: 강의노트 p.47\n'AOM (active oxygen method) 법: 시료 유지에 일정한 속도로 공기를 주입, 자동산화 촉진시켜 시간에 따른 PV측정, 유도기간 조사'"
+  },
+  {
+   "id": 8,
+   "question": "[p.47] 유지를 60°C 오븐에 두고 관능검사로 산패를 측정하는 방법은?",
+   "answer": [
+    "Oven 시험",
+    "오븐 시험",
+    "oven test",
+    "오븐시험법"
+   ],
+   "explanation": "정답: Oven 시험\n\n근거: 강의노트 p.47\n'Oven 시험법: 오븐에 넣어 60°C로 유지하면서 냄새와 맛에 대한 관능검사'"
+  },
+  {
+   "id": 9,
+   "question": "[p.47] 산화를 촉진하는 금속을 촉진력이 큰 것부터 두 개 쓰시오.",
+   "answer": [
+    "Cu, Fe",
+    "CuFe",
+    "구리,철"
+   ],
+   "explanation": "정답: Cu, Fe\n\n근거: 강의노트 p.47\n'금속 또는 금속 이온: Cu > Fe > Cr, Co, Zn, Pb > Ca, Mg > Al, Ni, Sn, Na'"
+  },
+  {
+   "id": 10,
+   "question": "[p.47] 유지 산패에 대한 수분의 영향으로 옳은 것은?",
+   "answer": "단분자층 수분 함량에서 가장 안정하다",
+   "choices": [
+    "수분이 없을수록 가장 안정하다",
+    "단분자층 수분 함량에서 가장 안정하다",
+    "수분이 많을수록 안정하다",
+    "수분은 산패와 관계없다"
+   ],
+   "explanation": "정답: 단분자층 수분 함량에서 가장 안정하다\n\n근거: 강의노트 p.47\n'적당량의 수분은 오히려 산화 억제 / 단분자층 형성 수분 함량보다 많거나 적을 경우 유지 산패 촉진, 단분자층에서 가장 안정'"
+  },
+  {
+   "id": 11,
+   "question": "[p.47] 광선 중 산화를 가장 촉진하는 것은? (파장이 짧을수록 촉진)",
+   "answer": [
+    "자외선",
+    "UV"
+   ],
+   "explanation": "정답: 자외선\n\n근거: 강의노트 p.47\n'파장이 짧을수록 산화 촉진 (자외선)'"
+  },
+  {
+   "id": 12,
+   "question": "[★ p.47] 식물성유에 많으며 α-, β-, γ-, δ- 형이 있는 천연 항산화제는?",
+   "answer": [
+    "토코페롤",
+    "tocopherol"
+   ],
+   "explanation": "정답: 토코페롤\n\n근거: 강의노트 p.47\n'천연 항산화제: 토코페롤 (tocopherol) / 식물성유에 함량이 많음, α-, β-, γ-, δ-tocopherol'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 13,
+   "question": "[★ p.47] 항산화제의 정의 두 가지 중 '기간'에 관한 것은?",
+   "answer": [
+    "유도기간을 연장시켜주는 물질",
+    "유도기간연장",
+    "유도기간"
+   ],
+   "explanation": "정답: 유도기간을 연장시켜주는 물질\n\n근거: 강의노트 p.47\n'항산화제 (Antioxidant): 유지의 산패 진행을 억제하여 주는 물질 / 유도기간을 연장시켜주는 물질'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 14,
+   "question": "[★ p.48] 노트의 천연 항산화제 네 가지는?",
+   "answer": [
+    "토코페롤, 세사몰, 고시폴, 폴리페놀류",
+    "토코페롤세사몰고시폴폴리페놀류",
+    "토코페롤,세사몰,폴리페놀류,고시폴",
+    "토코페롤세사몰폴리페놀류고시폴",
+    "토코페롤,고시폴,세사몰,폴리페놀류",
+    "토코페롤고시폴세사몰폴리페놀류",
+    "토코페롤,고시폴,폴리페놀류,세사몰",
+    "토코페롤고시폴폴리페놀류세사몰",
+    "토코페롤,폴리페놀류,세사몰,고시폴",
+    "토코페롤폴리페놀류세사몰고시폴",
+    "토코페롤,폴리페놀류,고시폴,세사몰",
+    "토코페롤폴리페놀류고시폴세사몰",
+    "세사몰,토코페롤,고시폴,폴리페놀류",
+    "세사몰토코페롤고시폴폴리페놀류",
+    "세사몰,토코페롤,폴리페놀류,고시폴",
+    "세사몰토코페롤폴리페놀류고시폴",
+    "세사몰,고시폴,토코페롤,폴리페놀류",
+    "세사몰고시폴토코페롤폴리페놀류",
+    "세사몰,고시폴,폴리페놀류,토코페롤",
+    "세사몰고시폴폴리페놀류토코페롤",
+    "세사몰,폴리페놀류,토코페롤,고시폴",
+    "세사몰폴리페놀류토코페롤고시폴",
+    "세사몰,폴리페놀류,고시폴,토코페롤",
+    "세사몰폴리페놀류고시폴토코페롤",
+    "고시폴,토코페롤,세사몰,폴리페놀류",
+    "고시폴토코페롤세사몰폴리페놀류",
+    "고시폴,토코페롤,폴리페놀류,세사몰",
+    "고시폴토코페롤폴리페놀류세사몰",
+    "고시폴,세사몰,토코페롤,폴리페놀류",
+    "고시폴세사몰토코페롤폴리페놀류",
+    "고시폴,세사몰,폴리페놀류,토코페롤",
+    "고시폴세사몰폴리페놀류토코페롤",
+    "고시폴,폴리페놀류,토코페롤,세사몰",
+    "고시폴폴리페놀류토코페롤세사몰",
+    "고시폴,폴리페놀류,세사몰,토코페롤",
+    "고시폴폴리페놀류세사몰토코페롤",
+    "폴리페놀류,토코페롤,세사몰,고시폴",
+    "폴리페놀류토코페롤세사몰고시폴",
+    "폴리페놀류,토코페롤,고시폴,세사몰",
+    "폴리페놀류토코페롤고시폴세사몰",
+    "폴리페놀류,세사몰,토코페롤,고시폴",
+    "폴리페놀류세사몰토코페롤고시폴",
+    "폴리페놀류,세사몰,고시폴,토코페롤",
+    "폴리페놀류세사몰고시폴토코페롤",
+    "폴리페놀류,고시폴,토코페롤,세사몰",
+    "폴리페놀류고시폴토코페롤세사몰",
+    "폴리페놀류,고시폴,세사몰,토코페롤",
+    "폴리페놀류고시폴세사몰토코페롤",
+    "tocopherol,sesamol,gossypol,polyphenols",
+    "tocopherolsesamolgossypolpolyphenols",
+    "tocopherol,sesamol,polyphenols,gossypol",
+    "tocopherolsesamolpolyphenolsgossypol",
+    "tocopherol,gossypol,sesamol,polyphenols",
+    "tocopherolgossypolsesamolpolyphenols",
+    "tocopherol,gossypol,polyphenols,sesamol",
+    "tocopherolgossypolpolyphenolssesamol",
+    "tocopherol,polyphenols,sesamol,gossypol",
+    "tocopherolpolyphenolssesamolgossypol",
+    "tocopherol,polyphenols,gossypol,sesamol",
+    "tocopherolpolyphenolsgossypolsesamol",
+    "sesamol,tocopherol,gossypol,polyphenols",
+    "sesamoltocopherolgossypolpolyphenols",
+    "sesamol,tocopherol,polyphenols,gossypol",
+    "sesamoltocopherolpolyphenolsgossypol",
+    "sesamol,gossypol,tocopherol,polyphenols",
+    "sesamolgossypoltocopherolpolyphenols",
+    "sesamol,gossypol,polyphenols,tocopherol",
+    "sesamolgossypolpolyphenolstocopherol",
+    "sesamol,polyphenols,tocopherol,gossypol",
+    "sesamolpolyphenolstocopherolgossypol",
+    "sesamol,polyphenols,gossypol,tocopherol",
+    "sesamolpolyphenolsgossypoltocopherol",
+    "gossypol,tocopherol,sesamol,polyphenols",
+    "gossypoltocopherolsesamolpolyphenols",
+    "gossypol,tocopherol,polyphenols,sesamol",
+    "gossypoltocopherolpolyphenolssesamol",
+    "gossypol,sesamol,tocopherol,polyphenols",
+    "gossypolsesamoltocopherolpolyphenols",
+    "gossypol,sesamol,polyphenols,tocopherol",
+    "gossypolsesamolpolyphenolstocopherol",
+    "gossypol,polyphenols,tocopherol,sesamol",
+    "gossypolpolyphenolstocopherolsesamol",
+    "gossypol,polyphenols,sesamol,tocopherol",
+    "gossypolpolyphenolssesamoltocopherol",
+    "polyphenols,tocopherol,sesamol,gossypol",
+    "polyphenolstocopherolsesamolgossypol",
+    "polyphenols,tocopherol,gossypol,sesamol",
+    "polyphenolstocopherolgossypolsesamol",
+    "polyphenols,sesamol,tocopherol,gossypol",
+    "polyphenolssesamoltocopherolgossypol",
+    "polyphenols,sesamol,gossypol,tocopherol",
+    "polyphenolssesamolgossypoltocopherol",
+    "polyphenols,gossypol,tocopherol,sesamol",
+    "polyphenolsgossypoltocopherolsesamol",
+    "polyphenols,gossypol,sesamol,tocopherol",
+    "polyphenolsgossypolsesamoltocopherol",
+    "tocopherol,sesamol,gossypol,폴리페놀",
+    "tocopherolsesamolgossypol폴리페놀",
+    "tocopherol,sesamol,폴리페놀,gossypol",
+    "tocopherolsesamol폴리페놀gossypol",
+    "tocopherol,gossypol,sesamol,폴리페놀",
+    "tocopherolgossypolsesamol폴리페놀",
+    "tocopherol,gossypol,폴리페놀,sesamol",
+    "tocopherolgossypol폴리페놀sesamol",
+    "tocopherol,폴리페놀,sesamol,gossypol",
+    "tocopherol폴리페놀sesamolgossypol",
+    "tocopherol,폴리페놀,gossypol,sesamol",
+    "tocopherol폴리페놀gossypolsesamol",
+    "sesamol,tocopherol,gossypol,폴리페놀",
+    "sesamoltocopherolgossypol폴리페놀",
+    "sesamol,tocopherol,폴리페놀,gossypol",
+    "sesamoltocopherol폴리페놀gossypol",
+    "sesamol,gossypol,tocopherol,폴리페놀",
+    "sesamolgossypoltocopherol폴리페놀",
+    "sesamol,gossypol,폴리페놀,tocopherol",
+    "sesamolgossypol폴리페놀tocopherol",
+    "sesamol,폴리페놀,tocopherol,gossypol",
+    "sesamol폴리페놀tocopherolgossypol",
+    "sesamol,폴리페놀,gossypol,tocopherol",
+    "sesamol폴리페놀gossypoltocopherol",
+    "gossypol,tocopherol,sesamol,폴리페놀",
+    "gossypoltocopherolsesamol폴리페놀",
+    "gossypol,tocopherol,폴리페놀,sesamol",
+    "gossypoltocopherol폴리페놀sesamol",
+    "gossypol,sesamol,tocopherol,폴리페놀",
+    "gossypolsesamoltocopherol폴리페놀",
+    "gossypol,sesamol,폴리페놀,tocopherol",
+    "gossypolsesamol폴리페놀tocopherol",
+    "gossypol,폴리페놀,tocopherol,sesamol",
+    "gossypol폴리페놀tocopherolsesamol",
+    "gossypol,폴리페놀,sesamol,tocopherol",
+    "gossypol폴리페놀sesamoltocopherol",
+    "폴리페놀,tocopherol,sesamol,gossypol",
+    "폴리페놀tocopherolsesamolgossypol",
+    "폴리페놀,tocopherol,gossypol,sesamol",
+    "폴리페놀tocopherolgossypolsesamol",
+    "폴리페놀,sesamol,tocopherol,gossypol",
+    "폴리페놀sesamoltocopherolgossypol",
+    "폴리페놀,sesamol,gossypol,tocopherol",
+    "폴리페놀sesamolgossypoltocopherol",
+    "폴리페놀,gossypol,tocopherol,sesamol",
+    "폴리페놀gossypoltocopherolsesamol",
+    "폴리페놀,gossypol,sesamol,tocopherol",
+    "폴리페놀gossypolsesamoltocopherol"
+   ],
+   "explanation": "정답: 토코페롤, 세사몰, 고시폴, 폴리페놀류\n\n근거: 강의노트 p.47–48\n'천연 항산화제: 토코페롤 / 세사몰 (참기름) / 고시폴 (면실유) / 폴리페놀류 (polyphenols)'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 15,
+   "question": "[★ p.48] 다음 중 천연 항산화제가 아닌 것은?",
+   "answer": "아민계 항산화제",
+   "choices": [
+    "토코페롤",
+    "세사몰",
+    "폴리페놀류",
+    "아민계 항산화제"
+   ],
+   "explanation": "정답: 아민계 항산화제\n\n근거: 강의노트 p.48\n'천연 항산화제: 토코페롤, 세사몰, 고시폴, 폴리페놀류 / 합성 항산화제: 페놀계, 아민계, 유황계 항산화제'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 16,
+   "question": "[p.48] 참기름에 있는 항산화제와, 면실유에 있으며 독성이 강해 정제 시 제거되는 물질을 순서대로 쓰시오.",
+   "answer": [
+    "세사몰, 고시폴",
+    "세사몰고시폴",
+    "세사몰,gossypol",
+    "세사몰gossypol",
+    "sesamol,고시폴",
+    "sesamol고시폴",
+    "sesamol,gossypol",
+    "sesamolgossypol"
+   ],
+   "explanation": "정답: 세사몰, 고시폴\n\n근거: 강의노트 p.47–48\n'세사몰 (sesamol): 참기름에 존재 / 고시폴 (Gossypol): 면실유에 존재, 독성이 강한 물질이므로 정제 시 제거됨'"
+  },
+  {
+   "id": 17,
+   "question": "[p.48] 정제한 대두유에서 산패 전에 풀냄새·콩 비린내가 다시 나는 현상은?",
+   "answer": [
+    "변향",
+    "flavor reversion",
+    "냄새의 복귀현상"
+   ],
+   "explanation": "정답: 변향\n\n근거: 강의노트 p.48\n'유지의 변향 (flavor reversion): 정제한 대두유에서 잘못된 저장으로 산패가 시작되기도 전에 원래의 풀냄새 또는 콩 비린내가 다시 나는 현상'"
+  }
+ ]
+}

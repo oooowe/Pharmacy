@@ -1,0 +1,166 @@
+{
+ "deckId": "foodchem-full-mineral-2",
+ "subject": "식품화학",
+ "title": "C · 전범위 암기 무기질 2 (p.58–61 미량 무기질·가공 중 변화)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[◆ p.58] cysteine, cystine, methionine 등 아미노산·단백질의 구성성분인 무기질은?",
+   "answer": [
+    "S",
+    "황",
+    "sulfur"
+   ],
+   "explanation": "정답: S\n\n근거: 강의노트 p.58\n'황 (Sulfur, S): cysteine, cystine, methionine 등 아미노산, 단백질의 구성성분'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 2,
+   "question": "[◆ p.59] 철이 Fe²⁺와 Fe³⁺ 사이를 쉽게 산화 환원하여 유지나 비타민 C 산화를 촉진하는 작용은?",
+   "answer": [
+    "전이원소 작용",
+    "전이작용",
+    "전이원소"
+   ],
+   "explanation": "정답: 전이원소 작용\n\n근거: 강의노트 p.59\n'전이원소: 제1철인 Fe2+과 제2철인 Fe3+ 이온 사이를 쉽게 산화 환원하여 유지나 비타민 C 산화를 촉진하고 금속 킬레이트 형성'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 3,
+   "question": "[◆ p.59] 사람이 흡수할 수 있는 철은? (제1철 / 제2철)",
+   "answer": "제1철 (Fe²⁺)",
+   "choices": [
+    "제1철 (Fe²⁺)",
+    "제2철 (Fe³⁺)"
+   ],
+   "explanation": "정답: 제1철 (Fe²⁺)\n\n근거: 강의노트 p.59\n'사람이 흡수 할 수 있는 것은 제1철 (Fe2+)이고, 제2철 (Fe3+)은 거의 흡수되지 않음'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 4,
+   "question": "[p.59] 철 결핍증은?",
+   "answer": "빈혈",
+   "explanation": "정답: 빈혈\n\n근거: 강의노트 p.59\n'결핍증: 빈혈'"
+  },
+  {
+   "id": 5,
+   "question": "[◆ p.59] 비타민 C 산화효소, 폴리페놀 산화효소의 성분인 무기질은?",
+   "answer": [
+    "Cu",
+    "구리",
+    "copper"
+   ],
+   "explanation": "정답: Cu\n\n근거: 강의노트 p.59\n'Cu (구리): 연체동물, 갑각류의 혈색소인 헤모시아닌 / 비타민 C 산화효소, 폴리페놀 산화효소'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 6,
+   "question": "[◆ p.59] 췌장 호르몬인 인슐린 생성에 관여하는 무기질은?",
+   "answer": [
+    "Zn",
+    "아연"
+   ],
+   "explanation": "정답: Zn\n\n크롬(Cr)은 '인슐린 작용 강화' — 헷갈리지 말 것.\n\n근거: 강의노트 p.59\n'Zn (아연): 췌장의 호르몬인 인슐린 생성에 관여'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 7,
+   "question": "[◆ p.60] 갑상선 호르몬인 티록신의 구성성분인 무기질은?",
+   "answer": [
+    "I",
+    "요오드",
+    "아이오딘",
+    "iodine"
+   ],
+   "explanation": "정답: I\n\n근거: 강의노트 p.60\n'I (요오드): 갑상선 호르몬인 티록신의 구성성분 / 결핍증: 갑상선 비대증'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 8,
+   "question": "[◆ p.60] pyruvate carboxylase, arginase, glutamine synthetase, superoxide dismutase의 보조인자로 작용하는 무기질은?",
+   "answer": [
+    "Mn",
+    "망간"
+   ],
+   "explanation": "정답: Mn\n\n근거: 강의노트 p.60\n'Mn (망간): pyrubate carboxylase, arginase, glutamine synthetase, superoxide dismutase의 보조인자로 작용'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 9,
+   "question": "[◆ p.60] Glutathione peroxidase의 성분으로 항산화 작용과 비타민 E 절약작용, 암예방을 하는 무기질은?",
+   "answer": [
+    "Se",
+    "셀레늄",
+    "selenium"
+   ],
+   "explanation": "정답: Se\n\n근거: 강의노트 p.60\n'Se (셀레늄): Glutathione peroxidase의 성분 / 항산화 작용 및 비타민 E 절약작용 / 암예방'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 10,
+   "question": "[◆ p.61] 당내성 인자의 필수성분으로 인슐린 작용을 강화하는 무기질은?",
+   "answer": [
+    "Cr",
+    "크롬",
+    "chromium"
+   ],
+   "explanation": "정답: Cr\n\n근거: 강의노트 p.61\n'Cr (크롬): 당내성 인자의 필수성분 / 인슐린 작용 강화하여 탄수화물, 지방질, 단백질 대사에 관여'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 11,
+   "question": "[◆ p.60] 무기질과 기능의 짝이 틀린 것은?",
+   "answer": "Mn – 티록신의 구성성분",
+   "choices": [
+    "I – 티록신의 구성성분",
+    "Se – Glutathione peroxidase의 성분",
+    "Cr – 인슐린 작용 강화",
+    "Mn – 티록신의 구성성분"
+   ],
+   "explanation": "정답: Mn – 티록신의 구성성분\n\n근거: 강의노트 p.60–61\n'I: 티록신 / Se: Glutathione peroxidase / Cr: 인슐린 작용 강화 / Mn: 여러 효소의 보조인자 / F: 충치 억제'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 12,
+   "question": "[p.60] 골다공증 방지, 충치 발생 억제를 하는 무기질은?",
+   "answer": [
+    "F",
+    "불소"
+   ],
+   "explanation": "정답: F\n\n근거: 강의노트 p.60\n'F (불소): 뼈와 치아에 존재 / 골다공증 방지, 충치 발생 억제'"
+  },
+  {
+   "id": 13,
+   "question": "[◆ p.61] 화학적 변화 중 '식물성 색소 고정하여 변색 방지'의 예 두 가지는? (금속: 식품 색소)",
+   "answer": [
+    "Fe, Al: 가지의 안토시아닌, Cu: 완두콩의 클로로필",
+    "Fe, Al: 가지의 안토시아닌Cu: 완두콩의 클로로필",
+    "Cu: 완두콩의 클로로필,Fe, Al: 가지의 안토시아닌",
+    "Cu: 완두콩의 클로로필Fe, Al: 가지의 안토시아닌",
+    "가지,완두콩",
+    "안토시아닌,클로로필"
+   ],
+   "explanation": "정답: Fe, Al: 가지의 안토시아닌, Cu: 완두콩의 클로로필\n\n뜻이 맞으면 '맞은 걸로 처리'.\n\n근거: 강의노트 p.61\n'식물성 색소 고정하여 변색 방지 / 예) Fe, Al: 가지의 안토시아닌 색소 고정 / 예) Cu: 완두콩의 클로로필 고정'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 14,
+   "question": "[◆ p.61] 금속이온 용출 중 살균 작용을 하는 이온 두 가지는?",
+   "answer": [
+    "Ag⁺, Cu²⁺",
+    "Ag⁺Cu²⁺",
+    "Cu²⁺,Ag⁺",
+    "Cu²⁺Ag⁺",
+    "Ag,Cu",
+    "AgCu",
+    "Cu,Ag",
+    "CuAg",
+    "은,구리",
+    "은구리",
+    "구리,은",
+    "구리은"
+   ],
+   "explanation": "정답: Ag⁺, Cu²⁺\n\n근거: 강의노트 p.61\n'Ag+, Cu2+: 살균 작용 / Cu2+: 비타민 C 산화 촉진 / Fe2+, Cu2+: 산화효소 촉진'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 15,
+   "question": "[p.61] 두부 제조에서 단백질을 응고시키는 무기질 두 가지는?",
+   "answer": [
+    "Ca, Mg",
+    "CaMg",
+    "Mg,Ca",
+    "MgCa"
+   ],
+   "explanation": "정답: Ca, Mg\n\n근거: 강의노트 p.61\n'단백질 응고 / 예) Al: 채소나 과실의 설탕 조림시 모양유지 / 예) Ca, Mg: 두부 제조'"
+  }
+ ]
+}

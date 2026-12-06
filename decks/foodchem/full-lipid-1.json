@@ -1,0 +1,385 @@
+{
+ "deckId": "foodchem-full-lipid-1",
+ "subject": "식품화학",
+ "title": "C · 전범위 암기 지방질 1 (p.37–38 분류·구성·지방산)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[p.37] 지방질이 녹는 비극성 유기용매 네 가지는?",
+   "answer": [
+    "ether, chloroform, acetone, benzene",
+    "etherchloroformacetonebenzene",
+    "ether,chloroform,benzene,acetone",
+    "etherchloroformbenzeneacetone",
+    "ether,acetone,chloroform,benzene",
+    "etheracetonechloroformbenzene",
+    "ether,acetone,benzene,chloroform",
+    "etheracetonebenzenechloroform",
+    "ether,benzene,chloroform,acetone",
+    "etherbenzenechloroformacetone",
+    "ether,benzene,acetone,chloroform",
+    "etherbenzeneacetonechloroform",
+    "chloroform,ether,acetone,benzene",
+    "chloroformetheracetonebenzene",
+    "chloroform,ether,benzene,acetone",
+    "chloroformetherbenzeneacetone",
+    "chloroform,acetone,ether,benzene",
+    "chloroformacetoneetherbenzene",
+    "chloroform,acetone,benzene,ether",
+    "chloroformacetonebenzeneether",
+    "chloroform,benzene,ether,acetone",
+    "chloroformbenzeneetheracetone",
+    "chloroform,benzene,acetone,ether",
+    "chloroformbenzeneacetoneether",
+    "acetone,ether,chloroform,benzene",
+    "acetoneetherchloroformbenzene",
+    "acetone,ether,benzene,chloroform",
+    "acetoneetherbenzenechloroform",
+    "acetone,chloroform,ether,benzene",
+    "acetonechloroformetherbenzene",
+    "acetone,chloroform,benzene,ether",
+    "acetonechloroformbenzeneether",
+    "acetone,benzene,ether,chloroform",
+    "acetonebenzeneetherchloroform",
+    "acetone,benzene,chloroform,ether",
+    "acetonebenzenechloroformether",
+    "benzene,ether,chloroform,acetone",
+    "benzeneetherchloroformacetone",
+    "benzene,ether,acetone,chloroform",
+    "benzeneetheracetonechloroform",
+    "benzene,chloroform,ether,acetone",
+    "benzenechloroformetheracetone",
+    "benzene,chloroform,acetone,ether",
+    "benzenechloroformacetoneether",
+    "benzene,acetone,ether,chloroform",
+    "benzeneacetoneetherchloroform",
+    "benzene,acetone,chloroform,ether",
+    "benzeneacetonechloroformether"
+   ],
+   "explanation": "정답: ether, chloroform, acetone, benzene\n\n한국어: 에테르, 클로로포름, 아세톤, 벤젠\n\n근거: 강의노트 p.37\n'물과 같은 극성 용매에는 거의 녹지 않으나 비극성인 유기용매 (ether, chloroform, acetone, benzene)에 녹는 물질'"
+  },
+  {
+   "id": 2,
+   "question": "[★ p.37] 구조에 따른 지방질 분류 세 가지는?",
+   "answer": [
+    "단순지방질, 복합지방질, 유도지방질",
+    "단순지방질복합지방질유도지방질",
+    "단순지방질,유도지방질,복합지방질",
+    "단순지방질유도지방질복합지방질",
+    "복합지방질,단순지방질,유도지방질",
+    "복합지방질단순지방질유도지방질",
+    "복합지방질,유도지방질,단순지방질",
+    "복합지방질유도지방질단순지방질",
+    "유도지방질,단순지방질,복합지방질",
+    "유도지방질단순지방질복합지방질",
+    "유도지방질,복합지방질,단순지방질",
+    "유도지방질복합지방질단순지방질"
+   ],
+   "explanation": "정답: 단순지방질, 복합지방질, 유도지방질\n\n근거: 강의노트 p.37\n'지방질의 분류 – 구조: 단순지방질 / 복합지방질 / 유도지방질'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 3,
+   "question": "[★ p.37] 지방산 + 알코올의 에스테르 화합물인 지방질은?",
+   "answer": [
+    "단순지방질",
+    "simple lipids",
+    "simple lipid"
+   ],
+   "explanation": "정답: 단순지방질\n\n근거: 강의노트 p.37\n'단순지방질 (simple lipids): 지방산+알코올의 에스테르 화합물 / 유지(fats and oil), 왁스류, 스테롤 에스테르'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 4,
+   "question": "[★ p.37] 단순지방질의 종류 세 가지는?",
+   "answer": [
+    "유지, 왁스류, 스테롤 에스테르",
+    "유지왁스류스테롤 에스테르",
+    "유지,스테롤 에스테르,왁스류",
+    "유지스테롤 에스테르왁스류",
+    "왁스류,유지,스테롤 에스테르",
+    "왁스류유지스테롤 에스테르",
+    "왁스류,스테롤 에스테르,유지",
+    "왁스류스테롤 에스테르유지",
+    "스테롤 에스테르,유지,왁스류",
+    "스테롤 에스테르유지왁스류",
+    "스테롤 에스테르,왁스류,유지",
+    "스테롤 에스테르왁스류유지",
+    "fats and oils,waxes,sterol ester",
+    "fats and oilswaxessterol ester",
+    "fats and oils,sterol ester,waxes",
+    "fats and oilssterol esterwaxes",
+    "waxes,fats and oils,sterol ester",
+    "waxesfats and oilssterol ester",
+    "waxes,sterol ester,fats and oils",
+    "waxessterol esterfats and oils",
+    "sterol ester,fats and oils,waxes",
+    "sterol esterfats and oilswaxes",
+    "sterol ester,waxes,fats and oils",
+    "sterol esterwaxesfats and oils",
+    "fats and oils,왁스,sterol ester",
+    "fats and oils왁스sterol ester",
+    "fats and oils,sterol ester,왁스",
+    "fats and oilssterol ester왁스",
+    "왁스,fats and oils,sterol ester",
+    "왁스fats and oilssterol ester",
+    "왁스,sterol ester,fats and oils",
+    "왁스sterol esterfats and oils",
+    "sterol ester,fats and oils,왁스",
+    "sterol esterfats and oils왁스",
+    "sterol ester,왁스,fats and oils",
+    "sterol ester왁스fats and oils"
+   ],
+   "explanation": "정답: 유지, 왁스류, 스테롤 에스테르\n\n근거: 강의노트 p.37\n'단순지방질: 유지(fats and oil), 왁스류, 스테롤 에스테르'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 5,
+   "question": "[★ p.37] 다음 중 단순지방질이 아닌 것은?",
+   "answer": "인지방질",
+   "choices": [
+    "유지",
+    "왁스류",
+    "스테롤 에스테르",
+    "인지방질"
+   ],
+   "explanation": "정답: 인지방질\n\n근거: 강의노트 p.37\n'단순지방질: 유지, 왁스류, 스테롤 에스테르 / 복합지방질: 인지방질, 당지방질, 단백지방질, 황지방질'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 6,
+   "question": "[◆ p.37] 단순지방질 + 다른 원자단이 결합된 지방질과 그 종류 네 가지를 쓰시오.",
+   "answer": [
+    "복합지방질",
+    "인지방질,당지방질,단백지방질,황지방질",
+    "인지방질당지방질단백지방질황지방질",
+    "인지방질,당지방질,황지방질,단백지방질",
+    "인지방질당지방질황지방질단백지방질",
+    "인지방질,단백지방질,당지방질,황지방질",
+    "인지방질단백지방질당지방질황지방질",
+    "인지방질,단백지방질,황지방질,당지방질",
+    "인지방질단백지방질황지방질당지방질",
+    "인지방질,황지방질,당지방질,단백지방질",
+    "인지방질황지방질당지방질단백지방질",
+    "인지방질,황지방질,단백지방질,당지방질",
+    "인지방질황지방질단백지방질당지방질",
+    "당지방질,인지방질,단백지방질,황지방질",
+    "당지방질인지방질단백지방질황지방질",
+    "당지방질,인지방질,황지방질,단백지방질",
+    "당지방질인지방질황지방질단백지방질",
+    "당지방질,단백지방질,인지방질,황지방질",
+    "당지방질단백지방질인지방질황지방질",
+    "당지방질,단백지방질,황지방질,인지방질",
+    "당지방질단백지방질황지방질인지방질",
+    "당지방질,황지방질,인지방질,단백지방질",
+    "당지방질황지방질인지방질단백지방질",
+    "당지방질,황지방질,단백지방질,인지방질",
+    "당지방질황지방질단백지방질인지방질",
+    "단백지방질,인지방질,당지방질,황지방질",
+    "단백지방질인지방질당지방질황지방질",
+    "단백지방질,인지방질,황지방질,당지방질",
+    "단백지방질인지방질황지방질당지방질",
+    "단백지방질,당지방질,인지방질,황지방질",
+    "단백지방질당지방질인지방질황지방질",
+    "단백지방질,당지방질,황지방질,인지방질",
+    "단백지방질당지방질황지방질인지방질",
+    "단백지방질,황지방질,인지방질,당지방질",
+    "단백지방질황지방질인지방질당지방질",
+    "단백지방질,황지방질,당지방질,인지방질",
+    "단백지방질황지방질당지방질인지방질",
+    "황지방질,인지방질,당지방질,단백지방질",
+    "황지방질인지방질당지방질단백지방질",
+    "황지방질,인지방질,단백지방질,당지방질",
+    "황지방질인지방질단백지방질당지방질",
+    "황지방질,당지방질,인지방질,단백지방질",
+    "황지방질당지방질인지방질단백지방질",
+    "황지방질,당지방질,단백지방질,인지방질",
+    "황지방질당지방질단백지방질인지방질",
+    "황지방질,단백지방질,인지방질,당지방질",
+    "황지방질단백지방질인지방질당지방질",
+    "황지방질,단백지방질,당지방질,인지방질",
+    "황지방질단백지방질당지방질인지방질"
+   ],
+   "explanation": "정답: 복합지방질\n\n이름(복합지방질)만 써도, 종류 네 가지만 써도 인정.\n\n근거: 강의노트 p.37\n'복합지방질 (compound lipids): 단순지방질 + 다른 원자단이 결합된 화합물 / 인지방질, 당지방질, 단백지방질, 황지방질'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 7,
+   "question": "[◆ p.37] 단순지방질이나 복합지방질의 가수분해로 얻어지는 지방질은?",
+   "answer": [
+    "유도지방질",
+    "derived lipids"
+   ],
+   "explanation": "정답: 유도지방질\n\n근거: 강의노트 p.37\n'유도지방질 (derived lipids): 단순지방질이나 복합지방질의 가수분해로 얻어지는 것 / 지방산 알코올, 탄화수소, 지용성 색소 및 비타민'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 8,
+   "question": "[◆ p.37] 알칼리에 의한 ester의 가수분해로, 지방산을 알칼리로 중화하는 반응은?",
+   "answer": [
+    "검화",
+    "비누화",
+    "saponification",
+    "검화/비누화"
+   ],
+   "explanation": "정답: 검화\n\n근거: 강의노트 p.37\n'검화/비누화 (Saponification): 알칼리에 의한 ester의 가수분해 → 지방산을 알칼리로 중화하는 반응'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 9,
+   "question": "[◆ p.37] 다음 중 비검화유(알칼리에 의해 가수분해되지 않음)는?",
+   "answer": "스테롤류",
+   "choices": [
+    "유지류",
+    "왁스류",
+    "인지방질",
+    "스테롤류"
+   ],
+   "explanation": "정답: 스테롤류\n\n근거: 강의노트 p.37\n'검화유: 유지류, 왁스류, 인지방질, 당지방질 / 비검화유: 스테롤류, 탄화수소류, 지용성 비타민류'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 10,
+   "question": "[◆ p.37] 비검화유 세 가지는?",
+   "answer": [
+    "스테롤류, 탄화수소류, 지용성 비타민류",
+    "스테롤류탄화수소류지용성 비타민류",
+    "스테롤류,지용성 비타민류,탄화수소류",
+    "스테롤류지용성 비타민류탄화수소류",
+    "탄화수소류,스테롤류,지용성 비타민류",
+    "탄화수소류스테롤류지용성 비타민류",
+    "탄화수소류,지용성 비타민류,스테롤류",
+    "탄화수소류지용성 비타민류스테롤류",
+    "지용성 비타민류,스테롤류,탄화수소류",
+    "지용성 비타민류스테롤류탄화수소류",
+    "지용성 비타민류,탄화수소류,스테롤류",
+    "지용성 비타민류탄화수소류스테롤류"
+   ],
+   "explanation": "정답: 스테롤류, 탄화수소류, 지용성 비타민류\n\n근거: 강의노트 p.37\n'비검화유: 알칼리에 의해서 가수분해되지 않음 / 스테롤류, 탄화수소류, 지용성 비타민류'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 11,
+   "question": "[p.37] 물리적 성상에 따른 지방질 분류 두 가지는?",
+   "answer": [
+    "기름, 지방",
+    "기름지방",
+    "지방,기름",
+    "지방기름",
+    "기름,fat",
+    "기름fat",
+    "fat,기름",
+    "fat기름",
+    "oil,지방",
+    "oil지방",
+    "지방,oil",
+    "지방oil",
+    "oil,fat",
+    "oilfat",
+    "fat,oil",
+    "fatoil"
+   ],
+   "explanation": "정답: 기름, 지방\n\n근거: 강의노트 p.37\n'지방질의 분류 – 물리적 성상: 기름 (Oil) / 지방 (Fat)'"
+  },
+  {
+   "id": 12,
+   "question": "[★ p.37] Triglyceride = 1 (　　) + 3 (　　). 순서대로 쓰시오.",
+   "answer": [
+    "Glycerol, Fatty acids",
+    "GlycerolFatty acids",
+    "Glycerol,지방산",
+    "Glycerol지방산",
+    "글리세롤,Fatty acids",
+    "글리세롤Fatty acids",
+    "글리세롤,지방산",
+    "글리세롤지방산"
+   ],
+   "explanation": "정답: Glycerol, Fatty acids\n\n근거: 강의노트 p.37\n'Triglyceride = 1 Glycerol + 3 Fatty acids (FA) / Triglyceride = ESTERS of glycerol and 3 fatty acids'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 13,
+   "question": "[★ p.37] Triglyceride에서 글리세롤과 지방산 사이의 결합은?",
+   "answer": [
+    "에스테르 결합",
+    "ester",
+    "에스테르",
+    "ester 결합"
+   ],
+   "explanation": "정답: 에스테르 결합\n\n근거: 강의노트 p.37\n'Triglyceride = ESTERS of glycerol and 3 fatty acids'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 14,
+   "question": "[★ p.37] [그리기] 글리세롤 1분자와 지방산 3분자로 Triglyceride가 만들어지는 결합을 그리고 설명하시오. (머릿속으로 그린 뒤 '정답 보기')",
+   "answer": [
+    "에스테르 결합",
+    "에스테르"
+   ],
+   "explanation": "정답: 에스테르 결합\n\n모범답안 (그림을 글로 옮김):\n\n  H₂C–O–CO–R₁\n   |\n   HC–O–CO–R₂      ← 글리세롤 뼈대(C 3개)\n   |\n  H₂C–O–CO–R₃\n\n· 글리세롤의 –OH 3개 + 지방산 3분자의 –COOH(carboxyl기) 가 반응\n· 물(H₂O) 3분자가 빠지면서 에스테르(ester) 결합 3개 형성\n· 1 Glycerol + 3 Fatty acids → Triglyceride + 3 H₂O\n\n채점 핵심어: 글리세롤 1 + 지방산 3 / 에스테르 결합 / 물 3분자 제거\n직접 써 본 뒤 핵심어가 다 들어갔으면 '맞은 걸로 처리'.\n\n근거: 강의노트 p.37\n'Triglyceride = 1 Glycerol + 3 Fatty acids (FA) / ESTERS of glycerol and 3 fatty acids'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 15,
+   "question": "[p.38] 지방산 = 다수의 탄소사슬 + (　　)기",
+   "answer": [
+    "carboxyl",
+    "카르복실",
+    "-COOH",
+    "COOH",
+    "카르복실기",
+    "carboxyl기"
+   ],
+   "explanation": "정답: carboxyl\n\n근거: 강의노트 p.38\n'다수의 탄소사슬 + carboxyl기 (-COOH)'"
+  },
+  {
+   "id": 16,
+   "question": "[◆ p.38] 지방산의 탄소 수는 (짝수 / 홀수)이다.",
+   "answer": "짝수",
+   "choices": [
+    "짝수",
+    "홀수"
+   ],
+   "explanation": "정답: 짝수\n\n근거: 강의노트 p.38\n'지방산의 탄소 수는 짝수이다'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 17,
+   "question": "[p.38] 저급 지방산과 고급 지방산을 나누는 탄소 수 기준은? (저급 Cㅁ 이하, 고급 Cㅁ 이상)",
+   "answer": [
+    "C12, C14",
+    "C12C14",
+    "12,14"
+   ],
+   "explanation": "정답: C12, C14\n\n근거: 강의노트 p.38\n'저급 지방산: C12 이하 / 고급 지방산: C14 이상'"
+  },
+  {
+   "id": 18,
+   "question": "[◆ p.38] 분자 내에 이중결합을 가지고 있지 않은 지방산은?",
+   "answer": [
+    "포화지방산",
+    "saturated fatty acids",
+    "포화"
+   ],
+   "explanation": "정답: 포화지방산\n\n근거: 강의노트 p.38\n'포화지방산 (saturated fatty acids): 분자 내에 이중결합을 가지고 있지 않음 / 불포화지방산: 이중결합을 가지고 있음'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 19,
+   "question": "[◆ p.38] 불포화지방산의 이중결합 형태 두 가지는?",
+   "answer": [
+    "cis, trans",
+    "cistrans",
+    "trans,cis",
+    "transcis"
+   ],
+   "explanation": "정답: cis, trans\n\n한국어: 시스, 트랜스\n\n근거: 강의노트 p.38\n'불포화 지방산의 이중결합은 cis 아니면 trans형 / 대부분은 불안정한 cis형을 취함'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 20,
+   "question": "[◆ p.38] 천연 불포화지방산이 대부분 취하는 형태는?",
+   "answer": "cis형",
+   "choices": [
+    "cis형",
+    "trans형"
+   ],
+   "explanation": "정답: cis형\n\n근거: 강의노트 p.38\n'대부분은 불안정한 cis형을 취함'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 21,
+   "question": "[p.38] 이중결합이 2개 이상 존재할 때 주로 취하는 이중결합 방식은?",
+   "answer": [
+    "비공액형",
+    "non-conjugated",
+    "비공액"
+   ],
+   "explanation": "정답: 비공액형\n\n근거: 강의노트 p.38\n'이중결합 방식: 비공액형 vs. 공액형 (conjugated) / 이중결합이 2개 이상 존재할 때는 주로 비공액형 (non-conjugated)이다.'"
+  }
+ ]
+}
