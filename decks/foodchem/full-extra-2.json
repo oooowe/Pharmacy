@@ -1,0 +1,234 @@
+{
+ "deckId": "foodchem-full-extra-2",
+ "subject": "식품화학",
+ "group": "C · 전범위 암기",
+ "title": "C+ · 보충 2 (B 빈칸 중 C에 없던 것, p.51–70)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[보충] [비타민 · 비타민 E · p.51] ( ? )에 들어갈 말은?\n\n· 1) 화학 구조 및 특성\n▶ （ ? ）의 유도체",
+   "answer": [
+    "Tocol",
+    "토콜"
+   ],
+   "explanation": "정답: Tocol (토콜)\n인정하는 답: Tocol / 토콜\n\n노트 원문 (빈칸 채움):\n· 1) 화학 구조 및 특성\n▶ 「Tocol」의 유도체\n\n근거: 강의노트 p.51 (교수님 빈칸)"
+  },
+  {
+   "id": 2,
+   "question": "[보충] [비타민 · 비타민 E · p.51] ①에 들어갈 말은?\n\n· 1) 화학 구조 및 특성\n▶ （①）+（②）",
+   "answer": [
+    "Chromanol ring",
+    "크로마놀 고리"
+   ],
+   "explanation": "정답: Chromanol ring (크로마놀 고리)\n인정하는 답: Chromanol ring / 크로마놀 고리\n같은 줄 빈칸 정답: ① Chromanol ring (크로마놀 고리), ② phytyl group (피틸기)\n\n노트 원문 (빈칸 채움):\n· 1) 화학 구조 및 특성\n▶ 「Chromanol ring」+「phytyl group」\n\n근거: 강의노트 p.51 (교수님 빈칸)"
+  },
+  {
+   "id": 3,
+   "question": "[보충] [비타민 · 비타민 E · p.51] ②에 들어갈 말은?\n\n· 1) 화학 구조 및 특성\n▶ （①）+（②）",
+   "answer": [
+    "phytyl group",
+    "피틸기"
+   ],
+   "explanation": "정답: phytyl group (피틸기)\n인정하는 답: phytyl group / 피틸기\n같은 줄 빈칸 정답: ① Chromanol ring (크로마놀 고리), ② phytyl group (피틸기)\n\n노트 원문 (빈칸 채움):\n· 1) 화학 구조 및 특성\n▶ 「Chromanol ring」+「phytyl group」\n\n근거: 강의노트 p.51 (교수님 빈칸)"
+  },
+  {
+   "id": 4,
+   "question": "[보충] [비타민 · p.51] ( ? )에 들어갈 말은?\n\n▶ 산화방지 효과: （ ? ）\n   · 2) 안정성\n   · 순수한 비타민 E는 산소, 열, 광선에 비교적 안정\n   · 불포화지방산과 공존시 산화에 영향을 주는 요인에 의해서 분해",
+   "answer": [
+    "δ- > γ- > β- > α-tocopherol",
+    "델타- > 감마- > 베타- > 알파-tocopherol",
+    "델타  > 감마  > 베타  > 알파 tocopherol",
+    "델타 > 감마 > 베타 > 알파tocopherol",
+    "δ > γ > β > αtocopherol",
+    "델타 > 감마 > 베타 > 알파 토코페롤"
+   ],
+   "explanation": "정답: δ- > γ- > β- > α-tocopherol (델타 > 감마 > 베타 > 알파 토코페롤)\n인정하는 답: δ- > γ- > β- > α-tocopherol / 델타- > 감마- > 베타- > 알파-tocopherol / 델타  > 감마  > 베타  > 알파 tocopherol / 델타 > 감마 > 베타 > 알파 토코페롤\n\n노트 원문 (빈칸 채움):\n▶ 산화방지 효과: 「δ- > γ- > β- > α-tocopherol」\n   · 2) 안정성\n   · 순수한 비타민 E는 산소, 열, 광선에 비교적 안정\n   · 불포화지방산과 공존시 산화에 영향을 주는 요인에 의해서 분해\n\n근거: 강의노트 p.51 (교수님 빈칸)"
+  },
+  {
+   "id": 5,
+   "question": "[보충] [비타민 · 산화방지 효과: δ- > γ- > β- > α-tocopherol · p.51] ( ? )에 들어갈 말은?\n\n· 3) 생리적 기능\n▶ 단위:（ ? ）= 1 I.U.",
+   "answer": [
+    "α-tocopherol 1 mg",
+    "알파-tocopherol 1 mg",
+    "알파 tocopherol 1 mg",
+    "알파tocopherol 1 mg",
+    "αtocopherol 1 mg",
+    "알파 토코페롤 1 mg"
+   ],
+   "explanation": "정답: α-tocopherol 1 mg (알파 토코페롤 1 mg)\n인정하는 답: α-tocopherol 1 mg / 알파-tocopherol 1 mg / 알파 tocopherol 1 mg / 알파 토코페롤 1 mg\n\n노트 원문 (빈칸 채움):\n· 3) 생리적 기능\n▶ 단위:「α-tocopherol 1 mg」= 1 I.U.\n\n근거: 강의노트 p.51 (교수님 빈칸)"
+  },
+  {
+   "id": 6,
+   "question": "[보충] [비타민 · 비타민 K · p.51] ( ? )에 들어갈 말은?\n\n· 3) 생리적 기능\n▶ 결핍증:（ ? ）",
+   "answer": [
+    "혈액응고 지연"
+   ],
+   "explanation": "정답: 혈액응고 지연\n\n노트 원문 (빈칸 채움):\n· 3) 생리적 기능\n▶ 결핍증:「혈액응고 지연」\n\n근거: 강의노트 p.51 (교수님 빈칸)"
+  },
+  {
+   "id": 7,
+   "question": "[보충] [비타민 · 티아민(비타민 B₁) · p.52] ( ? )에 들어갈 말은?\n\n· 1) 화학 구조 및 특성\n▶ Thiamin (티아민):（ ? ）",
+   "answer": [
+    "함유황성 아민"
+   ],
+   "explanation": "정답: 함유황성 아민\n\n노트 원문 (빈칸 채움):\n· 1) 화학 구조 및 특성\n▶ Thiamin (티아민):「함유황성 아민」\n\n근거: 강의노트 p.52 (교수님 빈칸)"
+  },
+  {
+   "id": 8,
+   "question": "[보충] [비타민 · 티아민(비타민 B₁) · p.52] ( ? )에 들어갈 말은?\n\n· 2) 안정성\n▶ （ ? ）에 매우 불안정\n   · pH, 온도, 이온강도, 금속이온 존재에 영향을 받음",
+   "answer": [
+    "수용액"
+   ],
+   "explanation": "정답: 수용액\n\n노트 원문 (빈칸 채움):\n· 2) 안정성\n▶ 「수용액」에 매우 불안정\n   · pH, 온도, 이온강도, 금속이온 존재에 영향을 받음\n\n근거: 강의노트 p.52 (교수님 빈칸)"
+  },
+  {
+   "id": 9,
+   "question": "[보충] [비타민 · 리보플라빈 (비타민 B₂) · p.53] ( ? )에 들어갈 말은?\n\n· 4) 급원식품\n▶ （ ? ）, 간, 어류, 효모, 달걀, 채소",
+   "answer": [
+    "우유, 유제품",
+    "유제품, 우유"
+   ],
+   "explanation": "정답: 우유, 유제품\n인정하는 답: 우유, 유제품 / 유제품, 우유\n\n노트 원문 (빈칸 채움):\n· 4) 급원식품\n▶ 「우유, 유제품」, 간, 어류, 효모, 달걀, 채소\n\n근거: 강의노트 p.53 (교수님 빈칸)"
+  },
+  {
+   "id": 10,
+   "question": "[보충] [무기질 · 비타민 C · p.56] ( ? )에 들어갈 말은?\n\n· 무기질의 정의\n▶ 식품에서（ ? ）을 제거한 성분",
+   "answer": [
+    "유기물과 수분"
+   ],
+   "explanation": "정답: 유기물과 수분\n\n노트 원문 (빈칸 채움):\n· 무기질의 정의\n▶ 식품에서「유기물과 수분」을 제거한 성분\n\n근거: 강의노트 p.56 (교수님 빈칸)"
+  },
+  {
+   "id": 11,
+   "question": "[보충] [무기질 · 비타민 C · p.56] ( ? )에 들어갈 말은?\n\n· 무기질의 정의\n▶ （ ? ）을 제외한 나머지 원소",
+   "answer": [
+    "C, H, O, N",
+    "C, H, N, O",
+    "C, O, H, N",
+    "C, O, N, H",
+    "C, N, H, O",
+    "C, N, O, H",
+    "H, C, O, N",
+    "H, C, N, O",
+    "H, O, C, N",
+    "H, O, N, C",
+    "H, N, C, O",
+    "H, N, O, C",
+    "O, C, H, N",
+    "O, C, N, H",
+    "O, H, C, N",
+    "O, H, N, C",
+    "O, N, C, H",
+    "O, N, H, C",
+    "N, C, H, O",
+    "N, C, O, H",
+    "N, H, C, O",
+    "N, H, O, C",
+    "N, O, C, H",
+    "N, O, H, C"
+   ],
+   "explanation": "정답: C, H, O, N\n인정하는 답: C, H, O, N / C, H, N, O / C, O, H, N / C, O, N, H / C, N, H, O / C, N, O, H / H, C, O, N / H, C, N, O 등\n\n노트 원문 (빈칸 채움):\n· 무기질의 정의\n▶ 「C, H, O, N」을 제외한 나머지 원소\n\n근거: 강의노트 p.56 (교수님 빈칸)"
+  },
+  {
+   "id": 12,
+   "question": "[보충] [무기질 · 무기질의 분류 · p.56] ( ? )에 들어갈 말은?\n\n· 무기질의 분류\n· 미량 무기질 (micromineral)\n▶ （ ? ）등",
+   "answer": [
+    "Fe, I, Mn (망간), Cu, Zn, Co, F (불소), Se (셀레늄)",
+    "Fe, I, Mn",
+    "망간), Cu, Zn, Co, F (불소), Se (셀레늄",
+    "Fe, I, Mn망간), Cu, Zn, Co, F (불소), Se (셀레늄",
+    "Fe, Mn, I",
+    "I, Fe, Mn",
+    "I, Mn, Fe",
+    "Mn, Fe, I",
+    "Mn, I, Fe"
+   ],
+   "explanation": "정답: Fe, I, Mn (망간), Cu, Zn, Co, F (불소), Se (셀레늄)\n인정하는 답: Fe, I, Mn (망간), Cu, Zn, Co, F (불소), Se (셀레늄) / Fe, I, Mn / 망간), Cu, Zn, Co, F (불소), Se (셀레늄 / Fe, Mn, I / I, Fe, Mn / I, Mn, Fe / Mn, Fe, I / Mn, I, Fe\n\n노트 원문 (빈칸 채움):\n· 무기질의 분류\n· 미량 무기질 (micromineral)\n▶ 「Fe, I, Mn (망간), Cu, Zn, Co, F (불소), Se (셀레늄)」등\n\n근거: 강의노트 p.56 (교수님 빈칸)"
+  },
+  {
+   "id": 13,
+   "question": "[보충] [무기질 · 칼슘 (Calcium, Ca) · p.57] ( ? )에 들어갈 말은?\n\n· 칼슘 (Calcium, Ca)\n· 1) 분포\n▶ 1%는（ ? ）중에 분포",
+   "answer": [
+    "혈액과 근육"
+   ],
+   "explanation": "정답: 혈액과 근육\n\n노트 원문 (빈칸 채움):\n· 칼슘 (Calcium, Ca)\n· 1) 분포\n▶ 1%는「혈액과 근육」중에 분포\n\n근거: 강의노트 p.57 (교수님 빈칸)"
+  },
+  {
+   "id": 14,
+   "question": "[보충] [무기질 · Fe (철, Iron) · p.59] ( ? )에 들어갈 말은?\n\n· Fe (철, Iron)\n· 일부는 철효소 (iron enzyme)에 존재\n▶ （ ? ）: 활성에 철을 필요로 하는 효소",
+   "answer": [
+    "철효소"
+   ],
+   "explanation": "정답: 철효소\n\n노트 원문 (빈칸 채움):\n· Fe (철, Iron)\n· 일부는 철효소 (iron enzyme)에 존재\n▶ 「철효소」: 활성에 철을 필요로 하는 효소\n\n근거: 강의노트 p.59 (교수님 빈칸)"
+  },
+  {
+   "id": 15,
+   "question": "[보충] [무기질 · Fe (철, Iron) · p.59] ( ? )에 들어갈 말은?\n\n· Fe (철, Iron)\n· 일부는 철효소 (iron enzyme)에 존재\n▶ 대부분（ ? ）",
+   "answer": [
+    "산화/환원 효소"
+   ],
+   "explanation": "정답: 산화/환원 효소\n\n노트 원문 (빈칸 채움):\n· Fe (철, Iron)\n· 일부는 철효소 (iron enzyme)에 존재\n▶ 대부분「산화/환원 효소」\n\n근거: 강의노트 p.59 (교수님 빈칸)"
+  },
+  {
+   "id": 16,
+   "question": "[보충] [효소 · 효소 (Enzyme) · p.62] ( ? )에 들어갈 말은?\n\n· (1) 단백질\n▶ 단백질로만 이루어진 （ ? ）",
+   "answer": [
+    "단순단백질 효소"
+   ],
+   "explanation": "정답: 단순단백질 효소\n\n노트 원문 (빈칸 채움):\n· (1) 단백질\n▶ 단백질로만 이루어진 「단순단백질 효소」\n\n근거: 강의노트 p.62 (노트에 빈칸이 없어 핵심어를 골라 비움)"
+  },
+  {
+   "id": 17,
+   "question": "[보충] [효소 · 식품과 효소 · p.64] ( ? )에 들어갈 말은?\n\n· 1. Lypoxygenase (linoleate: oxygen oxidoreductase)\n▶ （ ? ）의 원인",
+   "answer": [
+    "생콩이나 콩나물 비린 내"
+   ],
+   "explanation": "정답: 생콩이나 콩나물 비린 내\n\n노트 원문 (빈칸 채움):\n· 1. Lypoxygenase (linoleate: oxygen oxidoreductase)\n▶ 「생콩이나 콩나물 비린 내」의 원인\n\n근거: 강의노트 p.64 (노트에 빈칸이 없어 핵심어를 골라 비움)"
+  },
+  {
+   "id": 18,
+   "question": "[보충] [식품의 색 · Chlorophyll (엽록소) · p.65] ①에 들어갈 말은?\n\n· Chlorophyll (엽록소)\n· 알칼리와의 반응\n▶ →（①）(（②）, 가용성)",
+   "answer": [
+    "클로로필 염"
+   ],
+   "explanation": "정답: 클로로필 염\n같은 줄 빈칸 정답: ① 클로로필 염, ② 청녹색\n\n노트 원문 (빈칸 채움):\n· Chlorophyll (엽록소)\n· 알칼리와의 반응\n▶ →「클로로필 염」(「청녹색」, 가용성)\n\n근거: 강의노트 p.65 (교수님 빈칸)"
+  },
+  {
+   "id": 19,
+   "question": "[보충] [식품의 색 · Carotenoid · p.66] ( ? )에 들어갈 말은?\n\n· Carotenoid\n▶ 녹황색, 오렌지색, 붉은색을 띠는（ ? ）",
+   "answer": [
+    "지용성 식물 색소"
+   ],
+   "explanation": "정답: 지용성 식물 색소\n\n노트 원문 (빈칸 채움):\n· Carotenoid\n▶ 녹황색, 오렌지색, 붉은색을 띠는「지용성 식물 색소」\n\n근거: 강의노트 p.66 (교수님 빈칸)"
+  },
+  {
+   "id": 20,
+   "question": "[보충] [식품의 색 · Flavonoid · p.67] ( ? )에 들어갈 말은?\n\n· Flavonoid\n· Tannin\n▶ 탄닌의 산화 생성물 →（ ? ）",
+   "answer": [
+    "짙은 갈색, 흑색, 홍색",
+    "짙은 갈색, 홍색, 흑색",
+    "흑색, 짙은 갈색, 홍색",
+    "흑색, 홍색, 짙은 갈색",
+    "홍색, 짙은 갈색, 흑색",
+    "홍색, 흑색, 짙은 갈색"
+   ],
+   "explanation": "정답: 짙은 갈색, 흑색, 홍색\n인정하는 답: 짙은 갈색, 흑색, 홍색 / 짙은 갈색, 홍색, 흑색 / 흑색, 짙은 갈색, 홍색 / 흑색, 홍색, 짙은 갈색 / 홍색, 짙은 갈색, 흑색 / 홍색, 흑색, 짙은 갈색\n\n노트 원문 (빈칸 채움):\n· Flavonoid\n· Tannin\n▶ 탄닌의 산화 생성물 →「짙은 갈색, 흑색, 홍색」\n\n근거: 강의노트 p.67 (교수님 빈칸)"
+  },
+  {
+   "id": 21,
+   "question": "[보충] [식품의 색 · Flavonoid · p.67] ( ? )에 들어갈 말은?\n\n· Flavonoid\n· Tannin\n▶ （ ? ）등의 금속이온과 반응하여 복합체 형성",
+   "answer": [
+    "철"
+   ],
+   "explanation": "정답: 철\n\n노트 원문 (빈칸 채움):\n· Flavonoid\n· Tannin\n▶ 「철」등의 금속이온과 반응하여 복합체 형성\n\n근거: 강의노트 p.67 (교수님 빈칸)"
+  },
+  {
+   "id": 22,
+   "question": "[보충] [갈변 · Caramelization · p.70] ①에 들어갈 말은?\n\n· Caramelization\n· 초기단계\n▶ –（①）+（②）→ aldose형의 환원당 → ketose형",
+   "answer": [
+    "환원당"
+   ],
+   "explanation": "정답: 환원당\n같은 줄 빈칸 정답: ① 환원당, ② 가열\n\n노트 원문 (빈칸 채움):\n· Caramelization\n· 초기단계\n▶ –「환원당」+「가열」→ aldose형의 환원당 → ketose형\n\n근거: 강의노트 p.70 (교수님 빈칸)"
+  }
+ ]
+}

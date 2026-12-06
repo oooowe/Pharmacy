@@ -1,7 +1,9 @@
 // 홈 화면은 두 가지 모양이 있다.
 //   - 과목 선택 화면(subject 없음): 과목 목록 + 기록 백업 버튼 + 형식 오류 경고
 //   - 과목 페이지(subject 있음): 그 과목의 덱 목록. 덱을 클릭하면 퀴즈 시작
-// 어느 과목을 보여줄지는 main.js가 주소의 #과목명 을 읽어서 정해준다.
+//     덱 파일에 "group"(묶음 이름)이 있는 과목은 한 단계 더 나눈다:
+//     과목 페이지 = 묶음 목록(+ 묶음 없는 덱) → 묶음을 누르면 그 묶음의 덱 목록
+// 어느 과목·묶음을 보여줄지는 main.js가 주소의 #과목명/묶음 을 읽어서 정해준다.
 
 import { getDeckSummary, exportAll, importAll } from "../storage.js";
 
@@ -9,13 +11,23 @@ import { getDeckSummary, exportAll, importAll } from "../storage.js";
 //   - { path, fatal }                                  → 덱 전체 제외, 경고로만 표시
 //   - { path, deck, questionErrors, validQuestions }    → 정상 표시 대상 (문제별 오류는 있을 수 있음)
 // subject: 보여줄 과목명. 없거나 존재하지 않는 과목이면 과목 선택 화면을 그린다.
-// callbacks: { onSelectSubject(subject|null), onSelectDeck(entry), onImported() }
-export function renderHome(container, entries, subject, callbacks) {
+// group: 보여줄 묶음 이름. 없거나 그 과목에 없는 묶음이면 과목 페이지를 그린다.
+// callbacks: { onSelectSubject(subject|null, group?), onSelectDeck(entry), onImported() }
+export function renderHome(container, entries, subject, group, callbacks) {
   container.innerHTML = "";
   const bySubject = groupBySubject(entries);
 
   if (subject && bySubject.has(subject)) {
-    renderSubjectPage(container, subject, bySubject.get(subject), callbacks);
+    const decks = bySubject.get(subject);
+    const byGroup = groupByGroup(decks);
+    if (group && byGroup.has(group)) {
+      // 묶음 페이지: "← 과목명" 으로 돌아간다
+      renderDeckPage(container, group, `← ${subject}`, () => callbacks.onSelectSubject(subject), byGroup.get(group), callbacks);
+    } else if (byGroup.size > 0) {
+      renderGroupPage(container, subject, byGroup, decks.filter((e) => !e.deck.group), callbacks);
+    } else {
+      renderDeckPage(container, subject, "← 과목 목록", () => callbacks.onSelectSubject(null), decks, callbacks);
+    }
     return;
   }
 
@@ -40,44 +52,84 @@ function groupBySubject(entries) {
   return bySubject;
 }
 
+// 한 과목의 덱들을 묶음(deck.group)별로 나눈다. 묶음이 없는 덱은 넣지 않는다.
+// 묶음 순서도 index.json에 처음 나온 순서를 따른다.
+function groupByGroup(decks) {
+  const byGroup = new Map();
+  for (const e of decks.filter((e) => e.deck.group)) {
+    if (!byGroup.has(e.deck.group)) byGroup.set(e.deck.group, []);
+    byGroup.get(e.deck.group).push(e);
+  }
+  return byGroup;
+}
+
+// 묶음이 있는 과목의 페이지: 묶음 목록(덱 수·문제 수) + 묶음 없는 덱은 그 아래에 그대로.
+function renderGroupPage(container, subject, byGroup, ungrouped, callbacks) {
+  appendBackAndHeading(container, subject, "← 과목 목록", () => callbacks.onSelectSubject(null));
+
+  const list = document.createElement("ul");
+  list.className = "deck-list subject-list";
+  for (const [group, decks] of byGroup) {
+    list.appendChild(renderCountItem(group, decks, () => callbacks.onSelectSubject(subject, group)));
+  }
+  container.appendChild(list);
+
+  if (ungrouped.length > 0) {
+    const rest = document.createElement("ul");
+    rest.className = "deck-list";
+    for (const e of ungrouped) rest.appendChild(renderDeckItem(e, callbacks));
+    container.appendChild(rest);
+  }
+}
+
+// 이름 + "덱 N개 · M문제" 한 줄짜리 목록 항목 (과목 목록·묶음 목록이 같이 쓴다)
+function renderCountItem(name, decks, onClick) {
+  const item = document.createElement("li");
+  item.className = "deck-item";
+
+  const titleEl = document.createElement("div");
+  titleEl.className = "deck-title";
+  titleEl.textContent = name;
+
+  const countEl = document.createElement("div");
+  countEl.className = "deck-count";
+  const questionCount = decks.reduce((n, e) => n + e.validQuestions.length, 0);
+  countEl.textContent = `덱 ${decks.length}개 · ${questionCount}문제`;
+
+  item.appendChild(titleEl);
+  item.appendChild(countEl);
+  item.addEventListener("click", onClick);
+  return item;
+}
+
 // 과목 선택 화면의 과목 목록. 과목마다 덱 수와 문제 수를 보여준다.
 function renderSubjectList(container, bySubject, callbacks) {
   const list = document.createElement("ul");
   list.className = "deck-list subject-list";
 
   for (const [subject, decks] of bySubject) {
-    const item = document.createElement("li");
-    item.className = "deck-item";
-
-    const titleEl = document.createElement("div");
-    titleEl.className = "deck-title";
-    titleEl.textContent = subject;
-
-    const countEl = document.createElement("div");
-    countEl.className = "deck-count";
-    const questionCount = decks.reduce((n, e) => n + e.validQuestions.length, 0);
-    countEl.textContent = `덱 ${decks.length}개 · ${questionCount}문제`;
-
-    item.appendChild(titleEl);
-    item.appendChild(countEl);
-    item.addEventListener("click", () => callbacks.onSelectSubject(subject));
-    list.appendChild(item);
+    list.appendChild(renderCountItem(subject, decks, () => callbacks.onSelectSubject(subject)));
   }
   container.appendChild(list);
 }
 
-// 과목 페이지: 위쪽에 "← 과목 목록" 버튼, 그 아래 과목 이름과 덱 목록.
-function renderSubjectPage(container, subject, decks, callbacks) {
+// 위쪽 뒤로가기 버튼 + 제목
+function appendBackAndHeading(container, title, backLabel, onBack) {
   const backBtn = document.createElement("button");
   backBtn.type = "button";
   backBtn.className = "back-button";
-  backBtn.textContent = "← 과목 목록";
-  backBtn.addEventListener("click", () => callbacks.onSelectSubject(null));
+  backBtn.textContent = backLabel;
+  backBtn.addEventListener("click", onBack);
   container.appendChild(backBtn);
 
   const heading = document.createElement("h1");
-  heading.textContent = subject;
+  heading.textContent = title;
   container.appendChild(heading);
+}
+
+// 덱 목록 페이지(과목 페이지 또는 묶음 페이지): 뒤로가기 버튼, 제목, 덱 목록.
+function renderDeckPage(container, title, backLabel, onBack, decks, callbacks) {
+  appendBackAndHeading(container, title, backLabel, onBack);
 
   const list = document.createElement("ul");
   list.className = "deck-list";

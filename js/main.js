@@ -49,17 +49,25 @@ function buildDeckEntries(loadResults) {
 
 let deckEntries = [];
 
-// 지금 보고 있는 과목은 주소 끝의 #과목명 에 담는다.
-// 이렇게 하면 과목 페이지를 즐겨찾기할 수 있고, 브라우저 뒤로가기로 과목 목록에 돌아갈 수 있다.
-function currentSubject() {
-  return decodeURIComponent(location.hash.slice(1)) || null;
+// 지금 보고 있는 과목(과 묶음)은 주소 끝의 #과목명 또는 #과목명/묶음 에 담는다.
+// 이렇게 하면 과목·묶음 페이지를 즐겨찾기할 수 있고, 브라우저 뒤로가기로 한 단계씩 돌아갈 수 있다.
+// 과목명·묶음 이름 속의 "/"는 encodeURIComponent가 %2F로 바꾸므로, 날것의 "/"로 둘을 나눠도 안전하다.
+function currentRoute() {
+  const [subjectPart, groupPart] = location.hash.slice(1).split("/");
+  return {
+    subject: subjectPart ? decodeURIComponent(subjectPart) : null,
+    group: groupPart ? decodeURIComponent(groupPart) : null,
+  };
 }
 
 function showHome() {
-  renderHome(app, deckEntries, currentSubject(), {
+  const { subject, group } = currentRoute();
+  renderHome(app, deckEntries, subject, group, {
     // 주소만 바꾸면 아래 hashchange 처리기가 화면을 다시 그린다.
-    onSelectSubject: (subject) => {
-      location.hash = subject ? encodeURIComponent(subject) : "";
+    // group을 주면 과목 안의 묶음(예: 식품화학 → C · 전범위 암기)으로 들어간다.
+    onSelectSubject: (subject, group = null) => {
+      if (!subject) location.hash = "";
+      else location.hash = encodeURIComponent(subject) + (group ? "/" + encodeURIComponent(group) : "");
     },
     onSelectDeck: showQuiz,
     onImported: showHome,
@@ -67,7 +75,7 @@ function showHome() {
   window.scrollTo(0, 0);
 }
 
-// 뒤로가기·앞으로가기 또는 과목 클릭으로 #과목명 이 바뀌면 홈 화면을 다시 그린다.
+// 뒤로가기·앞으로가기 또는 과목·묶음 클릭으로 #과목명(/묶음) 이 바뀌면 홈 화면을 다시 그린다.
 window.addEventListener("hashchange", () => {
   if (deckEntries.length > 0) showHome();
 });
