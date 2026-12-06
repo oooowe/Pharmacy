@@ -33,6 +33,20 @@
     "foodeng/r1-14-adsorption.json",
     "haccp/past-2025.json",
     "haccp/past-2024.json",
-    "haccp/past-2023.json"
+    "haccp/past-2023.json",
+    "foodeng/r2-01-grinding.json",
+    "foodeng/r2-02-powder-mills.json",
+    "foodeng/r2-03-mills-mixing.json",
+    "foodeng/r2-04-mixers-agitators.json",
+    "foodeng/r2-05-power-emulsion.json",
+    "foodeng/r2-06-sedimentation.json",
+    "foodeng/r2-07-cleaning.json",
+    "foodeng/r2-08-centrifuge-filtration.json",
+    "foodeng/r2-09-filters-membrane.json",
+    "foodeng/r2-10-membrane-tech.json",
+    "foodeng/r2-11-fouling-dialysis.json",
+    "foodeng/r2-12-ionexchange-extraction.json",
+    "foodeng/r2-13-solvent.json",
+    "foodeng/r2-14-adsorption.json"
   ]
 }

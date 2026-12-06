@@ -37,6 +37,11 @@ def S(q, answers, why=""):
     return ("s", q, answers, why)
 
 
+def OX(statement, ok, why=""):
+    """O/X 문항: ok=True면 정답 O. X 문항의 why에는 바른 문장을 적는다"""
+    return ("ox", statement, ok, why)
+
+
 def C(unit, name, core, lec, kw, qs):
     return dict(unit=unit, name=name, core=core, lec=lec, kw=kw, qs=qs)
 
@@ -81,7 +86,13 @@ def build(concepts):
         src = f"출처: {label}" + (f" p.{p}" if p else "")
         tag = f"{c['unit']} · {c['name']}"
         for item in c["qs"]:
-            if item[0] == "m":
+            if item[0] == "ox":
+                _, st, ok, why = item
+                ans = "O" if ok else "X"
+                body = (f"\n\n바른 문장: {why}" if why else "") if not ok else (f"\n\n{why}" if why else "\n\n옳은 문장이다.")
+                expl = f"정답: {ans}{body}\n\n{src}\n\n핵심: {c['core']}"
+                out.append({"question": f"[{tag}] 옳으면 O, 틀리면 X\n\n{st}", "choices": ["O", "X"], "answer": ans, "explanation": expl})
+            elif item[0] == "m":
                 _, q, ans, wrongs, why = item
                 expl = f"정답: {ans}" + (f"\n\n{why}" if why else "") + f"\n\n{src}\n\n핵심: {c['core']}"
                 out.append({"question": f"[{tag}] {q}", "choices": [ans] + list(wrongs), "answer": ans, "explanation": expl})

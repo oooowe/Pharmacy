@@ -27,9 +27,10 @@ DECKS = [
     ("r1-14-adsorption.json", "1회전 · 24강 흡착", Cc.D14),
 ]
 
-total = 0
-for i, (fname, title, concepts) in enumerate(DECKS, 1):
-    deck = make(fname, f"foodeng-r1-{i:02d}", title, concepts)
-    total += len(deck["questions"])
-save_cache()
-print(f"합계 {total}문항, 개념 {sum(len(d[2]) for d in DECKS)}개")
+if __name__ == "__main__":
+    total = 0
+    for i, (fname, title, concepts) in enumerate(DECKS, 1):
+        deck = make(fname, f"foodeng-r1-{i:02d}", title, concepts)
+        total += len(deck["questions"])
+    save_cache()
+    print(f"합계 {total}문항, 개념 {sum(len(d[2]) for d in DECKS)}개")
