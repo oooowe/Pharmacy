@@ -5,7 +5,7 @@
 //     과목 페이지 = 묶음 목록(+ 묶음 없는 덱) → 묶음을 누르면 그 묶음의 덱 목록
 // 어느 과목·묶음을 보여줄지는 main.js가 주소의 #과목명/묶음 을 읽어서 정해준다.
 
-import { getDeckSummary, exportAll, importAll } from "../storage.js";
+import { getDeckSummary, getDeckLastPlayed, exportAll, importAll } from "../storage.js";
 
 // entries: main.js의 buildDeckEntries()가 만든 배열.
 //   - { path, fatal }                                  → 덱 전체 제외, 경고로만 표시
@@ -105,10 +105,10 @@ function renderCountItem(name, decks, onClick) {
 }
 
 // 주어진 덱들 중 가장 최근에 푼 시각을 "마지막 풀이 12월 6일(토) 16:30 · 오늘" 한 줄로 만든다.
-// 한 번도 안 풀었으면 null (줄을 아예 안 그림).
+// 중간에 그만둔 덱도 포함. 한 번도 안 풀었으면 null (줄을 아예 안 그림).
 function renderWhenLine(deckIds) {
   const times = deckIds
-    .map((id) => getDeckSummary(id).recent?.finishedAt)
+    .map((id) => getDeckLastPlayed(id))
     .filter(Boolean)
     .map((t) => new Date(t))
     .filter((d) => !Number.isNaN(d.getTime()));
@@ -288,7 +288,8 @@ function renderScoreLine(deckId) {
   line.className = "deck-score";
 
   if (!recent) {
-    line.textContent = "아직 풀지 않음";
+    // 끝까지 푼 적은 없지만 몇 문제 푼 기록이 있으면 '중간까지 풂'으로 구분한다.
+    line.textContent = getDeckLastPlayed(deckId) ? "중간까지 풂 (끝까지 풀면 점수 기록)" : "아직 풀지 않음";
     return line;
   }
 
