@@ -310,7 +310,7 @@ for key, name, a, b in GROUPS:
         pages = f"p.{part[0]['page']}–{part[-1]['page']}"
         suffix = f"-{k + 1}" if n > 1 else ""
         title = f"B · 노트 빈칸 {name}{'(직접 고른 빈칸)' if key == 'enzyme' else ''}{f' {k + 1}' if n > 1 else ''} ({pages})"
-        deck = {"deckId": f"foodchem-notes-{key}{suffix}", "subject": "식품화학", "title": title,
+        deck = {"deckId": f"foodchem-notes-{key}{suffix}", "subject": "식품화학", "group": "B · 노트 빈칸", "title": title,
                 "questions": [{"id": m + 1, "question": q["question"], "answer": q["answer"], "explanation": q["explanation"]}
                               for m, q in enumerate(part)]}
         fn = f"notes-{key}{suffix}.json"

@@ -111,4 +111,4 @@ def deck(deck_id, title, items):
         it = dict(it)
         it["id"] = i
         qs.append({k: it[k] for k in ("id", "question", "answer", "choices", "explanation") if k in it})
-    return {"deckId": deck_id, "subject": "식품화학", "title": title, "questions": qs}
+    return {"deckId": deck_id, "subject": "식품화학", "group": "C · 전범위 암기", "title": title, "questions": qs}

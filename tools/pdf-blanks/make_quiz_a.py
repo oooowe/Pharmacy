@@ -146,7 +146,7 @@ def save(name, deck_id, title, qs):
     for i, q in enumerate(qs, 1):
         q["id"] = i
     qs = [{"id": q["id"], **{k: v for k, v in q.items() if k != "id"}} for q in qs]
-    deck = {"deckId": deck_id, "subject": "식품화학", "title": title, "questions": qs}
+    deck = {"deckId": deck_id, "subject": "식품화학", "group": "A · 교수님 퀴즈 원문", "title": title, "questions": qs}
     path = os.path.join(OUT, name)
     json.dump(deck, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(path, len(qs), "문항")
