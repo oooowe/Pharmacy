@@ -98,8 +98,38 @@ function renderCountItem(name, decks, onClick) {
 
   item.appendChild(titleEl);
   item.appendChild(countEl);
+  const when = renderWhenLine(decks.map((e) => e.deck.deckId));
+  if (when) item.appendChild(when);
   item.addEventListener("click", onClick);
   return item;
+}
+
+// 주어진 덱들 중 가장 최근에 푼 시각을 "마지막 풀이 12월 6일(토) 16:30 · 오늘" 한 줄로 만든다.
+// 한 번도 안 풀었으면 null (줄을 아예 안 그림).
+function renderWhenLine(deckIds) {
+  const times = deckIds
+    .map((id) => getDeckSummary(id).recent?.finishedAt)
+    .filter(Boolean)
+    .map((t) => new Date(t))
+    .filter((d) => !Number.isNaN(d.getTime()));
+  if (times.length === 0) return null;
+  const last = new Date(Math.max(...times));
+
+  const line = document.createElement("div");
+  line.className = "deck-when";
+  line.textContent = `마지막 풀이 ${formatWhen(last)}`;
+  return line;
+}
+
+// 날짜를 휴대폰 시간대(로컬) 기준으로 "12월 6일(토) 16:30 · 오늘/어제/N일 전" 형태로 바꾼다.
+function formatWhen(d) {
+  const days = ["일", "월", "화", "수", "목", "금", "토"];
+  const hh = String(d.getHours()).padStart(2, "0");
+  const mm = String(d.getMinutes()).padStart(2, "0");
+  const startOf = (x) => new Date(x.getFullYear(), x.getMonth(), x.getDate()).getTime();
+  const diffDays = Math.round((startOf(new Date()) - startOf(d)) / 86400000);
+  const ago = diffDays <= 0 ? "오늘" : diffDays === 1 ? "어제" : `${diffDays}일 전`;
+  return `${d.getMonth() + 1}월 ${d.getDate()}일(${days[d.getDay()]}) ${hh}:${mm} · ${ago}`;
 }
 
 // 과목 선택 화면의 과목 목록. 과목마다 덱 수와 문제 수를 보여준다.
@@ -243,6 +273,8 @@ function renderDeckItem(entry, callbacks) {
   item.appendChild(titleEl);
   item.appendChild(countEl);
   item.appendChild(renderScoreLine(deck.deckId));
+  const when = renderWhenLine([deck.deckId]);
+  if (when) item.appendChild(when);
 
   item.addEventListener("click", () => callbacks.onSelectDeck(entry));
 

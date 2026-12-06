@@ -3,6 +3,7 @@
 # - mcq(), short(): 문항 딕셔너리 만들기
 # - write_deck(): 덱 저장 + 보기 길이 점검(정답만 확연히 긴 보기 경고)
 import json
+import re
 import os
 
 SUBJECT = "식품공학"
@@ -57,12 +58,23 @@ def length_warnings(deck):
     return warns
 
 
+def group_of(title):
+    """앱에서 과목 안 묶음(group): 제목 앞의 'N회전' 또는 '예제 계산'. 새 회전 덱도 자동으로 묶인다."""
+    m = re.match(r"(\d+회전)", title)
+    if m:
+        return m.group(1)
+    if title.startswith("예제 계산"):
+        return "예제 계산"
+    return None
+
+
 def write_deck(path, deck_id, title, questions):
     for i, q in enumerate(questions, 1):
         q["id"] = i
     deck = {
         "deckId": deck_id,
         "subject": SUBJECT,
+        **({"group": group_of(title)} if group_of(title) else {}),
         "title": title,
         "questions": [
             {k: q[k] for k in ("id", "question", "choices", "answer", "explanation") if k in q}
