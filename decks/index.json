@@ -79,6 +79,7 @@
     "haccp/past-2025-2.json",
     "haccp/past-2025.json",
     "haccp/past-2024.json",
-    "haccp/past-2023.json"
+    "haccp/past-2023.json",
+    "haccp/past-extra.json"
   ]
 }

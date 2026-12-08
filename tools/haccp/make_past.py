@@ -7,6 +7,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from past_data import PAST  # noqa: E402
 import past_data_2025  # noqa: E402,F401  (2025년 제1·2회를 PAST에 추가)
+import past_data_extra  # noqa: E402,F401  (슬라이드·문제집 추가 기출 3문항)
 
 # 덱 키 → (문제 앞 표시, deckId, 파일명). 2025(제3회)는 처음 만든 덱이라 deckId를 그대로 둔다.
 META = {
@@ -15,6 +16,7 @@ META = {
     2025: ("2025 3회", "haccp-past-2025", "past-2025.json"),
     2024: ("2024 3회", "haccp-past-2024", "past-2024.json"),
     2023: ("2023 3회", "haccp-past-2023", "past-2023.json"),
+    "extra": ("추가 기출", "haccp-past-extra", "past-extra.json"),
 }
 
 # 다른 회차와 같은 문제(보기 4개가 같거나 보기 하나만 다르고 정답이 같음)는 새 회차 덱에서 뺀다.
@@ -30,6 +32,10 @@ DUP = {
 REPEAT = {}
 for (k, n), keep in DUP.items():
     REPEAT.setdefault(keep, []).append(f"{META[k][0]} {n}번")
+
+# 덱에는 없지만 사진(회차 미상 문제집 페이지)에서 같은 문제가 또 보인 경우 (2026-12-08 사진 20장)
+for keep in [("2025-1", 8), ("2025-2", 5)]:
+    REPEAT.setdefault(keep, []).append("문제집의 다른 회차(보기 순서만 다름)")
 
 OUT = "decks/haccp"
 
