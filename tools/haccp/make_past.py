@@ -6,6 +6,16 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from past_data import PAST  # noqa: E402
+import past_data_2025  # noqa: E402,F401  (2025년 제1·2회를 PAST에 추가)
+
+# 덱 키 → (문제 앞 표시, deckId, 파일명). 2025(제3회)는 처음 만든 덱이라 deckId를 그대로 둔다.
+META = {
+    "2025-1": ("2025 1회", "haccp-past-2025-1", "past-2025-1.json"),
+    "2025-2": ("2025 2회", "haccp-past-2025-2", "past-2025-2.json"),
+    2025: ("2025 3회", "haccp-past-2025", "past-2025.json"),
+    2024: ("2024 3회", "haccp-past-2024", "past-2024.json"),
+    2023: ("2023 3회", "haccp-past-2023", "past-2023.json"),
+}
 
 OUT = "decks/haccp"
 
@@ -17,6 +27,7 @@ def short(text, n=32):
 
 def build(year):
     data = PAST[year]
+    label, deck_id, _ = META[year]
     qs = []
     for d in data["qs"]:
         c = d["c"]
@@ -30,14 +41,14 @@ def build(year):
             lines.append(f"· {short(choice)} → {note}")
         qs.append({
             "id": d["n"],
-            "question": f"[{year} 3회 {d['n']}번] {d['q']}",
+            "question": f"[{label} {d['n']}번] {d['q']}",
             "choices": c,
             "answer": ans,
             "explanation": "\n".join(lines),
         })
         assert len(c) == len(d["notes"]), (year, d["n"])
     return {
-        "deckId": f"haccp-past-{year}",
+        "deckId": deck_id,
         "subject": "스마트 HACCP",
         "title": f"A · 기출 {data['title']} (원문 그대로)",
         "questions": qs,
@@ -45,9 +56,9 @@ def build(year):
 
 
 os.makedirs(OUT, exist_ok=True)
-for y in sorted(PAST, reverse=True):
+for y in META:
     deck = build(y)
-    path = f"{OUT}/past-{y}.json"
+    path = f"{OUT}/{META[y][2]}"
     with open(path, "w", encoding="utf-8") as f:
         json.dump(deck, f, ensure_ascii=False, indent=1)
     print(path, len(deck["questions"]))
