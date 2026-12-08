@@ -83,9 +83,9 @@ def answers(ans):
 MARK_NOTE = {"★": "★ 교수님 별표 항목", "◆": "◆ 교수님 강조(빨간 밑줄) 항목"}
 
 
-def Q(mark, page, q, ans, src, extra="", choices=None, source=None):
+def Q(mark, page, q, ans, src, extra="", choices=None, source=None, tag=None):
     main, alts = answers(ans)
-    tag = f"[{mark + ' ' if mark else ''}p.{page}]"
+    tag = tag or f"[{mark + ' ' if mark else ''}p.{page}]"
     expl = f"정답: {main}"
     if extra:
         expl += f"\n\n{extra}"
@@ -104,11 +104,11 @@ def Q(mark, page, q, ans, src, extra="", choices=None, source=None):
     return d
 
 
-def deck(deck_id, title, items):
+def deck(deck_id, title, items, group="C · 전범위 암기"):
     assert len(items) <= 30, (deck_id, len(items))
     qs = []
     for i, it in enumerate(items, 1):
         it = dict(it)
         it["id"] = i
         qs.append({k: it[k] for k in ("id", "question", "answer", "choices", "explanation") if k in it})
-    return {"deckId": deck_id, "subject": "식품화학", "group": "C · 전범위 암기", "title": title, "questions": qs}
+    return {"deckId": deck_id, "subject": "식품화학", "group": group, "title": title, "questions": qs}

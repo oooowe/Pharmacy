@@ -1,0 +1,365 @@
+{
+ "deckId": "foodchem-jokbo-1",
+ "subject": "식품화학",
+ "group": "D · 족보 대비",
+ "title": "D-1 · 재작년 기말 족보 원문 (28문항)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[족보 단답 · p.35] 단백질의 고차구조가 변화하는 현상은?",
+   "answer": [
+    "변성",
+    "denaturation",
+    "단백질 변성"
+   ],
+   "explanation": "정답: 변성\n\n근거: 강의노트 p.35\n'변성 (denaturation): 단백질의 고차구조가 변화하는 현상'"
+  },
+  {
+   "id": 2,
+   "question": "[족보 단답 · p.38] 천연 유지에 많이 존재하는 불포화 지방산은?",
+   "answer": [
+    "cis형",
+    "cis",
+    "시스형",
+    "oleic acid",
+    "올레산",
+    "올레인산"
+   ],
+   "explanation": "정답: cis형\n\n족보 문장이 애매해서 두 답을 다 인정해요. 노트 기준 답은 'cis형', 슬라이드 기준 가장 많은 불포화지방산은 'oleic acid(C18:1)'예요.\n\n근거: 강의노트 p.38\n'불포화 지방산의 이중결합은 cis 아니면 trans형 / 대부분은 불안정한 cis형을 취함'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 3,
+   "question": "[족보 단답 · p.39] 필수지방산 세 가지는?",
+   "answer": [
+    "리놀레산, 리노렌산, 아라키돈산",
+    "리놀레산리노렌산아라키돈산",
+    "리놀레산,아라키돈산,리노렌산",
+    "리놀레산아라키돈산리노렌산",
+    "리노렌산,리놀레산,아라키돈산",
+    "리노렌산리놀레산아라키돈산",
+    "리노렌산,아라키돈산,리놀레산",
+    "리노렌산아라키돈산리놀레산",
+    "아라키돈산,리놀레산,리노렌산",
+    "아라키돈산리놀레산리노렌산",
+    "아라키돈산,리노렌산,리놀레산",
+    "아라키돈산리노렌산리놀레산",
+    "linoleic acid,linolenic acid,arachidonic acid",
+    "linoleic acidlinolenic acidarachidonic acid",
+    "linoleic acid,arachidonic acid,linolenic acid",
+    "linoleic acidarachidonic acidlinolenic acid",
+    "linolenic acid,linoleic acid,arachidonic acid",
+    "linolenic acidlinoleic acidarachidonic acid",
+    "linolenic acid,arachidonic acid,linoleic acid",
+    "linolenic acidarachidonic acidlinoleic acid",
+    "arachidonic acid,linoleic acid,linolenic acid",
+    "arachidonic acidlinoleic acidlinolenic acid",
+    "arachidonic acid,linolenic acid,linoleic acid",
+    "arachidonic acidlinolenic acidlinoleic acid",
+    "linoleic acid,리놀렌산,arachidonic acid",
+    "linoleic acid리놀렌산arachidonic acid",
+    "linoleic acid,arachidonic acid,리놀렌산",
+    "linoleic acidarachidonic acid리놀렌산",
+    "리놀렌산,linoleic acid,arachidonic acid",
+    "리놀렌산linoleic acidarachidonic acid",
+    "리놀렌산,arachidonic acid,linoleic acid",
+    "리놀렌산arachidonic acidlinoleic acid",
+    "arachidonic acid,linoleic acid,리놀렌산",
+    "arachidonic acidlinoleic acid리놀렌산",
+    "arachidonic acid,리놀렌산,linoleic acid",
+    "arachidonic acid리놀렌산linoleic acid"
+   ],
+   "explanation": "정답: 리놀레산, 리노렌산, 아라키돈산\n\n근거: 강의노트 p.39\n'필수 지방산: 리놀레산 (C18:2, n-6), 리노렌산 (C18:3, n-3), 아라키돈산 (C20:4, n-6)'"
+  },
+  {
+   "id": 4,
+   "question": "[족보 단답 · p.40] 난황 및 두류에 있는 인지방질은?",
+   "answer": [
+    "레시틴",
+    "lecithin"
+   ],
+   "explanation": "정답: 레시틴\n\n근거: 강의노트 p.40\n'레시틴 (Lecithin): 동물의 뇌, 신경계, 간장, 심장, 난황 및 두류'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 5,
+   "question": "[족보 단답 · p.50] 프로비타민 A 중 가장 활성이 높은 것은?",
+   "answer": [
+    "β-carotene",
+    "b-carotene",
+    "beta-carotene",
+    "베타카로틴",
+    "β-카로틴"
+   ],
+   "explanation": "정답: β-carotene\n\n근거: 강의노트 p.50\n'α-carotene, β-carotene, γ-carotene, β-cryptoxanthin / 1 μg RE = 6 μg β-carotene = 12 μg α-carotene'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 6,
+   "question": "[족보 단답 · p.51] 혈액 응고 작용을 하는 비타민은?",
+   "answer": [
+    "비타민 K",
+    "vitamin K",
+    "K"
+   ],
+   "explanation": "정답: 비타민 K\n\n근거: 강의노트 p.51\n'비타민 K 생리적 기능: 출혈 방지(혈액 응고) / 결핍증: 혈액응고 지연'"
+  },
+  {
+   "id": 7,
+   "question": "[족보 단답 · p.53] 리보플라빈의 광선에 의한 변화 중 알칼리성에서 생기는 것은?",
+   "answer": [
+    "루미플라빈",
+    "lumiflavin"
+   ],
+   "explanation": "정답: 루미플라빈\n\n알칼리성 + 빛 → 루미플라빈(lumiflavin) / 산성·중성 + 빛 → 루미크롬(lumichrome). 둘 다 비타민 활성이 없어요.\n\n근거: 교재 일반 내용 (노트 글자에 없음, ⚠ 확인 필요)\n'노트 p.53: '리보플라빈의 광선에 의한 변화' (제목만 있고 내용 없음)'"
+  },
+  {
+   "id": 8,
+   "question": "[족보 단답 · p.53] 비타민 B6의 이름은?",
+   "answer": [
+    "pyridoxine",
+    "피리독신"
+   ],
+   "explanation": "정답: pyridoxine\n\n근거: 강의노트 p.53\n'비타민 B6: Pyridoxine (피리독신): pyridine의 유도체 / PLP의 구성원소'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 9,
+   "question": "[족보 단답 · p.54] 비타민 B12가 분자 중 함유하는 것은?",
+   "answer": [
+    "cobalt",
+    "코발트",
+    "Co"
+   ],
+   "explanation": "정답: cobalt\n\n근거: 강의노트 p.54\n'비타민 B12: Cobalamine (코발아민): 분자 중 Cobalt 함유'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 10,
+   "question": "[족보 단답 · p.58] 무기질 중 식물색소인 클로로필의 구성원소인 것은?",
+   "answer": [
+    "Mg",
+    "마그네슘",
+    "magnesium"
+   ],
+   "explanation": "정답: Mg\n\n근거: 강의노트 p.58\n'마그네슘 (Mg): 식물색소인 클로로필 (chlorophyll)의 구성원소'"
+  },
+  {
+   "id": 11,
+   "question": "[족보 빈칸 · p.52–54] 비타민 B1, B2, B3, B5, B6, B7, B9, B12의 이름을 순서대로 쓰시오.",
+   "answer": [
+    "티아민, 리보플라빈, 니아신, 판토텐산, 피리독신, 비오틴, 엽산, 코발아민",
+    "티아민리보플라빈니아신판토텐산피리독신비오틴엽산코발아민",
+    "thiamin,riboflavin,niacin,pantothenic acid,pyridoxine,biotin,folic acid,cobalamin",
+    "thiaminriboflavinniacinpantothenic acidpyridoxinebiotinfolic acidcobalamin"
+   ],
+   "explanation": "정답: 티아민, 리보플라빈, 니아신, 판토텐산, 피리독신, 비오틴, 엽산, 코발아민\n\n8개를 한 번에 쓰기 어려우면 D-2 변형 덱에서 하나씩 연습하세요. B7(비오틴)은 노트에 '비타민 H'로 나와요.\n\n근거: 강의노트 p.52–54\n'티아민(B1), 리보플라빈(B2), Niacin(니아신), 판토텐산(B5), Pyridoxine(B6), 비오틴(비타민 H), 엽산(비타민 B9, 비타민 M), Cobalamine(B12)'"
+  },
+  {
+   "id": 12,
+   "question": "[족보 빈칸 · p.40] (　　)은 글리세롤 1개와 지방산 1개가 (　　) 결합하여 생성된 것이다. 순서대로 쓰시오.",
+   "answer": [
+    "Monoglyceride, 에스테르",
+    "Monoglyceride에스테르",
+    "모노글리세라이드,ester",
+    "모노글리세라이드ester",
+    "모노글리세리드,ester",
+    "모노글리세리드ester"
+   ],
+   "explanation": "정답: Monoglyceride, 에스테르\n\n근거: 강의노트 p.40\n'Monoglyceride = 1 Glycerol + 1 Fatty acids (FA) / Triglyceride: ESTERS of glycerol and fatty acids'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 13,
+   "question": "[족보 빈칸 · p.51] 비타민 E는 (　　)과 (　　)로 이루어져 있고, (　　)의 수와 위치에 따라 (　　)이 존재한다. 순서대로 쓰시오.",
+   "answer": [
+    "Chromanol ring, phytyl group, methyl기, α, β, γ, δ-tocopherol",
+    "Chromanol ringphytyl groupmethyl기α, β, γ, δ-tocopherol",
+    "chromanol,phytyl,methyl,tocopherol",
+    "chromanolphytylmethyltocopherol",
+    "크로마놀,피틸기,메틸기,토코페롤",
+    "크로마놀피틸기메틸기토코페롤"
+   ],
+   "explanation": "정답: Chromanol ring, phytyl group, methyl기, α, β, γ, δ-tocopherol\n\n근거: 강의노트 p.51\n'Tocol의 유도체 / Chromanol ring + phytyl group / Chromanol ring에 결합하는 methyl (-CH₃)기의 수와 위치에 따라 α, β, γ, δ-tocopherol 존재'"
+  },
+  {
+   "id": 14,
+   "question": "[족보 빈칸 · p.51] 비타민 K는 (　　)가 결합된 K₁과 (　　)가 결합된 K₂가 있다. K₁과 K₂의 이름을 순서대로 쓰시오.",
+   "answer": [
+    "phylloquinone, menaquinone",
+    "phylloquinonemenaquinone",
+    "phylloquinone,메나퀴논",
+    "phylloquinone메나퀴논",
+    "필로퀴논,menaquinone",
+    "필로퀴논menaquinone",
+    "필로퀴논,메나퀴논",
+    "필로퀴논메나퀴논"
+   ],
+   "explanation": "정답: phylloquinone, menaquinone\n\n족보에도 결합된 부분은 '자료에 없는 것'이라고 적혀 있어요. (교재 보충 ⚠: K₁은 phytyl기, K₂는 isoprenoid(prenyl) 사슬이 붙어 있어요.)\n\n근거: 강의노트 p.51\n'비타민 K₁ (phylloquinone): 녹색식물계에서 합성 / 비타민 K₂ (menaquinone): 어육류에 함유 / K₃~K₇: 합성화합물'"
+  },
+  {
+   "id": 15,
+   "question": "[족보 빈칸 · p.53] 리보플라빈의 광선에 의한 변화: 알칼리성에서는 (　　), 산성·중성에서는 (　　)이 된다. 순서대로 쓰시오.",
+   "answer": [
+    "루미플라빈, 루미크롬",
+    "루미플라빈루미크롬",
+    "루미플라빈,lumichrome",
+    "루미플라빈lumichrome",
+    "lumiflavin,루미크롬",
+    "lumiflavin루미크롬",
+    "lumiflavin,lumichrome",
+    "lumiflavinlumichrome"
+   ],
+   "explanation": "정답: 루미플라빈, 루미크롬\n\n족보 원문은 알칼리성 쪽만 물었어요. 산성 쪽까지 같이 외워 두세요.\n\n근거: 교재 일반 내용 (노트 글자에 없음, ⚠ 확인 필요)\n'노트 p.53: '리보플라빈의 광선에 의한 변화' (제목만 있음) / p.52: 알칼리와 자외선에 쉽게 파괴됨'"
+  },
+  {
+   "id": 16,
+   "question": "[족보 빈칸 · p.55] 비타민 C는 환원형인 (　　)와 산화형인 (　　)가 있다. 순서대로 쓰시오.",
+   "answer": [
+    "L-ascorbic acid, L-dehydroascorbic acid",
+    "L-ascorbic acidL-dehydroascorbic acid",
+    "ascorbic acid,dehydroascorbic acid",
+    "ascorbic aciddehydroascorbic acid",
+    "아스코르브산,디하이드로아스코르브산",
+    "아스코르브산디하이드로아스코르브산"
+   ],
+   "explanation": "정답: L-ascorbic acid, L-dehydroascorbic acid\n\n근거: 강의노트 p.55\n'환원형 (L-ascorbic acid): 비타민 C 작용 강함 / 산화형 (L-dehydroascorbic acid): 2,3-diketogluconic acid로 변화, 1/2 활성만 나타냄'"
+  },
+  {
+   "id": 17,
+   "question": "[족보 빈칸 · p.57] 칼슘은 식품 중 칼슘과 (　　)의 비율이 1:1~2 정도일 때 흡수율이 가장 좋다.",
+   "answer": [
+    "인",
+    "P",
+    "phosphorus",
+    "인(P)"
+   ],
+   "explanation": "정답: 인\n\n근거: 강의노트 p.57\n'식품 중 칼슘과 인의 비율이 1:1~2 정도일 때 흡수율 가장 좋음'"
+  },
+  {
+   "id": 18,
+   "question": "[족보 빈칸 · p.44] (　　)은 불포화지방산에 수소를 첨가하여 융점이 높은 포화지방산으로 변화되어 액체 유지가 고체 지방으로 변화되는 것이다.",
+   "answer": [
+    "경화",
+    "hardening",
+    "수소 첨가"
+   ],
+   "explanation": "정답: 경화\n\n근거: 강의노트 p.44\n'경화(hardening): 불포화 지방산에 수소를 첨가하여 융점이 높은 포화지방산으로 변화되어 액체 유지가 고체 지방으로 변화 (마가린)'"
+  },
+  {
+   "id": 19,
+   "question": "[족보 객관식 · p.37] 구조에 따른 지방질의 분류와 예시의 연결이 올바른 것은?",
+   "answer": "유도지방질 – 지용성 색소 및 비타민",
+   "choices": [
+    "단순지방질 – 인지방질",
+    "복합지방질 – 왁스류",
+    "유도지방질 – 지용성 색소 및 비타민",
+    "단순지방질 – 당지방질"
+   ],
+   "explanation": "정답: 유도지방질 – 지용성 색소 및 비타민\n\n근거: 강의노트 p.37\n'단순지방질: 유지, 왁스류, 스테롤 에스테르 / 복합지방질: 인지방질, 당지방질, 단백지방질, 황지방질 / 유도지방질: 지방산 알코올, 탄화수소, 지용성 색소 및 비타민'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 20,
+   "question": "[족보 객관식 · p.43] 다음 중 설명이 올바른 것은?",
+   "answer": "발연점에서는 글리세롤이 분해되어 acrolein이 생성된다",
+   "choices": [
+    "발연점에서는 지방산이 분해되어 acrolein이 생성된다",
+    "발연점에서는 글리세롤이 분해되어 acrolein이 생성된다",
+    "튀김 식품에는 발연점이 낮은 유지를 쓴다",
+    "인화점은 발연점보다 낮은 온도이다"
+   ],
+   "explanation": "정답: 발연점에서는 글리세롤이 분해되어 acrolein이 생성된다\n\n근거: 강의노트 p.43\n'발연점: 유지 가열 시 표면에서 엷은 푸른 연기가 발생할 때의 온도 / 글리세롤 분해되어 acrolein 생성 → 나쁜 맛, 냄새 / 튀김 식품에는 발연점이 높은 유지 이용 / 인화점: 발연점 이상으로 계속 가열 시 발화되는 온도'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 21,
+   "question": "[족보 객관식 · p.57] 무기질의 대사 촉매작용에 대한 설명으로 올바른 것은?",
+   "answer": "Cu – 소장에서 철의 흡수를 돕고 적혈구 형성에 관여",
+   "choices": [
+    "Mg – 비타민 B12의 흡수를 돕는다",
+    "Cu – 소장에서 철의 흡수를 돕고 적혈구 형성에 관여",
+    "Ca – 탄수화물·단백질·지방의 분해·합성에 필요",
+    "Na – 적혈구 형성에 관여"
+   ],
+   "explanation": "정답: Cu – 소장에서 철의 흡수를 돕고 적혈구 형성에 관여\n\n근거: 강의노트 p.57\n'대사의 촉매작용: Mg 탄수화물·단백질·지방의 분해·합성 / Cu 소장에서 철의 흡수 도움, 적혈구 형성 / Ca 비타민 B12 흡수 도움 / Na, Mg 단당류의 흡수 도움'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 22,
+   "question": "[족보 객관식 · p.58] 나트륨, 염소, 칼륨의 공통점은?",
+   "answer": "체액의 삼투압 조절",
+   "choices": [
+    "체액의 삼투압 조절",
+    "뼈의 구성성분",
+    "헴(heme)에 결합해 붉은색을 냄",
+    "갑상선 호르몬의 구성성분"
+   ],
+   "explanation": "정답: 체액의 삼투압 조절\n\n족보에 '답 모름'이라고 적혀 있던 문제예요. 셋 다 체액에 이온으로 녹아 삼투압(수분평형)과 산·염기 평형을 맞춰요.\n\n근거: 강의노트 p.56, 58\n'Na 세포외액의 주된 양이온, Cl 세포외액의 음이온 → 체액이 삼투압과 수분평형에 관여 / K: 세포의 삼투압 조절, 산·염기 평형 유지'"
+  },
+  {
+   "id": 23,
+   "question": "[족보 객관식 · p.59] 육류나 혈액 색소인 heme에 결합되어 붉은색을 나타내는 무기질은?",
+   "answer": "철 (Fe)",
+   "choices": [
+    "철 (Fe)",
+    "구리 (Cu)",
+    "마그네슘 (Mg)",
+    "코발트 (Co)"
+   ],
+   "explanation": "정답: 철 (Fe)\n\n근거: 강의노트 p.59\n'철의 작용 – 색소 형성: 육류나 혈액 색소인 heme에 결합되어 붉은 색을 나타냄'"
+  },
+  {
+   "id": 24,
+   "question": "[족보 서술 · p.43–44] 산가, 비누화가, 요오드가의 특징을 서술하시오.\n(핵심어: 세 값이 각각 나타내는 것을 순서대로)",
+   "answer": [
+    "유리지방산, 평균 분자량, 불포화 정도",
+    "유리지방산평균 분자량불포화 정도",
+    "free fatty acid,분자량,불포화도",
+    "free fatty acid분자량불포화도",
+    "free fatty acid,분자량,이중결합 수",
+    "free fatty acid분자량이중결합 수",
+    "유리지방산,분자량,불포화도"
+   ],
+   "explanation": "정답: 유리지방산, 평균 분자량, 불포화 정도\n\n모범답안:\n· 산가(AV): 유지 1g 속 유리지방산을 중화하는 데 필요한 KOH의 mg 수 → 유지의 품질 저하(가수분해) 정도를 나타내는 척도. 정제유는 AV < 1.0\n· 비누화가(SV): 유지 1g을 비누화하는 데 필요한 KOH의 mg 수 → 유지의 평균 분자량에 반비례 (저급 지방산이 많을수록 큼)\n· 요오드가(IV): 유지 100g에 부가되는 요오드의 g 수 → 이중결합 수, 즉 구성지방산의 불포화 정도를 나타냄. 건성유는 IV > 130\n\n채점 핵심어: 유리지방산·KOH mg / 평균 분자량 반비례 / 요오드 g·불포화 정도\n\n서술형: 정답 칸에는 핵심어만 써 보고, 아래 모범답안과 비교해 스스로 채점하세요. 핵심어가 다 들어갔으면 '맞은 걸로 처리'.\n\n근거: 강의노트 p.43–44\n'산가: 유지 1g 중 유리 지방산을 중화하는 데 필요한 KOH의 mg수 / 비누화가: 유지 1g을 비누화하는데 필요한 KOH의 mg 수, 평균 분자량에 반비례 / 요오드가: 유지 100 g에 부가되는 요오드의 g수, 불포화 정도'"
+  },
+  {
+   "id": 25,
+   "question": "[족보 서술 · p.45–47] 자동산화의 메커니즘과 산패 측정법, 사용하는 이유를 서술하시오.\n(핵심어: 자동산화 3단계를 순서대로)",
+   "answer": [
+    "개시, 전파, 종결",
+    "개시전파종결",
+    "개요,propagation,termination",
+    "개요propagationtermination",
+    "initiation,propagation,termination",
+    "initiationpropagationtermination"
+   ],
+   "explanation": "정답: 개시, 전파, 종결\n\n모범답안:\n① 자동산화 메커니즘 (노트 p.45)\n· 비효소적 산화형 산패. 지방질이 공기 중 산소와 반응해 일어남\n· 개시(노트 표기 '개요') → 전파 → 종결의 3단계\n· 유도기간(산패 직전까지의 기간) 동안 과산화물(초기 생성물)이 축적 → 과산화물이 분해·중합 → 저분자 알데히드·케톤(나쁜 맛·냄새) 또는 중합물 생성\n· (교재 보충 ⚠) 개시: RH → R· / 전파: R· + O₂ → ROO·, ROO· + RH → ROOH + R· / 종결: 라디칼끼리 결합해 안정한 물질\n\n② 산패 측정법과 쓰는 이유 (노트 p.46–47)\n· 과산화물가(PV): 1차 생성물(hydroperoxide) 측정, 초기 산패·유도기간 확인. 단점: 어느 정점 이후 감소, 고온에서 분해\n· TBA가: 2차 생성물 malonaldehyde + TBA → 적자색 복합체, 538 nm 흡광도\n· 총 카르보닐 화합물: 2차 생성물, 2,4-DNPH → phenyl hydrazone\n· CDA(공액 이중결합 UV 흡광), Headspace 산소 소거법, AOM·Oven 시험(산화 촉진해 빠르게 측정)\n· 이유: 산패 단계마다 생기는 물질이 달라서(과산화물은 쌓였다가 분해됨) 초기는 PV, 후기는 TBA·카르보닐처럼 함께 써야 정확함\n\n채점 핵심어: 산소 / 개시·전파·종결 / 유도기간 / 과산화물 → 알데히드·케톤 / 과산화물가·TBA가 / 1차·2차 생성물\n\n서술형: 정답 칸에는 핵심어만 써 보고, 아래 모범답안과 비교해 스스로 채점하세요. 핵심어가 다 들어갔으면 '맞은 걸로 처리'.\n\n근거: 강의노트 p.45–47\n'비효소적 산화형 산패: 자동산화 (Autoxidation) / 개요, 전파, 종결의 3단계로 진행 / 과산화물가, TBA가, 총 카르보닐 화합물 …'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 26,
+   "question": "[족보 서술 · p.62] 효소란 무엇인지 서술하시오.\n(핵심어: 효소는 무엇으로 된 무엇인가?)",
+   "answer": [
+    "단백질, 생체 촉매",
+    "단백질생체 촉매",
+    "생체 촉매,단백질",
+    "생체 촉매단백질",
+    "단백질로 된 생체 촉매"
+   ],
+   "explanation": "정답: 단백질, 생체 촉매\n\n모범답안 (노트 p.62):\n· 효소는 생체 안에서 화학반응을 촉매하는 단백질(생체 촉매)이다.\n· 반응의 활성화 에너지를 낮추어 반응이 쉽게 일어나게 한다.\n· 단백질로만 된 단순단백질 효소와, 복합단백질 효소(holoenzyme = apoenzyme + 조효소·보결분자단·금속이온)가 있다.\n· 보조인자: 강하게 결합한 보결족(prosthetic group), 느슨하게 결합한 조효소(coenzyme, 예: 비타민과 그 유도체)\n\n채점 핵심어: 단백질 / 생체 촉매 / 활성화 에너지 낮춤 / apoenzyme + 보조인자\n\n서술형: 정답 칸에는 핵심어만 써 보고, 아래 모범답안과 비교해 스스로 채점하세요. 핵심어가 다 들어갔으면 '맞은 걸로 처리'.\n\n근거: 강의노트 p.62\n'효소: (1) 단백질 – 단순단백질 효소 / 홀로엔자임 = apoenzyme + 조효소·보결분자단·금속이온 (2) 생체 촉매 – 활성화 에너지를 낮추어 반응이 일어나기 쉽게 한다'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 27,
+   "question": "[족보 서술 · p.62] 효소의 특이성에 대하여 서술하시오.\n(핵심어: 특이성 두 가지)",
+   "answer": [
+    "기질 특이성, 작용 특이성",
+    "기질 특이성작용 특이성",
+    "작용 특이성,기질 특이성",
+    "작용 특이성기질 특이성"
+   ],
+   "explanation": "정답: 기질 특이성, 작용 특이성\n\n모범답안 (노트 p.62):\n· 기질 특이성: 효소는 특정한 기질 또는 하나의 제한된 그룹에 속하는 물질에만 작용한다.\n· 작용(반응) 특이성: 효소는 한 종류의 화학반응에만 촉매작용을 한다.\n· (보충) 효소의 활성 부위 모양이 기질과 맞아야 결합하기 때문 (자물쇠-열쇠 모델)\n\n채점 핵심어: 기질 특이성 / 작용 특이성\n\n서술형: 정답 칸에는 핵심어만 써 보고, 아래 모범답안과 비교해 스스로 채점하세요. 핵심어가 다 들어갔으면 '맞은 걸로 처리'.\n\n근거: 강의노트 p.62\n'기질 특이성: 효소는 특정한 기질 또는 하나의 제한된 그룹에 속하는 물질에만 작용 / 작용 특이성: 효소는 한 종류의 화학반응에만 촉매작용'"
+  },
+  {
+   "id": 28,
+   "question": "[족보 서술] 효소의 반응 저해에 대해 그리고 설명하시오.\n(핵심어: 가역적 저해의 대표 두 종류)",
+   "answer": [
+    "경쟁적 저해, 비경쟁적 저해",
+    "경쟁적 저해비경쟁적 저해",
+    "비경쟁적 저해,경쟁적 저해",
+    "비경쟁적 저해경쟁적 저해"
+   ],
+   "explanation": "정답: 경쟁적 저해, 비경쟁적 저해\n\n모범답안 (⚠ 노트에 없음: 교재 일반 내용):\n· 효소 저해: 저해제가 효소에 결합해 효소 반응 속도를 떨어뜨리는 것\n· 비가역적 저해: 저해제가 효소와 공유결합처럼 단단히 붙어 활성이 회복되지 않음 (예: 중금속 Hg²⁺·Pb²⁺)\n· 가역적 저해\n  - 경쟁적 저해: 기질과 모양이 비슷한 저해제가 활성 부위를 두고 기질과 경쟁. 기질 농도를 높이면 극복됨. Vmax 그대로, Km 증가\n  - 비경쟁적 저해: 활성 부위가 아닌 곳에 결합해 효소 모양을 바꿈. 기질을 늘려도 극복 안 됨. Vmax 감소, Km 그대로\n  - 불경쟁적 저해: 효소-기질 복합체에만 결합. Vmax·Km 모두 감소\n· '그리고(그래프)': Lineweaver-Burk 그래프에서 경쟁적 = y절편 같고 기울기만 커짐 / 비경쟁적 = x절편 같고 y절편 올라감\n\n채점 핵심어: 경쟁적(활성 부위 경쟁, 기질↑로 극복) / 비경쟁적(다른 자리, 극복 안 됨) / 비가역적\n\n서술형: 정답 칸에는 핵심어만 써 보고, 아래 모범답안과 비교해 스스로 채점하세요. 핵심어가 다 들어갔으면 '맞은 걸로 처리'.\n\n근거: 교재 일반 내용 (노트 글자에 없음, ⚠ 확인 필요)\n'노트 p.62 목차: '효소 활성에 영향을 미치는 인자' (내용 쪽 없음)'"
+  }
+ ]
+}

@@ -6,9 +6,9 @@ OUT = sys.argv[1]
 UNITS = sys.argv[2:] or ["c_protein"]
 made = []
 for u in UNITS:
-    for did, title, items in importlib.import_module(u).DECKS:
+    for did, title, items, *grp in importlib.import_module(u).DECKS:
         fn = did.replace("foodchem-", "") + ".json"
-        json.dump(deck(did, title, items), open(os.path.join(OUT, fn), "w"), ensure_ascii=False, indent=1)
+        json.dump(deck(did, title, items, *grp), open(os.path.join(OUT, fn), "w"), ensure_ascii=False, indent=1)
         made.append((fn, len(items)))
 for fn, n in made: print(fn, n)
 print("총", sum(n for _, n in made), "문항")

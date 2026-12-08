@@ -1,0 +1,242 @@
+{
+ "deckId": "foodchem-jokbo-2",
+ "subject": "식품화학",
+ "group": "D · 족보 대비",
+ "title": "D-2 · 족보형 변형 (비타민 B·무기질·지방산)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[족보형 · p.52] 비타민 B1의 이름은?",
+   "answer": [
+    "티아민",
+    "thiamin",
+    "thiamine"
+   ],
+   "explanation": "정답: 티아민\n\n근거: 강의노트 p.52\n'티아민 (비타민 B1): 함유황성 아민'"
+  },
+  {
+   "id": 2,
+   "question": "[족보형 · p.52] 비타민 B2의 이름은?",
+   "answer": [
+    "리보플라빈",
+    "riboflavin"
+   ],
+   "explanation": "정답: 리보플라빈\n\n근거: 강의노트 p.52\n'리보플라빈 (비타민 B2): FAD와 FMN 구성성분'"
+  },
+  {
+   "id": 3,
+   "question": "[족보형 · p.53] 비타민 B3의 이름은?",
+   "answer": [
+    "니아신",
+    "niacin",
+    "nicotinic acid"
+   ],
+   "explanation": "정답: 니아신\n\n근거: 강의노트 p.53\n'Niacin (니아신): nicotinic acid / NAD, NADP의 구성성분 / 트립토판에서 합성'"
+  },
+  {
+   "id": 4,
+   "question": "[족보형 · p.54] 비타민 B5의 이름은?",
+   "answer": [
+    "판토텐산",
+    "pantothenic acid"
+   ],
+   "explanation": "정답: 판토텐산\n\n근거: 강의노트 p.54\n'판토텐산 (비타민 B5): pantoic acid + β-alanine / Coenzyme A 형성'"
+  },
+  {
+   "id": 5,
+   "question": "[족보형 · p.54] 비타민 B9(비타민 M)의 이름은?",
+   "answer": [
+    "엽산",
+    "folic acid",
+    "folate"
+   ],
+   "explanation": "정답: 엽산\n\n근거: 강의노트 p.54\n'엽산 (Folic acid): 비타민 B9, 비타민 M / 결핍증: 악성 빈혈, 임산부의 빈혈'"
+  },
+  {
+   "id": 6,
+   "question": "[족보형 · p.54] 비오틴의 다른 비타민 이름은? (비타민 ㅁ)",
+   "answer": [
+    "비타민 H",
+    "H",
+    "vitamin H",
+    "B7",
+    "비타민 B7"
+   ],
+   "explanation": "정답: 비타민 H\n\n근거: 강의노트 p.54\n'비오틴 (비타민 H): 환상구조를 갖는 황화합물 / 난백의 avidin이 흡수 방해'"
+  },
+  {
+   "id": 7,
+   "question": "[족보형 · p.53] pyridoxine은 비타민 B 몇 번인가?",
+   "answer": [
+    "B6",
+    "비타민 B6",
+    "6"
+   ],
+   "explanation": "정답: B6\n\n근거: 강의노트 p.53\n'비타민 B6: Pyridoxine (피리독신)'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 8,
+   "question": "[족보형 · p.54] 분자 안에 cobalt를 가진 비타민의 이름은?",
+   "answer": [
+    "cobalamin",
+    "코발아민",
+    "cobalamine",
+    "비타민 B12",
+    "B12"
+   ],
+   "explanation": "정답: cobalamin\n\n근거: 강의노트 p.54\n'비타민 B12: Cobalamine (코발아민): 분자 중 Cobalt 함유 / 항악성빈혈 인자'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 9,
+   "question": "[족보형 · p.53] 리보플라빈이 산성·중성에서 빛을 받으면 생기는 것은?",
+   "answer": "루미크롬 (lumichrome)",
+   "choices": [
+    "루미플라빈 (lumiflavin)",
+    "루미크롬 (lumichrome)",
+    "FAD",
+    "dehydroascorbic acid"
+   ],
+   "explanation": "정답: 루미크롬 (lumichrome)\n\n알칼리성 + 빛 → 루미플라빈 / 산성·중성 + 빛 → 루미크롬\n\n근거: 교재 일반 내용 (노트 글자에 없음, ⚠ 확인 필요)\n'노트 p.53: '리보플라빈의 광선에 의한 변화' (제목만 있음)'"
+  },
+  {
+   "id": 10,
+   "question": "[족보형 · p.51] α, β, γ, δ-tocopherol을 나누는 기준은 chromanol ring에 결합하는 무엇의 수와 위치인가?",
+   "answer": [
+    "methyl기",
+    "methyl",
+    "메틸기",
+    "-CH3",
+    "CH3"
+   ],
+   "explanation": "정답: methyl기\n\n근거: 강의노트 p.51\n'Chromanol ring에 결합하는 methyl (-CH₃)기의 수와 위치에 따라 α, β, γ, δ-tocopherol 존재'"
+  },
+  {
+   "id": 11,
+   "question": "[족보형 · p.51] 녹색식물계에서 합성되는 phylloquinone은 비타민 K 몇 번인가?",
+   "answer": "K₁",
+   "choices": [
+    "K₁",
+    "K₂",
+    "K₃",
+    "K₇"
+   ],
+   "explanation": "정답: K₁\n\n근거: 강의노트 p.51\n'비타민 K₁ (phylloquinone): 녹색식물계에서 합성 / 비타민 K₂ (menaquinone): 어육류에 함유 / K₃~K₇: 합성화합물'"
+  },
+  {
+   "id": 12,
+   "question": "[족보형 · p.51] 비타민 K의 결핍증은?",
+   "answer": [
+    "혈액응고 지연",
+    "출혈"
+   ],
+   "explanation": "정답: 혈액응고 지연\n\n근거: 강의노트 p.51\n'생리적 기능: 출혈 방지 (혈액 응고) / 결핍증: 혈액응고 지연'"
+  },
+  {
+   "id": 13,
+   "question": "[족보형 · p.55] 산화형 비타민 C(dehydroascorbic acid)는 환원형에 비해 활성이 얼마인가?",
+   "answer": "1/2",
+   "choices": [
+    "같다",
+    "1/2",
+    "1/4",
+    "활성 없음"
+   ],
+   "explanation": "정답: 1/2\n\n근거: 강의노트 p.55\n'산화형 (L-dehydroascorbic acid): 2,3-diketogluconic acid로 변화, 1/2활성만 나타냄'"
+  },
+  {
+   "id": 14,
+   "question": "[족보형 · p.39] 필수지방산 중 n-3 계열인 것은?",
+   "answer": "리노렌산 (C18:3)",
+   "choices": [
+    "리놀레산 (C18:2)",
+    "리노렌산 (C18:3)",
+    "아라키돈산 (C20:4)",
+    "올레산 (C18:1)"
+   ],
+   "explanation": "정답: 리노렌산 (C18:3)\n\n근거: 강의노트 p.39\n'리놀레산 (C18:2, n-6) / 리노렌산 (C18:3, n-3) / 아라키돈산 (C20:4, n-6)'"
+  },
+  {
+   "id": 15,
+   "question": "[족보형 · p.39] 필수지방산 중 탄소 20개, 이중결합 4개(C20:4)인 것은?",
+   "answer": [
+    "아라키돈산",
+    "arachidonic acid"
+   ],
+   "explanation": "정답: 아라키돈산\n\n근거: 강의노트 p.39\n'아라키돈산 (arachidonic acid, C20:4, n-6)'"
+  },
+  {
+   "id": 16,
+   "question": "[족보형 · p.44] 경화(수소 첨가)로 만드는 대표 식품은?",
+   "answer": [
+    "마가린",
+    "margarine"
+   ],
+   "explanation": "정답: 마가린\n\n근거: 강의노트 p.44\n'경화: 액체 유지가 고체 지방으로 변화 (마가린)'"
+  },
+  {
+   "id": 17,
+   "question": "[족보형 · p.40] Diglyceride = 1 Glycerol + (　　) Fatty acids",
+   "answer": [
+    "2",
+    "2개",
+    "두 개"
+   ],
+   "explanation": "정답: 2\n\n근거: 강의노트 p.40\n'Monoglyceride = 1 Glycerol + 1 FA / Diglyceride = 1 Glycerol + 2 FA / Triglyceride = 1 Glycerol + 3 FA'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 18,
+   "question": "[족보형 · p.57] 단당류의 흡수를 돕는 무기질 두 가지는?",
+   "answer": [
+    "Na, Mg",
+    "NaMg",
+    "Mg,Na",
+    "MgNa"
+   ],
+   "explanation": "정답: Na, Mg\n\n한국어: 나트륨, 마그네슘\n\n근거: 강의노트 p.57\n'대사의 촉매작용 – Na, Mg: 단당류의 흡수 도움'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 19,
+   "question": "[족보형 · p.57] 비타민 B12의 흡수를 돕는 무기질은?",
+   "answer": [
+    "Ca",
+    "칼슘",
+    "calcium"
+   ],
+   "explanation": "정답: Ca\n\n근거: 강의노트 p.57\n'대사의 촉매작용 – Ca: 비타민 B12 흡수 도움'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 20,
+   "question": "[족보형 · p.57] 탄수화물·단백질·지방의 분해와 합성 과정에 필요한 무기질은?",
+   "answer": [
+    "Mg",
+    "마그네슘"
+   ],
+   "explanation": "정답: Mg\n\n근거: 강의노트 p.57\n'대사의 촉매작용 – Mg: 탄수화물, 단백질, 지방의 분해, 합성과정에 필요'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 21,
+   "question": "[족보형 · p.58] 세포외액의 주된 양이온과 세포내액에 97%가 있는 무기질을 순서대로 쓰시오.",
+   "answer": [
+    "Na, K",
+    "NaK",
+    "Na,칼륨",
+    "Na칼륨",
+    "나트륨,K",
+    "나트륨K",
+    "나트륨,칼륨",
+    "나트륨칼륨"
+   ],
+   "explanation": "정답: Na, K\n\n근거: 강의노트 p.58\n'Na 세포외액의 주된 양이온 / K: 97%가 세포내액에서 염화물, 인산염, 탄산염의 형태로 존재'"
+  },
+  {
+   "id": 22,
+   "question": "[족보형 · p.59] 사람이 흡수할 수 있는 철의 형태는?",
+   "answer": "제1철 (Fe²⁺)",
+   "choices": [
+    "제1철 (Fe²⁺)",
+    "제2철 (Fe³⁺)"
+   ],
+   "explanation": "정답: 제1철 (Fe²⁺)\n\n근거: 강의노트 p.59\n'사람이 흡수 할 수 있는 것은 제1철 (Fe²⁺)이고, 제2철 (Fe³⁺)은 거의 흡수되지 않음 / 동물성 헴철 흡수율 10~30%, 식물성 비헴철 2~10%'"
+  }
+ ]
+}
