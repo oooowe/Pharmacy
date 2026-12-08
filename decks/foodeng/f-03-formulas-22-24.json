@@ -1,0 +1,198 @@
+{
+  "deckId": "foodeng-f-03",
+  "subject": "식품공학",
+  "group": "식의 의미",
+  "title": "식의 의미 ③ 추출·흡착 (22~24강)",
+  "questions": [
+    {
+      "id": 1,
+      "question": "[식의 의미 · 추출속도 식] dm/dt = kL A (Cs − Cb)에서 Cs는?",
+      "choices": [
+        "입자 표면에 접한 액체의 용질 농도",
+        "입자에서 떨어진 벌크 용매의 농도",
+        "액막의 유효 두께",
+        "용질의 확산계수"
+      ],
+      "answer": "입자 표면에 접한 액체의 용질 농도",
+      "explanation": "정답: 입자 표면에 접한 액체의 용질 농도\n\n출처: 22강 추출① p.6\n\n핵심: dm/dt = kL A (Cs − Cb) — dm/dt 용질 이동 속도(kg/s), kL 액막 물질전달계수(= D/δ, m/s), A 접촉 면적, Cs 입자 표면 액체 농도, Cb 벌크 용매 농도"
+    },
+    {
+      "id": 2,
+      "question": "[식의 의미 · 추출속도 식] kL = D/δ에서 교반을 세게 해 액막이 얇아지면?",
+      "choices": [
+        "δ↓ → kL↑",
+        "δ↑ → kL↑",
+        "δ↓ → kL↓",
+        "δ와 kL 모두 변화 없음"
+      ],
+      "answer": "δ↓ → kL↑",
+      "explanation": "정답: δ↓ → kL↑\n\n출처: 22강 추출① p.6\n\n핵심: dm/dt = kL A (Cs − Cb) — dm/dt 용질 이동 속도(kg/s), kL 액막 물질전달계수(= D/δ, m/s), A 접촉 면적, Cs 입자 표면 액체 농도, Cb 벌크 용매 농도"
+    },
+    {
+      "id": 3,
+      "question": "[식의 의미 · 추출속도 식] 옳으면 O, 틀리면 X\n\n추출이 진행되어 Cb가 Cs에 가까워지면 추출속도가 느려진다.",
+      "choices": [
+        "O",
+        "X"
+      ],
+      "answer": "O",
+      "explanation": "정답: O\n\n농도차(Cs − Cb)가 작아지기 때문.\n\n출처: 22강 추출① p.6\n\n핵심: dm/dt = kL A (Cs − Cb) — dm/dt 용질 이동 속도(kg/s), kL 액막 물질전달계수(= D/δ, m/s), A 접촉 면적, Cs 입자 표면 액체 농도, Cb 벌크 용매 농도"
+    },
+    {
+      "id": 4,
+      "question": "[식의 의미 · 추출속도 식] dm/dt의 단위는? (슬라이드 기준)",
+      "answer": [
+        "kg/s"
+      ],
+      "explanation": "정답: kg/s\n\n출처: 22강 추출① p.6\n\n핵심: dm/dt = kL A (Cs − Cb) — dm/dt 용질 이동 속도(kg/s), kL 액막 물질전달계수(= D/δ, m/s), A 접촉 면적, Cs 입자 표면 액체 농도, Cb 벌크 용매 농도"
+    },
+    {
+      "id": 5,
+      "question": "[식의 의미 · Stokes–Einstein 식] Stokes–Einstein 식 D = kB T / (6π η r)에서 η는?",
+      "choices": [
+        "용매의 점도",
+        "용질의 확산계수",
+        "용질의 유체역학적 반지름",
+        "절대온도"
+      ],
+      "answer": "용매의 점도",
+      "explanation": "정답: 용매의 점도\n\n출처: 23강 추출② p.7\n\n핵심: Stokes–Einstein: D = kB T / (6π η r) — 온도↑·점도↓·용질 반지름↓일수록 확산계수↑"
+    },
+    {
+      "id": 6,
+      "question": "[식의 의미 · Stokes–Einstein 식] 같은 용매·온도에서 용질 분자가 클수록 확산계수는?",
+      "choices": [
+        "작아진다",
+        "커진다",
+        "같다",
+        "0이 된다"
+      ],
+      "answer": "작아진다",
+      "explanation": "정답: 작아진다\n\nr이 분모.\n\n출처: 23강 추출② p.7\n\n핵심: Stokes–Einstein: D = kB T / (6π η r) — 온도↑·점도↓·용질 반지름↓일수록 확산계수↑"
+    },
+    {
+      "id": 7,
+      "question": "[식의 의미 · Stokes–Einstein 식] 옳으면 O, 틀리면 X\n\n온도를 올리면(T↑, 점도↓) 확산계수가 커져 추출이 빨라진다.",
+      "choices": [
+        "O",
+        "X"
+      ],
+      "answer": "O",
+      "explanation": "정답: O\n\n옳은 문장이다.\n\n출처: 23강 추출② p.7\n\n핵심: Stokes–Einstein: D = kB T / (6π η r) — 온도↑·점도↓·용질 반지름↓일수록 확산계수↑"
+    },
+    {
+      "id": 8,
+      "question": "[식의 의미 · 용해도-밀도 관계식] Chrastil 관계식이 말하는 것은?",
+      "choices": [
+        "용해도가 용매 밀도에 비례한다",
+        "용해도가 용매 점도에 비례한다",
+        "확산계수가 밀도에 비례한다",
+        "표면장력이 밀도에 반비례한다"
+      ],
+      "answer": "용해도가 용매 밀도에 비례한다",
+      "explanation": "정답: 용해도가 용매 밀도에 비례한다\n\n출처: 23강 추출② p.5\n\n핵심: Giddings: 압축성 유체의 용해도(δ)는 용매 밀도에 비례 / Chrastil: 용해도(S)는 용매 밀도에 비례 → 밀도↑ 용해력↑"
+    },
+    {
+      "id": 9,
+      "question": "[식의 의미 · 용해도-밀도 관계식] 옳으면 O, 틀리면 X\n\n초임계 CO₂의 압력을 높여 밀도가 커지면 용해력도 커진다.",
+      "choices": [
+        "O",
+        "X"
+      ],
+      "answer": "O",
+      "explanation": "정답: O\n\n옳은 문장이다.\n\n출처: 23강 추출② p.5\n\n핵심: Giddings: 압축성 유체의 용해도(δ)는 용매 밀도에 비례 / Chrastil: 용해도(S)는 용매 밀도에 비례 → 밀도↑ 용해력↑"
+    },
+    {
+      "id": 10,
+      "question": "[식의 의미 · Langmuir 식] Langmuir 식에서 qmax는?",
+      "choices": [
+        "단분자층 포화 시 최대 흡착량",
+        "흡착 후 남은 평형 농도",
+        "흡착 친화력 상수",
+        "표면 불균일 계수"
+      ],
+      "answer": "단분자층 포화 시 최대 흡착량",
+      "explanation": "정답: 단분자층 포화 시 최대 흡착량\n\n출처: 24강 흡착 p.8\n\n핵심: Langmuir: qe = qmax·KL·Ce / (1 + KL·Ce) — qmax 단분자층 최대 흡착량(mg/g), KL 흡착 친화력(L/mg). Ce가 커지면 qe → qmax(포화)"
+    },
+    {
+      "id": 11,
+      "question": "[식의 의미 · Langmuir 식] Langmuir 식에서 Ce를 아주 크게 하면 qe는?",
+      "choices": [
+        "qmax에 가까워진다(포화)",
+        "끝없이 커진다",
+        "0에 가까워진다",
+        "KL과 같아진다"
+      ],
+      "answer": "qmax에 가까워진다(포화)",
+      "explanation": "정답: qmax에 가까워진다(포화)\n\n출처: 24강 흡착 p.8\n\n핵심: Langmuir: qe = qmax·KL·Ce / (1 + KL·Ce) — qmax 단분자층 최대 흡착량(mg/g), KL 흡착 친화력(L/mg). Ce가 커지면 qe → qmax(포화)"
+    },
+    {
+      "id": 12,
+      "question": "[식의 의미 · Langmuir 식] 옳으면 O, 틀리면 X\n\nLangmuir 상수 KL은 흡착 친화력을 나타내며 단위는 L/mg이다.",
+      "choices": [
+        "O",
+        "X"
+      ],
+      "answer": "O",
+      "explanation": "정답: O\n\n옳은 문장이다.\n\n출처: 24강 흡착 p.8\n\n핵심: Langmuir: qe = qmax·KL·Ce / (1 + KL·Ce) — qmax 단분자층 최대 흡착량(mg/g), KL 흡착 친화력(L/mg). Ce가 커지면 qe → qmax(포화)"
+    },
+    {
+      "id": 13,
+      "question": "[식의 의미 · Freundlich 식] Freundlich 식에서 1/n이 0~1 사이라는 것의 뜻은?",
+      "choices": [
+        "흡착이 잘 일어나는(favorable) 조건",
+        "흡착이 전혀 일어나지 않는 조건",
+        "단분자층에서 포화되는 조건",
+        "반드시 화학흡착이 되는 조건"
+      ],
+      "answer": "흡착이 잘 일어나는(favorable) 조건",
+      "explanation": "정답: 흡착이 잘 일어나는(favorable) 조건\n\n출처: 24강 흡착 p.8\n\n핵심: Freundlich: qe = KF·Ce^(1/n) — KF 흡착 용량 지표(클수록 잘 흡착), 1/n 불균일 계수(0~1이면 favorable, 무차원). 포화 없이 Ce↑ → qe↑"
+    },
+    {
+      "id": 14,
+      "question": "[식의 의미 · Freundlich 식] Freundlich 식에서 Ce를 계속 높이면 qe는?",
+      "choices": [
+        "포화 없이 계속 증가한다",
+        "qmax에서 포화된다",
+        "점점 감소한다",
+        "처음부터 일정하다"
+      ],
+      "answer": "포화 없이 계속 증가한다",
+      "explanation": "정답: 포화 없이 계속 증가한다\n\n출처: 24강 흡착 p.8\n\n핵심: Freundlich: qe = KF·Ce^(1/n) — KF 흡착 용량 지표(클수록 잘 흡착), 1/n 불균일 계수(0~1이면 favorable, 무차원). 포화 없이 Ce↑ → qe↑"
+    },
+    {
+      "id": 15,
+      "question": "[식의 의미 · Freundlich 식] Freundlich 식에서 흡착 용량의 지표인 상수의 기호는?",
+      "answer": [
+        "KF",
+        "kf",
+        "k_f"
+      ],
+      "explanation": "정답: KF\n\n출처: 24강 흡착 p.8\n\n핵심: Freundlich: qe = KF·Ce^(1/n) — KF 흡착 용량 지표(클수록 잘 흡착), 1/n 불균일 계수(0~1이면 favorable, 무차원). 포화 없이 Ce↑ → qe↑"
+    },
+    {
+      "id": 16,
+      "question": "[식의 의미 · 흡착 평형 기호] 흡착에서 qe의 뜻은?",
+      "choices": [
+        "평형 때 흡착제 1 g당 붙어 있는 용질 질량",
+        "평형 때 용액 1 L당 남은 용질 질량",
+        "흡착제를 넣기 전 용액 농도",
+        "흡착제의 비표면적"
+      ],
+      "answer": "평형 때 흡착제 1 g당 붙어 있는 용질 질량",
+      "explanation": "정답: 평형 때 흡착제 1 g당 붙어 있는 용질 질량\n\n출처: 24강 흡착 p.7\n\n핵심: 흡착등온선: 일정 온도에서 Ce(평형농도, 평형 때 용액 1 L당 남은 용질)와 qe(평형흡착량, 흡착제 1 g당 붙은 용질)의 관계. C0 = 흡착제 넣기 전 초기 농도"
+    },
+    {
+      "id": 17,
+      "question": "[식의 의미 · 흡착 평형 기호] 흡착에서 C0와 Ce의 관계로 옳은 것은? (용질이 흡착된 경우)",
+      "choices": [
+        "C0 > Ce",
+        "C0 < Ce",
+        "C0 = Ce",
+        "Ce는 항상 0"
+      ],
+      "answer": "C0 > Ce",
+      "explanation": "정답: C0 > Ce\n\n흡착된 만큼 용액에 남은 농도가 줄어든다.\n\n출처: 24강 흡착 p.7\n\n핵심: 흡착등온선: 일정 온도에서 Ce(평형농도, 평형 때 용액 1 L당 남은 용질)와 qe(평형흡착량, 흡착제 1 g당 붙은 용질)의 관계. C0 = 흡착제 넣기 전 초기 농도"
+    }
+  ]
+}

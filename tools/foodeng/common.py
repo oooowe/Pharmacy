@@ -59,12 +59,14 @@ def length_warnings(deck):
 
 
 def group_of(title):
-    """앱에서 과목 안 묶음(group): 제목 앞의 'N회전' 또는 '예제 계산'. 새 회전 덱도 자동으로 묶인다."""
+    """앱에서 과목 안 묶음(group): 제목 앞의 'N회전'·'식의 의미'·'예제 계산'. 새 회전 덱도 자동으로 묶인다."""
     m = re.match(r"(\d+회전)", title)
     if m:
         return m.group(1)
+    if title.startswith("식의 의미"):
+        return "식의 의미"
     if title.startswith("예제 계산"):
-        return "예제 계산"
+        return "예제 계산 (참고용 · 계산은 시험에 안 나옴)"
     return None
 
 

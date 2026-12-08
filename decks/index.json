@@ -42,8 +42,6 @@
     "foodchem/full-enzyme-table.json",
     "foodchem/jokbo-1.json",
     "foodchem/jokbo-2.json",
-    "foodeng/ex-1-grind-mix.json",
-    "foodeng/ex-2-separation.json",
     "foodeng/r1-01-grinding.json",
     "foodeng/r1-02-powder-mills.json",
     "foodeng/r1-03-mills-mixing.json",
@@ -58,9 +56,6 @@
     "foodeng/r1-12-ionexchange-extraction.json",
     "foodeng/r1-13-solvent.json",
     "foodeng/r1-14-adsorption.json",
-    "haccp/past-2025.json",
-    "haccp/past-2024.json",
-    "haccp/past-2023.json",
     "foodeng/r2-01-grinding.json",
     "foodeng/r2-02-powder-mills.json",
     "foodeng/r2-03-mills-mixing.json",
@@ -74,6 +69,14 @@
     "foodeng/r2-11-fouling-dialysis.json",
     "foodeng/r2-12-ionexchange-extraction.json",
     "foodeng/r2-13-solvent.json",
-    "foodeng/r2-14-adsorption.json"
+    "foodeng/r2-14-adsorption.json",
+    "foodeng/f-01-formulas-13-16.json",
+    "foodeng/f-02-formulas-17-20.json",
+    "foodeng/f-03-formulas-22-24.json",
+    "foodeng/ex-1-grind-mix.json",
+    "foodeng/ex-2-separation.json",
+    "haccp/past-2025.json",
+    "haccp/past-2024.json",
+    "haccp/past-2023.json"
   ]
 }
