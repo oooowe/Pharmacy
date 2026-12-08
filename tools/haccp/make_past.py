@@ -17,6 +17,20 @@ META = {
     2023: ("2023 3회", "haccp-past-2023", "past-2023.json"),
 }
 
+# 다른 회차와 같은 문제(보기 4개가 같거나 보기 하나만 다르고 정답이 같음)는 새 회차 덱에서 뺀다.
+# (뺀 문제 키, 번호) → (남겨 둔 문제 키, 번호). 남긴 문제 해설에는 '반복 출제'를 적는다. (사용자 요청 2026-12-08)
+DUP = {
+    ("2025-1", 16): (2023, 3),   # 식품공전 총칙 ( ) = 국제식품규격위원회 — 오답 보기 하나만 다름
+    ("2025-2", 2): (2025, 13),   # 식품위생감시원 직무가 아닌 것
+    ("2025-2", 3): ("2025-1", 17),  # HACCP 팀장 책무가 아닌 것
+    ("2025-2", 4): (2023, 9),    # 살모넬라 옳지 않은 것
+    ("2025-2", 14): (2023, 10),  # cold chain 어패류 → 호냉균 (보기 표기만 조금 다름)
+    ("2025-2", 18): (2025, 6),   # 입실 개인위생처리 순서
+}
+REPEAT = {}
+for (k, n), keep in DUP.items():
+    REPEAT.setdefault(keep, []).append(f"{META[k][0]} {n}번")
+
 OUT = "decks/haccp"
 
 
@@ -30,10 +44,14 @@ def build(year):
     label, deck_id, _ = META[year]
     qs = []
     for d in data["qs"]:
+        if (year, d["n"]) in DUP:
+            continue
         c = d["c"]
         ans = c[d["a"] - 1]
         src = "원문에 표기된 정답" if d["given"] else "원문에 정답이 없어 해설로 확정"
         lines = [f"정답: {ans}", f"({src})"]
+        if (year, d["n"]) in REPEAT:
+            lines.append("(반복 출제: " + ", ".join(REPEAT[(year, d["n"])]) + "에도 같은 문제)")
         if d.get("recon"):
             lines.append(f"(재구성: {d['recon']})")
         lines += ["", "해설:", d["exp"], "", "보기 풀이:"]
