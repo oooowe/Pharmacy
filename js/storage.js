@@ -102,6 +102,23 @@ export function getQuestionStats(qid) {
   return data.questionStats[qid] ?? { attempts: 0, correct: 0, lastAt: null };
 }
 
+// 덱을 마지막으로 푼 시각(ISO 문자열)을 돌려준다. 기록이 없으면 null.
+// 끝까지 푼 세션(finishedAt)뿐 아니라, 중간에 그만둔 덱도 문제별 기록(questionStats의 lastAt)으로 잡는다.
+// 문제 id는 "덱id/문제번호" 꼴이라 덱id + "/" 로 시작하는 기록만 본다.
+export function getDeckLastPlayed(deckId) {
+  const data = load();
+  const prefix = `${deckId}/`;
+  const times = [
+    ...data.sessions.filter((s) => s.source === deckId).map((s) => s.finishedAt),
+    ...Object.entries(data.questionStats)
+      .filter(([qid]) => qid.startsWith(prefix))
+      .map(([, st]) => st.lastAt),
+  ]
+    .map((t) => Date.parse(t))
+    .filter(Number.isFinite);
+  return times.length > 0 ? new Date(Math.max(...times)).toISOString() : null;
+}
+
 // 덱의 가장 최근 세션과 점수(정답률)가 가장 좋았던 세션을 돌려준다. 세션이 없으면 둘 다 null.
 export function getDeckSummary(deckId) {
   const data = load();
