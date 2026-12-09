@@ -31,6 +31,12 @@ export function render(question, container, onAnswer) {
 
   // 숫자 1~9 키로 선지를 고를 수 있게 한다. 답을 확정하면 이 리스너는 바로 해제한다.
   function onKeydown(e) {
+    // 답하기 전에 화면을 떠나면(뒤로가기 등) 선지 목록이 문서에서 떨어진다. 그때는 스스로 해제한다.
+    // (안 그러면 다음 퀴즈에서 숫자 키를 누를 때 사라진 옛 문제까지 채점·기록된다)
+    if (!list.isConnected) {
+      document.removeEventListener("keydown", onKeydown);
+      return;
+    }
     const n = Number(e.key);
     if (!Number.isInteger(n) || n < 1 || n > choices.length) return;
     pick(choices[n - 1], list.children[n - 1]);

@@ -49,6 +49,13 @@ export function renderQuiz(container, entry, onFinish) {
   let pendingAnswer = null;
 
   function onKeydown(e) {
+    // 끝까지 풀지 않고 뒤로가기 등으로 나가면 이 풀이 화면은 문서에서 떨어진다.
+    // 그때도 리스너가 남아 있으면 새로 시작한 퀴즈의 Enter에 옛 세션이 같이 넘어가다가
+    // 옛 세션이 먼저 끝나 결과 화면을 덮어쓴다(=새 퀴즈가 중간에 끝나는 버그). 그래서 스스로 해제한다.
+    if (!nextBtn.isConnected) {
+      document.removeEventListener("keydown", onKeydown);
+      return;
+    }
     if (e.key === "Enter" && !nextBtn.hidden) {
       e.preventDefault();
       goNext();
