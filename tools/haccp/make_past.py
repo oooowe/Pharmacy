@@ -89,3 +89,28 @@ for y in META:
     with open(path, "w", encoding="utf-8") as f:
         json.dump(deck, f, ensure_ascii=False, indent=1)
     print(path, len(deck["questions"]))
+
+
+# HACCP 핵심 모음: 위 덱들에서 HACCP 원칙·선행요건·위생관리 문항만 한 덱으로 모은다 (사용자 요청 2026-12-10).
+# 문항 내용은 원래 덱과 같고, 기록(정답률)은 이 덱 따로 쌓인다. 순서 = 12절차 흐름 → 선행요건 → 위생관리.
+CORE = [
+    ("w47-food", 74), (2023, 5), (2024, 13), ("2025-1", 2), ("w47-food", 75),
+    ("2025-1", 1), ("2025-1", 17), (2025, 4), ("2025-2", 17), (2025, 3),
+    (2025, 18), ("extra", 3), ("2025-2", 10), (2023, 14),
+    ("2025-2", 20), ("2025-1", 3), ("2025-1", 15), ("2025-2", 7), (2023, 7),
+    ("2025-1", 8), (2025, 5), (2025, 6), ("2025-2", 9), (2025, 9),
+    ("2025-1", 10), (2024, 15), (2025, 8), ("extra", 1),
+]
+core_qs = []
+for k, n in CORE:
+    src = next(q for q in build(k)["questions"] if q["id"] == n)
+    core_qs.append(dict(src, id=len(core_qs) + 1))
+core = {
+    "deckId": "haccp-core",
+    "subject": "스마트 HACCP",
+    "title": "HACCP 핵심 모음 (기출 중 HACCP 원칙·선행요건·위생관리 28문항)",
+    "questions": core_qs,
+}
+with open(f"{OUT}/core.json", "w", encoding="utf-8") as f:
+    json.dump(core, f, ensure_ascii=False, indent=1)
+print(f"{OUT}/core.json", len(core_qs))
