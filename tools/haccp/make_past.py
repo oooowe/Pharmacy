@@ -8,6 +8,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from past_data import PAST  # noqa: E402
 import past_data_2025  # noqa: E402,F401  (2025년 제1·2회를 PAST에 추가)
 import past_data_extra  # noqa: E402,F401  (슬라이드·문제집 추가 기출 3문항)
+import past_data_wisaengsa  # noqa: E402,F401  (위생사 2025 제47회)
 
 # 덱 키 → (문제 앞 표시, deckId, 파일명). 2025(제3회)는 처음 만든 덱이라 deckId를 그대로 둔다.
 META = {
@@ -17,6 +18,8 @@ META = {
     2024: ("2024 3회", "haccp-past-2024", "past-2024.json"),
     2023: ("2023 3회", "haccp-past-2023", "past-2023.json"),
     "extra": ("추가 기출", "haccp-past-extra", "past-extra.json"),
+    "w47-food": ("위생사 47회 2교시", "haccp-ws47-food", "ws47-food.json"),
+    "w47-law": ("위생사 47회", "haccp-ws47-law", "ws47-law.json"),
 }
 
 # 다른 회차와 같은 문제(보기 4개가 같거나 보기 하나만 다르고 정답이 같음)는 새 회차 덱에서 뺀다.
@@ -54,7 +57,7 @@ def build(year):
             continue
         c = d["c"]
         ans = c[d["a"] - 1]
-        src = "원문에 표기된 정답" if d["given"] else "원문에 정답이 없어 해설로 확정"
+        src = d.get("src") or ("원문에 표기된 정답" if d["given"] else "원문에 정답이 없어 해설로 확정")
         lines = [f"정답: {ans}", f"({src})"]
         if (year, d["n"]) in REPEAT:
             lines.append("(반복 출제: " + ", ".join(REPEAT[(year, d["n"])]) + "에도 같은 문제)")
@@ -64,8 +67,8 @@ def build(year):
         for choice, note in zip(c, d["notes"]):
             lines.append(f"· {short(choice)} → {note}")
         qs.append({
-            "id": d["n"],
-            "question": f"[{label} {d['n']}번] {d['q']}",
+            "id": d.get("id", d["n"]),
+            "question": f"[{d.get('tag') or label + ' ' + str(d['n']) + '번'}] {d['q']}",
             "choices": c,
             "answer": ans,
             "explanation": "\n".join(lines),

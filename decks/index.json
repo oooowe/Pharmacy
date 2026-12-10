@@ -94,6 +94,8 @@
     "haccp/past-2025.json",
     "haccp/past-2024.json",
     "haccp/past-2023.json",
-    "haccp/past-extra.json"
+    "haccp/past-extra.json",
+    "haccp/ws47-food.json",
+    "haccp/ws47-law.json"
   ]
 }
