@@ -31,9 +31,27 @@ META = {
     "w42-law": ("위생사 42회", "haccp-ws42-law", "ws42-law.json"),
 }
 
-# 홈 화면 묶음(group). 덱이 많아져 기출을 시험 종류별로 묶는다(2026-12-10). 핵심 모음·B 덱은 묶음 없이 맨 위에 보인다.
+# 홈 화면 묶음(group)과 푸는 순서 번호 — 사용자 요청 "추천대로 정리"(2026-12-10).
+# 1단계 HACCP 핵심 → 2단계 최신(2025) 기출 → 3단계 이전 기출. 덱 순서는 decks/index.json 순서를 따른다.
+G1, G2, G3 = "1단계 · HACCP 핵심 (먼저)", "2단계 · 최신 기출 2025", "3단계 · 이전 기출 2024~2020"
+STEP = {
+    "2025-1": (G2, "2-1"), "2025-2": (G2, "2-2"), 2025: (G2, "2-3"),
+    "w47-food": (G2, "2-4"), "w47-law": (G2, "2-5"), "extra": (G2, "2-6"),
+    2024: (G3, "3-1"), 2023: (G3, "3-2"),
+    "w44-food": (G3, "3-3"), "w43-food": (G3, "3-4"), "w42-food": (G3, "3-5"),
+    "w44-law": (G3, "3-6"), "w43-law": (G3, "3-7"), "w42-law": (G3, "3-8"),
+}
+
+
 def group_of(key):
-    return "A · 위생사 기출" if str(key).startswith("w") else "A · 식품안전기사 기출"
+    return STEP[key][0]
+
+
+def title_of(key, title):
+    t = f"{STEP[key][1]} · 기출 {title}"
+    if str(key).endswith("-law"):
+        t += " — 시간 없으면 생략"
+    return t
 
 # 다른 회차와 같은 문제(보기 4개가 같거나 보기 하나만 다르고 정답이 같음)는 새 회차 덱에서 뺀다.
 # (뺀 문제 키, 번호) → (남겨 둔 문제 키, 번호). 남긴 문제 해설에는 '반복 출제'를 적는다. (사용자 요청 2026-12-08)
@@ -91,7 +109,7 @@ def build(year):
         "deckId": deck_id,
         "subject": "스마트 HACCP",
         "group": group_of(year),
-        "title": f"A · 기출 {data['title']} (원문 그대로)",
+        "title": title_of(year, data["title"]),
         "questions": qs,
     }
 
@@ -122,7 +140,8 @@ for k, n in CORE:
 core = {
     "deckId": "haccp-core",
     "subject": "스마트 HACCP",
-    "title": "HACCP 핵심 모음 (기출 중 HACCP 원칙·선행요건·위생관리 28문항)",
+    "group": G1,
+    "title": "1-1 · HACCP 핵심 모음 (기출 중 HACCP 원칙·선행요건·위생관리)",
     "questions": core_qs,
 }
 with open(f"{OUT}/core.json", "w", encoding="utf-8") as f:

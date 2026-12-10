@@ -1,7 +1,8 @@
 {
  "deckId": "haccp-core",
  "subject": "스마트 HACCP",
- "title": "HACCP 핵심 모음 (기출 중 HACCP 원칙·선행요건·위생관리 28문항)",
+ "group": "1단계 · HACCP 핵심 (먼저)",
+ "title": "1-1 · HACCP 핵심 모음 (기출 중 HACCP 원칙·선행요건·위생관리)",
  "questions": [
   {
    "id": 1,
