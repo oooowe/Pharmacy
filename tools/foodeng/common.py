@@ -63,6 +63,8 @@ def group_of(title):
     m = re.match(r"(\d+회전)", title)
     if m:
         return m.group(1)
+    if title.startswith("실전 모의고사"):
+        return "실전 모의고사"
     if title.startswith("식의 의미"):
         return "식의 의미"
     if title.startswith("예제 계산"):
