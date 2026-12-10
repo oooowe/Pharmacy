@@ -9,6 +9,9 @@ from past_data import PAST  # noqa: E402
 import past_data_2025  # noqa: E402,F401  (2025년 제1·2회를 PAST에 추가)
 import past_data_extra  # noqa: E402,F401  (슬라이드·문제집 추가 기출 3문항)
 import past_data_wisaengsa  # noqa: E402,F401  (위생사 2025 제47회)
+import past_data_ws_2022  # noqa: E402,F401  (위생사 2022 제44회)
+import past_data_ws_2021  # noqa: E402,F401  (위생사 2021 제43회)
+import past_data_ws_2020  # noqa: E402,F401  (위생사 2020 제42회)
 
 # 덱 키 → (문제 앞 표시, deckId, 파일명). 2025(제3회)는 처음 만든 덱이라 deckId를 그대로 둔다.
 META = {
@@ -20,7 +23,17 @@ META = {
     "extra": ("추가 기출", "haccp-past-extra", "past-extra.json"),
     "w47-food": ("위생사 47회 2교시", "haccp-ws47-food", "ws47-food.json"),
     "w47-law": ("위생사 47회", "haccp-ws47-law", "ws47-law.json"),
+    "w44-food": ("위생사 44회 2교시", "haccp-ws44-food", "ws44-food.json"),
+    "w44-law": ("위생사 44회", "haccp-ws44-law", "ws44-law.json"),
+    "w43-food": ("위생사 43회 2교시", "haccp-ws43-food", "ws43-food.json"),
+    "w43-law": ("위생사 43회", "haccp-ws43-law", "ws43-law.json"),
+    "w42-food": ("위생사 42회 2교시", "haccp-ws42-food", "ws42-food.json"),
+    "w42-law": ("위생사 42회", "haccp-ws42-law", "ws42-law.json"),
 }
+
+# 홈 화면 묶음(group). 덱이 많아져 기출을 시험 종류별로 묶는다(2026-12-10). 핵심 모음·B 덱은 묶음 없이 맨 위에 보인다.
+def group_of(key):
+    return "A · 위생사 기출" if str(key).startswith("w") else "A · 식품안전기사 기출"
 
 # 다른 회차와 같은 문제(보기 4개가 같거나 보기 하나만 다르고 정답이 같음)는 새 회차 덱에서 뺀다.
 # (뺀 문제 키, 번호) → (남겨 둔 문제 키, 번호). 남긴 문제 해설에는 '반복 출제'를 적는다. (사용자 요청 2026-12-08)
@@ -77,6 +90,7 @@ def build(year):
     return {
         "deckId": deck_id,
         "subject": "스마트 HACCP",
+        "group": group_of(year),
         "title": f"A · 기출 {data['title']} (원문 그대로)",
         "questions": qs,
     }

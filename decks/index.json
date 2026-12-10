@@ -98,6 +98,12 @@
     "haccp/past-2023.json",
     "haccp/past-extra.json",
     "haccp/ws47-food.json",
-    "haccp/ws47-law.json"
+    "haccp/ws47-law.json",
+    "haccp/ws44-food.json",
+    "haccp/ws44-law.json",
+    "haccp/ws43-food.json",
+    "haccp/ws43-law.json",
+    "haccp/ws42-food.json",
+    "haccp/ws42-law.json"
   ]
 }

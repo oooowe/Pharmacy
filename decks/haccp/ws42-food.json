@@ -1,0 +1,528 @@
+{
+ "deckId": "haccp-ws42-food",
+ "subject": "스마트 HACCP",
+ "group": "A · 위생사 기출",
+ "title": "A · 기출 위생사 2020년 제42회 2교시 식품위생학 (36~75번) (원문 그대로)",
+ "questions": [
+  {
+   "id": 36,
+   "question": "[위생사 42회 2교시 36번] 살균제의 살균력 평가 기준으로 이용되는 물질은?",
+   "choices": [
+    "석탄산",
+    "알코올",
+    "질산은",
+    "크레졸",
+    "포르말린"
+   ],
+   "answer": "석탄산",
+   "explanation": "정답: 석탄산\n(국시원 최종답안)\n\n해설:\n석탄산(페놀)은 살균력 비교의 기준(석탄산계수)이다. 석탄산계수 = 시험 소독제의 희석배수 ÷ 석탄산의 희석배수.\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· 석탄산 → 정답\n· 알코올 → 틀림\n· 질산은 → 틀림\n· 크레졸 → 석탄산계수 2\n· 포르말린 → 틀림"
+  },
+  {
+   "id": 37,
+   "question": "[위생사 42회 2교시 37번] 염소를 함유하는 플라스틱이나 쓰레기를 태울 때 생성되는 유독물질은?",
+   "choices": [
+    "다이옥신(dioxin)",
+    "메탄올(methanol)",
+    "니트로사민(nitrosamine)",
+    "비스페놀 A(bisphenol A)",
+    "트리메틸아민(trimethylamine)"
+   ],
+   "answer": "다이옥신(dioxin)",
+   "explanation": "정답: 다이옥신(dioxin)\n(국시원 최종답안)\n\n해설:\nPVC 등 염소 함유 물질 소각 시 다이옥신 생성. (식품안전기사 2024 14번과 연결)\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· 다이옥신(dioxin) → 정답\n· 메탄올(methanol) → 과실주·펙틴\n· 니트로사민(nitrosamine) → 아질산염 + 아민\n· 비스페놀 A(bisphenol A) → PC 수지 용출\n· 트리메틸아민(trimethylamine) → 어류 부패"
+  },
+  {
+   "id": 38,
+   "question": "[위생사 42회 2교시 38번] 식중독의 외인성 위해요인은?",
+   "choices": [
+    "버섯독",
+    "방사성물질",
+    "시안배당체",
+    "산화된 유지",
+    "식물알칼로이드"
+   ],
+   "answer": "방사성물질",
+   "explanation": "정답: 방사성물질\n(국시원 최종답안)\n\n해설:\n외인성 = 밖에서 들어온 것(방사성물질, 농약, 첨가물, 미생물). 버섯독·시안배당체·알칼로이드는 내인성, 산화 유지는 유기성.\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· 버섯독 → 내인성\n· 방사성물질 → 정답\n· 시안배당체 → 내인성\n· 산화된 유지 → 유기성\n· 식물알칼로이드 → 내인성"
+  },
+  {
+   "id": 39,
+   "question": "[위생사 42회 2교시 39번] 실험동물에게 시험물질을 1회만 투여하여 그 독성의 영향을 관찰하는 시험법은?",
+   "choices": [
+    "발암성 시험",
+    "급성독성 시험",
+    "만성독성 시험",
+    "변이원성 시험",
+    "아급성독성 시험"
+   ],
+   "answer": "급성독성 시험",
+   "explanation": "정답: 급성독성 시험\n(국시원 최종답안)\n\n해설:\n급성독성시험: 1회 투여, LD50 측정.\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· 발암성 시험 → 장기 투여\n· 급성독성 시험 → 정답\n· 만성독성 시험 → 장기 투여\n· 변이원성 시험 → 유전자 영향\n· 아급성독성 시험 → 1~3개월 반복"
+  },
+  {
+   "id": 40,
+   "question": "[위생사 42회 2교시 40번] 토양에 분포하는 아포형성 세균의 속명으로 옳은 것은?",
+   "choices": [
+    "비브리오(Vibrio)",
+    "바실루스(Bacillus)",
+    "프로테우스(Proteus)",
+    "살모넬라(Salmonella)",
+    "엔테로박터(Enterobacter)"
+   ],
+   "answer": "바실루스(Bacillus)",
+   "explanation": "정답: 바실루스(Bacillus)\n(국시원 최종답안)\n\n해설:\nBacillus는 토양에 널리 분포하는 호기성 아포형성균이다.\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· 비브리오(Vibrio) → 바닷물, 무포자\n· 바실루스(Bacillus) → 정답\n· 프로테우스(Proteus) → 무포자\n· 살모넬라(Salmonella) → 무포자\n· 엔테로박터(Enterobacter) → 무포자"
+  },
+  {
+   "id": 41,
+   "question": "[위생사 42회 2교시 41번] 식품에 존재하는 미생물 중 곰팡이(fungi)에 속하는 것은?",
+   "choices": [
+    "Penicillium",
+    "Micrococcus",
+    "Lactobacillus",
+    "Pseudomonas",
+    "Staphylococcus"
+   ],
+   "answer": "Penicillium",
+   "explanation": "정답: Penicillium\n(국시원 최종답안)\n\n해설:\nPenicillium(푸른곰팡이)만 곰팡이이고 나머지는 세균이다.\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· Penicillium → 정답\n· Micrococcus → 세균(구균)\n· Lactobacillus → 세균(유산균)\n· Pseudomonas → 세균\n· Staphylococcus → 세균"
+  },
+  {
+   "id": 42,
+   "question": "[위생사 42회 2교시 42번] 식품의 분변오염 지표균으로 이용되는 것은?",
+   "choices": [
+    "대장균군",
+    "일반세균",
+    "콜레라균",
+    "살모넬라균",
+    "포도상구균"
+   ],
+   "answer": "대장균군",
+   "explanation": "정답: 대장균군\n(국시원 최종답안)\n\n해설:\n대장균군은 분변 오염의 지표미생물이다.\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· 대장균군 → 정답\n· 일반세균 → 전반적 오염도\n· 콜레라균 → 병원균\n· 살모넬라균 → 병원균\n· 포도상구균 → 병원균"
+  },
+  {
+   "id": 43,
+   "question": "[위생사 42회 2교시 43번] 식용유지의 산패를 확인하기 위한 지표는?",
+   "choices": [
+    "헤너가(Hener value)",
+    "카르보닐가(Carbonyl value)",
+    "폴렌스키가(Polenske value)",
+    "비누화가(Saponification value)",
+    "라이헤르트마이슬가(Reichert-Meissl value)"
+   ],
+   "answer": "카르보닐가(Carbonyl value)",
+   "explanation": "정답: 카르보닐가(Carbonyl value)\n(국시원 최종답안)\n\n해설:\n산패 지표: 과산화물가, 카르보닐가, 산가, TBA가. 나머지는 유지의 특성(지방산 조성) 지표.\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· 헤너가(Hener value) → 불용성 지방산\n· 카르보닐가(Carbonyl value) → 정답\n· 폴렌스키가(Polenske value) → 불용성 휘발성 지방산\n· 비누화가(Saponification value) → 평균 분자량\n· 라이헤르트마이슬가(Reichert-Meissl value) → 수용성 휘발성 지방산"
+  },
+  {
+   "id": 44,
+   "question": "[위생사 42회 2교시 44번] 단백질 식품의 부패 생성물은?",
+   "choices": [
+    "아민(amine)",
+    "과산화물(peroxide)",
+    "엔테로톡신(enterotoxin)",
+    "메틸알코올(methyl alcohol)",
+    "아마니타톡신(amanitatoxin)"
+   ],
+   "answer": "아민(amine)",
+   "explanation": "정답: 아민(amine)\n(국시원 최종답안)\n\n해설:\n단백질 부패 → 아민류, 암모니아, 황화수소, 인돌 등.\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· 아민(amine) → 정답\n· 과산화물(peroxide) → 지방 산패\n· 엔테로톡신(enterotoxin) → 세균 독소\n· 메틸알코올(methyl alcohol) → 펙틴 분해\n· 아마니타톡신(amanitatoxin) → 독버섯"
+  },
+  {
+   "id": 45,
+   "question": "[위생사 42회 2교시 45번] 자외선 살균에 대한 설명으로 옳은 것은?",
+   "choices": [
+    "투과력이 강하다.",
+    "잔류 효과가 있다.",
+    "살균등의 파장은 253.7 nm이다.",
+    "특정세균에만 살균 효과가 있다.",
+    "유기물 존재 시 살균력이 높아진다."
+   ],
+   "answer": "살균등의 파장은 253.7 nm이다.",
+   "explanation": "정답: 살균등의 파장은 253.7 nm이다.\n(국시원 최종답안)\n\n해설:\n자외선 살균등 파장 253.7nm(260nm 부근이 가장 효과적). 투과력 약함(표면만), 잔류효과 없음, 모든 균에 효과, 유기물이 있으면 효과 감소.\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· 투과력이 강하다. → 틀림 — 약함\n· 잔류 효과가 있다. → 틀림\n· 살균등의 파장은 253.7 nm이다. → 정답\n· 특정세균에만 살균 효과가 있다. → 틀림\n· 유기물 존재 시 살균력이 높아진다. → 틀림 — 낮아짐"
+  },
+  {
+   "id": 46,
+   "question": "[위생사 42회 2교시 46번] 감염독소형(생체 내 독소형) 식중독을 일으키는 세균은?",
+   "choices": [
+    "Campylobacter jejuni",
+    "Staphylococcus aureus",
+    "Clostridium perfringens",
+    "Listeria monocytogenes",
+    "Vibrio parahaemolyticus"
+   ],
+   "answer": "Clostridium perfringens",
+   "explanation": "정답: Clostridium perfringens\n(국시원 최종답안)\n\n해설:\n웰치균은 장 안에서 포자를 만들며 독소를 내는 생체 내 독소형(중간형)이다. 황색포도상구균은 식품 내 독소형.\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· Campylobacter jejuni → 감염형\n· Staphylococcus aureus → 식품 내 독소형\n· Clostridium perfringens → 정답\n· Listeria monocytogenes → 감염형\n· Vibrio parahaemolyticus → 감염형"
+  },
+  {
+   "id": 47,
+   "question": "[위생사 42회 2교시 47번] Vibrio parahaemolyticus에 대한 설명으로 옳은 것은?",
+   "choices": [
+    "포자를 형성한다.",
+    "그람양성의 간균이다.",
+    "편성혐기성 세균이다.",
+    "주모성 편모를 갖는다.",
+    "60℃에서 30분 가열로 사멸된다."
+   ],
+   "answer": "60℃에서 30분 가열로 사멸된다.",
+   "explanation": "정답: 60℃에서 30분 가열로 사멸된다.\n(국시원 최종답안)\n\n해설:\n장염비브리오: 그람음성, 무포자, 통성혐기성, 단모성 편모, 열에 약함(60℃ 가열로 사멸).\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· 포자를 형성한다. → 틀림\n· 그람양성의 간균이다. → 틀림 — 그람음성\n· 편성혐기성 세균이다. → 틀림\n· 주모성 편모를 갖는다. → 틀림 — 단모성\n· 60℃에서 30분 가열로 사멸된다. → 정답"
+  },
+  {
+   "id": 48,
+   "question": "[위생사 42회 2교시 48번] 용혈요독증후군(hemolytic uremic syndrome)을 유발하는 병원성 대장균은?",
+   "choices": [
+    "장관병원성 대장균",
+    "장관응집성 대장균",
+    "장관출혈성 대장균",
+    "장관침입성 대장균",
+    "장관독소원성 대장균"
+   ],
+   "answer": "장관출혈성 대장균",
+   "explanation": "정답: 장관출혈성 대장균\n(국시원 최종답안)\n\n해설:\n장관출혈성 대장균(O157:H7)의 베로톡신이 용혈성요독증후군을 일으킨다.\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· 장관병원성 대장균 → 틀림\n· 장관응집성 대장균 → 틀림\n· 장관출혈성 대장균 → 정답\n· 장관침입성 대장균 → 틀림\n· 장관독소원성 대장균 → 틀림"
+  },
+  {
+   "id": 49,
+   "question": "[위생사 42회 2교시 49번] 다음의 식중독균은?\n\n• 장내세균과에 속한다.\n• 4℃ 이하의 냉장온도에서도 증식이 가능하다.\n• 돈육의 냉장, 냉동 및 유통과정에서 주의를 요한다.",
+   "choices": [
+    "Bacillus cereus",
+    "Yersinia enterocolitica",
+    "Clostridium botulinum",
+    "Staphylococcus aureus",
+    "Vibrio parahaemolyticus"
+   ],
+   "answer": "Yersinia enterocolitica",
+   "explanation": "정답: Yersinia enterocolitica\n(국시원 최종답안)\n\n해설:\n여시니아: 장내세균과, 저온 증식, 돼지고기.\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· Bacillus cereus → 틀림\n· Yersinia enterocolitica → 정답\n· Clostridium botulinum → 틀림\n· Staphylococcus aureus → 틀림\n· Vibrio parahaemolyticus → 틀림"
+  },
+  {
+   "id": 50,
+   "question": "[위생사 42회 2교시 50번] 다음의 식중독을 일으키는 균은?\n\n• 잠복기가 평균 3시간으로 매우 짧다.\n• 구토가 나타나며 발열이 거의 없다.\n• 유제품, 식육제품, 도시락 등이 원인식품이다.",
+   "choices": [
+    "Campylobacter jejuni",
+    "Yersinia enterocolitica",
+    "Staphylococcus aureus",
+    "Listeria monocytogenes",
+    "Salmonella Typhimurium"
+   ],
+   "answer": "Staphylococcus aureus",
+   "explanation": "정답: Staphylococcus aureus\n(국시원 최종답안)\n\n해설:\n황색포도상구균: 잠복기 가장 짧음(평균 3시간), 구토, 발열 거의 없음.\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· Campylobacter jejuni → 틀림\n· Yersinia enterocolitica → 틀림\n· Staphylococcus aureus → 정답\n· Listeria monocytogenes → 틀림\n· Salmonella Typhimurium → 고열"
+  },
+  {
+   "id": 51,
+   "question": "[위생사 42회 2교시 51번] Clostridium botulinum이 생산하는 독소는?",
+   "choices": [
+    "삭시톡신(saxitoxin)",
+    "시큐톡신(cicutoxin)",
+    "베로톡신(verotoxin)",
+    "뉴로톡신(neurotoxin)",
+    "엔테로톡신(enterotoxin)"
+   ],
+   "answer": "뉴로톡신(neurotoxin)",
+   "explanation": "정답: 뉴로톡신(neurotoxin)\n(국시원 최종답안)\n\n해설:\n보툴리눔 = 신경독소(neurotoxin).\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· 삭시톡신(saxitoxin) → 패독\n· 시큐톡신(cicutoxin) → 독미나리\n· 베로톡신(verotoxin) → O157\n· 뉴로톡신(neurotoxin) → 정답\n· 엔테로톡신(enterotoxin) → 포도상구균 등"
+  },
+  {
+   "id": 52,
+   "question": "[위생사 42회 2교시 52번] 다음의 식중독을 일으키는 균은?\n\n• 엔테로톡신(enterotoxin)이 식중독을 유발한다.\n• 식중독 형태에는 설사형과 구토형이 있다.\n• 동·식물성 단백질 및 전분질 식품에 의한 것이 많다.",
+   "choices": [
+    "Bacillus cereus",
+    "Campylobacter coli",
+    "Salmonella Enteritidis",
+    "Yersinia enterocolitica",
+    "Listeria monocytogenes"
+   ],
+   "answer": "Bacillus cereus",
+   "explanation": "정답: Bacillus cereus\n(국시원 최종답안)\n\n해설:\n바실러스 세레우스: 설사형(식육·수프)·구토형(쌀밥·볶음밥).\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· Bacillus cereus → 정답\n· Campylobacter coli → 틀림\n· Salmonella Enteritidis → 틀림\n· Yersinia enterocolitica → 틀림\n· Listeria monocytogenes → 틀림"
+  },
+  {
+   "id": 53,
+   "question": "[위생사 42회 2교시 53번] 히스타민(histamine)을 생성하여 알레르기성 식중독을 유발하는 세균은?",
+   "choices": [
+    "Vibrio vulnificus",
+    "Morganella morganii",
+    "Cronobacter sakazakii",
+    "Yersinia enterocolitica",
+    "Clostridium botulinum"
+   ],
+   "answer": "Morganella morganii",
+   "explanation": "정답: Morganella morganii\n(국시원 최종답안)\n\n해설:\nMorganella morganii가 붉은살 생선의 히스티딘을 탈탄산해 히스타민을 만든다.\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· Vibrio vulnificus → 패혈증\n· Morganella morganii → 정답\n· Cronobacter sakazakii → 분유\n· Yersinia enterocolitica → 저온\n· Clostridium botulinum → 신경독"
+  },
+  {
+   "id": 54,
+   "question": "[위생사 42회 2교시 54번] 유해 인공 감미료는?",
+   "choices": [
+    "수단 III(Sudan III)",
+    "롱갈리트(rongalite)",
+    "아우라민(auramine)",
+    "시클라메이트(cyclamate)",
+    "포름알데히드(formaldehyde)"
+   ],
+   "answer": "시클라메이트(cyclamate)",
+   "explanation": "정답: 시클라메이트(cyclamate)\n(국시원 최종답안)\n\n해설:\n유해 감미료: 시클라메이트, 둘신, 에틸렌글리콜, 페릴라틴. 수단Ⅲ·아우라민 = 유해 착색료, 롱갈리트 = 유해 표백제, 포름알데히드 = 유해 보존료.\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· 수단 III(Sudan III) → 착색료\n· 롱갈리트(rongalite) → 표백제\n· 아우라민(auramine) → 착색료\n· 시클라메이트(cyclamate) → 정답\n· 포름알데히드(formaldehyde) → 보존료"
+  },
+  {
+   "id": 55,
+   "question": "[위생사 42회 2교시 55번] 이타이이타이병의 특징으로 옳은 것은?",
+   "choices": [
+    "빈혈이 생긴다.",
+    "연록이 나타난다.",
+    "연산통이 나타난다.",
+    "골연화증을 일으킨다.",
+    "비중격천공을 일으킨다."
+   ],
+   "answer": "골연화증을 일으킨다.",
+   "explanation": "정답: 골연화증을 일으킨다.\n(국시원 최종답안)\n\n해설:\n카드뮴 중독(이타이이타이병): 신장장애, 골연화증. 빈혈·연록·연산통 = 납, 비중격천공 = 크롬.\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· 빈혈이 생긴다. → 납\n· 연록이 나타난다. → 납(잇몸 착색)\n· 연산통이 나타난다. → 납\n· 골연화증을 일으킨다. → 정답\n· 비중격천공을 일으킨다. → 크롬"
+  },
+  {
+   "id": 56,
+   "question": "[위생사 42회 2교시 56번] 체내에서 대사되어 아코니타아제(aconitase)의 활성을 저해하여서 독성을 나타내는 농약은?",
+   "choices": [
+    "비소제",
+    "유기인제",
+    "유기불소제",
+    "유기염소제",
+    "카바메이트제"
+   ],
+   "answer": "유기불소제",
+   "explanation": "정답: 유기불소제\n(국시원 최종답안)\n\n해설:\n유기불소제(프라톨, 휴솔)는 TCA 회로의 아코니타아제를 저해한다. 유기인제·카바메이트는 콜린에스테라제 저해.\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· 비소제 → 틀림\n· 유기인제 → 콜린에스테라제\n· 유기불소제 → 정답\n· 유기염소제 → 신경독·잔류\n· 카바메이트제 → 콜린에스테라제"
+  },
+  {
+   "id": 57,
+   "question": "[위생사 42회 2교시 57번] 포름알데히드(formaldehyde)가 용출될 수 있는 열경화성 수지는?",
+   "choices": [
+    "멜라민 수지",
+    "염화비닐 수지",
+    "폴리스틸렌 수지",
+    "폴리에틸렌 수지",
+    "폴리프로필렌 수지"
+   ],
+   "answer": "멜라민 수지",
+   "explanation": "정답: 멜라민 수지\n(국시원 최종답안)\n\n해설:\n열경화성(페놀·요소·멜라민) → 포름알데히드. 나머지는 열가소성.\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· 멜라민 수지 → 정답\n· 염화비닐 수지 → 열가소성\n· 폴리스틸렌 수지 → 열가소성\n· 폴리에틸렌 수지 → 열가소성\n· 폴리프로필렌 수지 → 열가소성"
+  },
+  {
+   "id": 58,
+   "question": "[위생사 42회 2교시 58번] 덜 익은 매실(청매)의 독성분은?",
+   "choices": [
+    "리신(ricin)",
+    "솔라닌(solanine)",
+    "고시폴(gossypol)",
+    "시큐톡신(cicutoxin)",
+    "아미그달린(amygdalin)"
+   ],
+   "answer": "아미그달린(amygdalin)",
+   "explanation": "정답: 아미그달린(amygdalin)\n(국시원 최종답안)\n\n해설:\n청매 = 아미그달린(시안배당체).\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· 리신(ricin) → 피마자\n· 솔라닌(solanine) → 감자\n· 고시폴(gossypol) → 목화씨\n· 시큐톡신(cicutoxin) → 독미나리\n· 아미그달린(amygdalin) → 정답"
+  },
+  {
+   "id": 59,
+   "question": "[위생사 42회 2교시 59번] 황변미 중독의 원인독소는?",
+   "choices": [
+    "아플라톡신(aflatoxin)",
+    "에르고톡신(ergotoxin)",
+    "엔테로톡신(enterotoxin)",
+    "이슬란디톡신(islanditoxin)",
+    "테트로도톡신(tetrodotoxin)"
+   ],
+   "answer": "이슬란디톡신(islanditoxin)",
+   "explanation": "정답: 이슬란디톡신(islanditoxin)\n(국시원 최종답안)\n\n해설:\n황변미독(Penicillium): 시트리닌, 시트레오비리딘, 아이슬란디톡신, 루테오스카이린.\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· 아플라톡신(aflatoxin) → Aspergillus\n· 에르고톡신(ergotoxin) → 맥각\n· 엔테로톡신(enterotoxin) → 세균\n· 이슬란디톡신(islanditoxin) → 정답\n· 테트로도톡신(tetrodotoxin) → 복어"
+  },
+  {
+   "id": 60,
+   "question": "[위생사 42회 2교시 60번] 맥각균(Claviceps purpurea)이 생산하는 곰팡이독소는?",
+   "choices": [
+    "파툴린(patulin)",
+    "시트리닌(citrinin)",
+    "에르고톡신(ergotoxin)",
+    "루브라톡신(rubratoxin)",
+    "제아랄레논(zearalenone)"
+   ],
+   "answer": "에르고톡신(ergotoxin)",
+   "explanation": "정답: 에르고톡신(ergotoxin)\n(국시원 최종답안)\n\n해설:\n맥각균(보리·호밀) = 에르고톡신, 에르고타민.\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· 파툴린(patulin) → Penicillium\n· 시트리닌(citrinin) → Penicillium\n· 에르고톡신(ergotoxin) → 정답\n· 루브라톡신(rubratoxin) → Penicillium\n· 제아랄레논(zearalenone) → Fusarium"
+  },
+  {
+   "id": 61,
+   "question": "[위생사 42회 2교시 61번] 바이러스성 경구감염병은?",
+   "choices": [
+    "이질",
+    "성홍열",
+    "콜레라",
+    "A형간염",
+    "파라티푸스"
+   ],
+   "answer": "A형간염",
+   "explanation": "정답: A형간염\n(국시원 최종답안)\n\n해설:\nA형간염 = 바이러스. 나머지는 세균.\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· 이질 → 세균\n· 성홍열 → 세균\n· 콜레라 → 세균\n· A형간염 → 정답\n· 파라티푸스 → 세균"
+  },
+  {
+   "id": 62,
+   "question": "[위생사 42회 2교시 62번] 장티푸스균의 속명은?",
+   "choices": [
+    "Proteus",
+    "Escherichia",
+    "Salmonella",
+    "Clostridium",
+    "Pseudomonas"
+   ],
+   "answer": "Salmonella",
+   "explanation": "정답: Salmonella\n(국시원 최종답안)\n\n해설:\n장티푸스 = Salmonella Typhi.\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· Proteus → 틀림\n· Escherichia → 틀림\n· Salmonella → 정답\n· Clostridium → 틀림\n· Pseudomonas → 틀림"
+  },
+  {
+   "id": 63,
+   "question": "[위생사 42회 2교시 63번] 다음의 경구감염병은?\n\n• 복통, 구토, 쌀뜨물 같은 설사 등의 증상이 발생한다.\n• 수분 손실로 인한 탈수 증상이 나타난다.",
+   "choices": [
+    "성홍열",
+    "콜레라",
+    "장티푸스",
+    "디프테리아",
+    "파라티푸스"
+   ],
+   "answer": "콜레라",
+   "explanation": "정답: 콜레라\n(국시원 최종답안)\n\n해설:\n콜레라: 쌀뜨물 같은 설사, 심한 탈수.\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· 성홍열 → 틀림\n· 콜레라 → 정답\n· 장티푸스 → 고열\n· 디프테리아 → 호흡기\n· 파라티푸스 → 고열"
+  },
+  {
+   "id": 64,
+   "question": "[위생사 42회 2교시 64번] 보균자의 분변에 오염된 음식을 통하여 감염되며 주로 불현성 감염으로 나타나는 바이러스성 감염병은?",
+   "choices": [
+    "Q열",
+    "파상열",
+    "폴리오",
+    "장티푸스",
+    "렙토스피라증"
+   ],
+   "answer": "폴리오",
+   "explanation": "정답: 폴리오\n(국시원 최종답안)\n\n해설:\n폴리오는 분변-경구 감염 바이러스이며 대부분 불현성 감염이다.\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· Q열 → 리케치아\n· 파상열 → 세균\n· 폴리오 → 정답\n· 장티푸스 → 세균\n· 렙토스피라증 → 세균"
+  },
+  {
+   "id": 65,
+   "question": "[위생사 42회 2교시 65번] 인수공통감염병은?",
+   "choices": [
+    "이질",
+    "야토병",
+    "폴리오",
+    "콜레라",
+    "장티푸스"
+   ],
+   "answer": "야토병",
+   "explanation": "정답: 야토병\n(국시원 최종답안)\n\n해설:\n야토병(토끼)은 인수공통감염병이다.\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· 이질 → 사람\n· 야토병 → 정답\n· 폴리오 → 사람\n· 콜레라 → 사람\n· 장티푸스 → 사람"
+  },
+  {
+   "id": 66,
+   "question": "[위생사 42회 2교시 66번] 결핵의 원인이 되는 병원체는?",
+   "choices": [
+    "Bacillus anthracis",
+    "Brucella melitensis",
+    "Pasteurella tularensis",
+    "Erysipelothrix rhusiopathiae",
+    "Mycobacterium tuberculosis"
+   ],
+   "answer": "Mycobacterium tuberculosis",
+   "explanation": "정답: Mycobacterium tuberculosis\n(국시원 최종답안)\n\n해설:\n결핵 = Mycobacterium tuberculosis(소결핵은 M. bovis).\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· Bacillus anthracis → 탄저\n· Brucella melitensis → 브루셀라증\n· Pasteurella tularensis → 야토병\n· Erysipelothrix rhusiopathiae → 돈단독\n· Mycobacterium tuberculosis → 정답"
+  },
+  {
+   "id": 67,
+   "question": "[위생사 42회 2교시 67번] 채소류에 의해 감염되는 기생충은?",
+   "choices": [
+    "무구조충",
+    "유구조충",
+    "십이지장충",
+    "유극악구충",
+    "광절열두조충"
+   ],
+   "answer": "십이지장충",
+   "explanation": "정답: 십이지장충\n(국시원 최종답안)\n\n해설:\n채소 매개: 회충, 요충, 편충, 십이지장충(구충), 동양모양선충.\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· 무구조충 → 소고기\n· 유구조충 → 돼지고기\n· 십이지장충 → 정답\n· 유극악구충 → 민물고기\n· 광절열두조충 → 연어·송어"
+  },
+  {
+   "id": 68,
+   "question": "[위생사 42회 2교시 68번] 오징어 등 해산어류의 생식에 의해 감염되는 기생충은?",
+   "choices": [
+    "선모충",
+    "아니사키스",
+    "광절열두조충",
+    "만손열두조충",
+    "톡소플라스마"
+   ],
+   "answer": "아니사키스",
+   "explanation": "정답: 아니사키스\n(국시원 최종답안)\n\n해설:\n아니사키스: 오징어·고등어·대구 등 바다생선.\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· 선모충 → 돼지고기\n· 아니사키스 → 정답\n· 광절열두조충 → 민물고기\n· 만손열두조충 → 뱀·개구리\n· 톡소플라스마 → 고양이"
+  },
+  {
+   "id": 69,
+   "question": "[위생사 42회 2교시 69번] 식품의 변질이나 부패를 방지하기 위해 사용하는 식품첨가물은?",
+   "choices": [
+    "강화제",
+    "보존료",
+    "소포제",
+    "착향료",
+    "피막제"
+   ],
+   "answer": "보존료",
+   "explanation": "정답: 보존료\n(국시원 최종답안)\n\n해설:\n보존료: 미생물에 의한 변질을 막아 보존기간을 늘린다.\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· 강화제 → 영양\n· 보존료 → 정답\n· 소포제 → 거품 제거\n· 착향료 → 향\n· 피막제 → 표면 보호"
+  },
+  {
+   "id": 70,
+   "question": "[위생사 42회 2교시 70번] 식품의 최종 완성 전에 분해하거나 제거해야 하는 표백제는?",
+   "choices": [
+    "과산화수소",
+    "무수아황산",
+    "아황산나트륨",
+    "차아황산나트륨",
+    "메타중아황산칼륨"
+   ],
+   "answer": "과산화수소",
+   "explanation": "정답: 과산화수소\n(국시원 최종답안)\n\n해설:\n과산화수소는 최종 식품 완성 전에 분해 또는 제거해야 한다. 나머지는 환원 표백제(아황산류).\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· 과산화수소 → 정답\n· 무수아황산 → 환원 표백제\n· 아황산나트륨 → 환원 표백제\n· 차아황산나트륨 → 환원 표백제\n· 메타중아황산칼륨 → 환원 표백제"
+  },
+  {
+   "id": 71,
+   "question": "[위생사 42회 2교시 71번] 육류의 발색제는?",
+   "choices": [
+    "아질산나트륨",
+    "알긴산나트륨",
+    "안식향산나트륨",
+    "차아염소산나트륨",
+    "프로피온산나트륨"
+   ],
+   "answer": "아질산나트륨",
+   "explanation": "정답: 아질산나트륨\n(국시원 최종답안)\n\n해설:\n아질산나트륨(아질산염)은 육류 발색제이며 보툴리눔 억제 효과도 있다.\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· 아질산나트륨 → 정답\n· 알긴산나트륨 → 증점제\n· 안식향산나트륨 → 보존료\n· 차아염소산나트륨 → 살균제\n· 프로피온산나트륨 → 보존료"
+  },
+  {
+   "id": 72,
+   "question": "[위생사 42회 2교시 72번] 물과 기름을 잘 혼합시켜 분리되지 않도록 하는 식품첨가물은?",
+   "choices": [
+    "강화제",
+    "소포제",
+    "유화제",
+    "이형제",
+    "추출제"
+   ],
+   "answer": "유화제",
+   "explanation": "정답: 유화제\n(국시원 최종답안)\n\n해설:\n유화제: 레시틴, 글리세린지방산에스테르 등.\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· 강화제 → 틀림\n· 소포제 → 틀림\n· 유화제 → 정답\n· 이형제 → 틀림\n· 추출제 → 틀림"
+  },
+  {
+   "id": 73,
+   "question": "[위생사 42회 2교시 73번] 식품 살균에 사용하는 방사선원은?",
+   "choices": [
+    "3H",
+    "14C",
+    "36S",
+    "60Co",
+    "131I"
+   ],
+   "answer": "60Co",
+   "explanation": "정답: 60Co\n(국시원 최종답안)\n\n해설:\n식품 조사에는 주로 60Co(코발트-60)의 감마선을 쓴다.\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· 3H → 틀림\n· 14C → 틀림\n· 36S → 틀림\n· 60Co → 정답\n· 131I → 오염 지표 핵종"
+  },
+  {
+   "id": 74,
+   "question": "[위생사 42회 2교시 74번] 다음의 정의에 해당하는 용어는?\n\nHACCP을 적용하여 식품의 위해요소를 예방·제거하거나, 허용수준 이하로 감소시켜 당해 식품의 안전성을 확보할 수 있는 중요한 단계·과정 또는 공정을 말한다.",
+   "choices": [
+    "검증",
+    "위해요소",
+    "한계기준",
+    "중요관리점",
+    "HACCP 관리계획"
+   ],
+   "answer": "중요관리점",
+   "explanation": "정답: 중요관리점\n(국시원 최종답안)\n\n해설:\n중요관리점(CCP)의 정의.\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· 검증 → 원칙 6\n· 위해요소 → 틀림\n· 한계기준 → 원칙 3\n· 중요관리점 → 정답\n· HACCP 관리계획 → 틀림"
+  },
+  {
+   "id": 75,
+   "question": "[위생사 42회 2교시 75번] HACCP 적용을 위한 12절차 중 준비(예비)단계에 속하는 것은?",
+   "choices": [
+    "위해요소 분석",
+    "공정흐름도 작성",
+    "중요관리점 결정",
+    "개선조치방법 수립",
+    "모니터링체계 확립"
+   ],
+   "answer": "공정흐름도 작성",
+   "explanation": "정답: 공정흐름도 작성\n(국시원 최종답안)\n\n해설:\n준비 5단계: 팀 구성, 제품설명서, 용도 확인, 공정흐름도 작성, 현장 확인. 나머지는 7원칙.\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· 위해요소 분석 → 원칙 1\n· 공정흐름도 작성 → 정답\n· 중요관리점 결정 → 원칙 2\n· 개선조치방법 수립 → 원칙 5\n· 모니터링체계 확립 → 원칙 4"
+  }
+ ]
+}
