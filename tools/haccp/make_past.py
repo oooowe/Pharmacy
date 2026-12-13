@@ -154,6 +154,12 @@ print(f"{OUT}/core.json", len(core_qs))
 
 # 2-4 위생사 2025 식품위생학 중 식중독균 문제만 모은 덱 (사용자 요청 2026-12-13)
 GERM = [("w47-food", n) for n in range(47, 54)]
+# 2026-12-13 "모음으로 해줘": 다른 기출 덱의 세균성 식중독균 문제를 뒤에 붙인다(앞 7문항 번호 유지).
+GERM += [(2025, 2), (2025, 14), (2025, 16), ("2025-1", 9), ("2025-1", 12), ("2025-1", 18), ("2025-2", 15),
+         (2023, 1), (2023, 9), (2023, 11), (2025, 19),
+         ("w44-food", 47), ("w44-food", 48), ("w44-food", 49), ("w44-food", 50), ("w44-food", 51), ("w44-law", 322), ("w44-law", 324),
+         ("w43-food", 48), ("w43-food", 49), ("w43-food", 51), ("w43-food", 52), ("w43-food", 53), ("w43-law", 323), ("w43-law", 324),
+         ("w42-food", 46), ("w42-food", 47), ("w42-food", 48), ("w42-food", 49), ("w42-food", 50), ("w42-food", 51), ("w42-food", 52), ("w42-food", 53)]
 germ_qs = []
 for k, n in GERM:
     src = next(q for q in build(k)["questions"] if q["id"] == n)
@@ -162,7 +168,7 @@ germ = {
     "deckId": "haccp-ws47-germs",
     "subject": "스마트 HACCP",
     "group": G2,
-    "title": "2-4+ · 위생사 2025 식중독균 문제만 (47~53번)",
+    "title": "2-7 · 식중독균 모음 (식품안전기사·위생사 기출)",
     "questions": germ_qs,
 }
 with open(f"{OUT}/ws47-germs.json", "w", encoding="utf-8") as f:
