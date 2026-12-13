@@ -1,0 +1,99 @@
+{
+ "deckId": "haccp-ws47-germs",
+ "subject": "스마트 HACCP",
+ "group": "2단계 · 최신 기출 2025",
+ "title": "2-4+ · 위생사 2025 식중독균 문제만 (47~53번)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[위생사 47회 2교시 47번] 살모넬라(Salmonella) 식중독균의 특징으로 옳은 것은?",
+   "choices": [
+    "구균이다.",
+    "초고온균이다.",
+    "포자형성균이다.",
+    "통성혐기성균이다.",
+    "독소형 식중독균이다."
+   ],
+   "answer": "통성혐기성균이다.",
+   "explanation": "정답: 통성혐기성균이다.\n(국시원 최종답안)\n\n해설:\n살모넬라: 그람음성 간균, 주모성 편모, 포자 없음, 통성혐기성, 감염형 식중독. 60℃ 20분 가열로 사멸.\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· 구균이다. → 틀림 — 간균\n· 초고온균이다. → 틀림 — 중온균\n· 포자형성균이다. → 틀림 — 포자 없음\n· 통성혐기성균이다. → 정답\n· 독소형 식중독균이다. → 틀림 — 감염형"
+  },
+  {
+   "id": 2,
+   "question": "[위생사 47회 2교시 48번] 장염 비브리오 식중독균(Vibrio parahaemolyticus)의 특징으로 옳은 것은?",
+   "choices": [
+    "구균이다.",
+    "호염균이다.",
+    "편모가 없다.",
+    "그람양성균이다.",
+    "내열성 포자를 생성한다."
+   ],
+   "answer": "호염균이다.",
+   "explanation": "정답: 호염균이다.\n(국시원 최종답안)\n\n해설:\n장염비브리오: 그람음성 간균(약간 굽음), 단모성 편모, 호염성(3~4% 소금에서 잘 자람), 포자 없음. 어패류·생선회가 원인 식품.\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· 구균이다. → 틀림 — 간균\n· 호염균이다. → 정답\n· 편모가 없다. → 틀림 — 편모 있음\n· 그람양성균이다. → 틀림 — 그람음성\n· 내열성 포자를 생성한다. → 틀림 — 포자 없음"
+  },
+  {
+   "id": 3,
+   "question": "[위생사 47회 2교시 49번] 다음에서 설명하는 식중독균은?\n\n• 내염성이 있다.\n• 원인균은 5℃의 냉장 온도에서 생육한다.\n• 메스꺼움, 구토, 설사와 함께 수막염, 패혈증과 같은 합병증을 유발할 수도 있다.",
+   "choices": [
+    "Bacillus cereus",
+    "Listeria monocytogenes",
+    "Pathogenic Escherichia coli",
+    "Staphylococcus aureus",
+    "Clostridium perfringens"
+   ],
+   "answer": "Listeria monocytogenes",
+   "explanation": "정답: Listeria monocytogenes\n(국시원 최종답안)\n\n해설:\n리스테리아는 냉장 온도에서도 자라고 소금에도 강하다. 임산부·노약자에게 수막염, 패혈증, 유산을 일으킬 수 있다.\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· Bacillus cereus → 포자형성, 구토형·설사형\n· Listeria monocytogenes → 정답 — 냉장 생육, 수막염\n· Pathogenic Escherichia coli → 분변 오염\n· Staphylococcus aureus → 장독소, 화농\n· Clostridium perfringens → 편성혐기성, 대량조리"
+  },
+  {
+   "id": 4,
+   "question": "[위생사 47회 2교시 50번] 다음에서 설명하는 식중독균은?\n\n• 형태는 나선형의 간균이다.\n• 미호기성으로 5~10% 산소 존재하에서 잘 자란다.",
+   "choices": [
+    "Bacillus subtilis",
+    "Salmonella Enteritidis",
+    "Campylobacter jejuni",
+    "Vibrio parahaemolyticus",
+    "Pathogenic Escherichia coli"
+   ],
+   "answer": "Campylobacter jejuni",
+   "explanation": "정답: Campylobacter jejuni\n(국시원 최종답안)\n\n해설:\n캠필로박터 제주니는 나선형(S자) 간균, 미호기성, 42℃ 부근에서 잘 자라며 닭고기가 주 원인 식품이다.\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· Bacillus subtilis → 고초균, 호기성\n· Salmonella Enteritidis → 통성혐기성\n· Campylobacter jejuni → 정답\n· Vibrio parahaemolyticus → 호염성\n· Pathogenic Escherichia coli → 통성혐기성"
+  },
+  {
+   "id": 5,
+   "question": "[위생사 47회 2교시 51번] 여시니아 식중독균(Yersinia enterocolitica)의 특징은?",
+   "choices": [
+    "구균이다.",
+    "편모가 없다.",
+    "그람양성균이다.",
+    "포자를 생성한다.",
+    "냉장 조건에서도 생육이 가능하다."
+   ],
+   "answer": "냉장 조건에서도 생육이 가능하다.",
+   "explanation": "정답: 냉장 조건에서도 생육이 가능하다.\n(국시원 최종답안)\n\n해설:\n여시니아: 그람음성 간균, 주모성 편모(25℃ 정도에서), 포자 없음, 0~5℃ 저온에서도 자라는 저온균. 돼지고기·우유가 원인.\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· 구균이다. → 틀림 — 간균\n· 편모가 없다. → 틀림 — 편모 있음\n· 그람양성균이다. → 틀림 — 그람음성\n· 포자를 생성한다. → 틀림\n· 냉장 조건에서도 생육이 가능하다. → 정답 — 저온 생육"
+  },
+  {
+   "id": 6,
+   "question": "[위생사 47회 2교시 52번] 황색포도상구균(Staphylococcus aureus)의 특징은?",
+   "choices": [
+    "장독소 생성균이다.",
+    "운동성이 있다.",
+    "그람음성균이다.",
+    "포자를 생성한다.",
+    "편성혐기성균이다."
+   ],
+   "answer": "장독소 생성균이다.",
+   "explanation": "정답: 장독소 생성균이다.\n(국시원 최종답안)\n\n해설:\n황색포도상구균: 그람양성 구균, 편모 없음(운동성 없음), 포자 없음, 통성혐기성. 내열성 장독소(enterotoxin)를 만드는 독소형.\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· 장독소 생성균이다. → 정답\n· 운동성이 있다. → 틀림\n· 그람음성균이다. → 틀림 — 그람양성\n· 포자를 생성한다. → 틀림\n· 편성혐기성균이다. → 틀림 — 통성혐기성"
+  },
+  {
+   "id": 7,
+   "question": "[위생사 47회 2교시 53번] 보툴리눔 식중독균(Clostridium botulinum)의 특징은?",
+   "choices": [
+    "간균이다.",
+    "단모균이다.",
+    "그람음성균이다.",
+    "통성혐기성균이다.",
+    "포자를 생성하지 않는다."
+   ],
+   "answer": "간균이다.",
+   "explanation": "정답: 간균이다.\n(국시원 최종답안)\n\n해설:\n보툴리눔: 그람양성 간균, 주모성 편모, 편성혐기성, 내열성 포자 형성. 신경독소(neurotoxin), 치사율 높음.\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· 간균이다. → 정답\n· 단모균이다. → 틀림 — 주모균\n· 그람음성균이다. → 틀림 — 그람양성\n· 통성혐기성균이다. → 틀림 — 편성혐기성\n· 포자를 생성하지 않는다. → 틀림 — 포자 형성"
+  }
+ ]
+}

@@ -151,3 +151,20 @@ core = {
 with open(f"{OUT}/core.json", "w", encoding="utf-8") as f:
     json.dump(core, f, ensure_ascii=False, indent=1)
 print(f"{OUT}/core.json", len(core_qs))
+
+# 2-4 위생사 2025 식품위생학 중 식중독균 문제만 모은 덱 (사용자 요청 2026-12-13)
+GERM = [("w47-food", n) for n in range(47, 54)]
+germ_qs = []
+for k, n in GERM:
+    src = next(q for q in build(k)["questions"] if q["id"] == n)
+    germ_qs.append(dict(src, id=len(germ_qs) + 1))
+germ = {
+    "deckId": "haccp-ws47-germs",
+    "subject": "스마트 HACCP",
+    "group": G2,
+    "title": "2-4+ · 위생사 2025 식중독균 문제만 (47~53번)",
+    "questions": germ_qs,
+}
+with open(f"{OUT}/ws47-germs.json", "w", encoding="utf-8") as f:
+    json.dump(germ, f, ensure_ascii=False, indent=1)
+print(f"{OUT}/ws47-germs.json", len(germ_qs))
