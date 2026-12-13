@@ -101,6 +101,7 @@
     "haccp/core.json",
     "haccp/b1-principles.json",
     "haccp/b2-prereq.json",
+    "haccp/v1-core.json",
     "haccp/past-2025-1.json",
     "haccp/past-2025-2.json",
     "haccp/past-2025.json",
