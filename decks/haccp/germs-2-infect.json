@@ -1,0 +1,264 @@
+{
+ "deckId": "haccp-germs-infect",
+ "subject": "스마트 HACCP",
+ "group": "2단계 · 최신 기출 2025",
+ "title": "2-8 · 식중독균 ② 감염형균 (살모넬라·비브리오·대장균·캠필로박터·여시니아·리스테리아)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[위생사 47회 2교시 47번] 살모넬라(Salmonella) 식중독균의 특징으로 옳은 것은?",
+   "choices": [
+    "구균이다.",
+    "초고온균이다.",
+    "포자형성균이다.",
+    "통성혐기성균이다.",
+    "독소형 식중독균이다."
+   ],
+   "answer": "통성혐기성균이다.",
+   "explanation": "정답: 통성혐기성균이다.\n(국시원 최종답안)\n\n해설:\n살모넬라: 그람음성 간균, 주모성 편모, 포자 없음, 통성혐기성, 감염형 식중독. 60℃ 20분 가열로 사멸.\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· 구균이다. → 틀림 — 간균\n· 초고온균이다. → 틀림 — 중온균\n· 포자형성균이다. → 틀림 — 포자 없음\n· 통성혐기성균이다. → 정답\n· 독소형 식중독균이다. → 틀림 — 감염형"
+  },
+  {
+   "id": 2,
+   "question": "[2023 3회 9번] 살모넬라균 식중독에 대한 설명으로 옳지 않은 것은?",
+   "choices": [
+    "달걀, 어육, 연제품 등 광범위한 식품이 오염원이 된다.",
+    "조리 가공 단계에서 오염이 증폭되어 대규모 사건이 발생하기도 한다.",
+    "애완동물에 의한 2차 오염은 발생하지 않으므로 식품에 대한 위생 관리로 예방할 수 있다.",
+    "38~40℃의 심한 고열이 나는 것이 특징이다."
+   ],
+   "answer": "애완동물에 의한 2차 오염은 발생하지 않으므로 식품에 대한 위생 관리로 예방할 수 있다.",
+   "explanation": "정답: 애완동물에 의한 2차 오염은 발생하지 않으므로 식품에 대한 위생 관리로 예방할 수 있다.\n(원문에 정답이 없어 해설로 확정)\n(반복 출제: 2025 2회 4번에도 같은 문제)\n\n해설:\n개, 닭, 쥐, 파리 등 동물이 전파\n\n보기 풀이:\n· 달걀, 어육, 연제품 등 광범위한 식품이 오염원이 된다. → 옳음\n· 조리 가공 단계에서 오염이 증폭되어 대규모 사건이 발생하기… → 옳음\n· 애완동물에 의한 2차 오염은 발생하지 않으므로 식품에 대한… → 옳지 않음 (정답) — 개·닭·쥐·파리 등 동물이 전파\n· 38~40℃의 심한 고열이 나는 것이 특징이다. → 옳음"
+  },
+  {
+   "id": 3,
+   "question": "[위생사 44회 3교시 22번] 살모넬라균의 그람염색 결과 나타나는 색은?",
+   "choices": [
+    "무색",
+    "자색",
+    "적색",
+    "청색",
+    "흑색"
+   ],
+   "answer": "적색",
+   "explanation": "정답: 적색\n(국시원 최종답안)\n\n해설:\n그람음성균은 적색(사프라닌), 그람양성균은 자색(크리스탈바이올렛). 살모넬라는 그람음성.\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· 무색 → 틀림\n· 자색 → 그람양성\n· 적색 → 정답\n· 청색 → 틀림\n· 흑색 → 틀림"
+  },
+  {
+   "id": 4,
+   "question": "[위생사 47회 2교시 48번] 장염 비브리오 식중독균(Vibrio parahaemolyticus)의 특징으로 옳은 것은?",
+   "choices": [
+    "구균이다.",
+    "호염균이다.",
+    "편모가 없다.",
+    "그람양성균이다.",
+    "내열성 포자를 생성한다."
+   ],
+   "answer": "호염균이다.",
+   "explanation": "정답: 호염균이다.\n(국시원 최종답안)\n\n해설:\n장염비브리오: 그람음성 간균(약간 굽음), 단모성 편모, 호염성(3~4% 소금에서 잘 자람), 포자 없음. 어패류·생선회가 원인 식품.\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· 구균이다. → 틀림 — 간균\n· 호염균이다. → 정답\n· 편모가 없다. → 틀림 — 편모 있음\n· 그람양성균이다. → 틀림 — 그람음성\n· 내열성 포자를 생성한다. → 틀림 — 포자 없음"
+  },
+  {
+   "id": 5,
+   "question": "[2025 3회 14번] 다음 설명과 관계가 깊은 식중독은?\n\n• 호염성 세균이다.\n• 60℃ 정도의 가열로도 사멸하므로, 가열조리하면 예방할 수 있다.\n• 주 원인식품은 어패류, 생선회 등이다.",
+   "choices": [
+    "살모넬라균 식중독",
+    "병원성 대장균 식중독",
+    "장염비브리오균 식중독",
+    "캠필로박터균 식중독"
+   ],
+   "answer": "장염비브리오균 식중독",
+   "explanation": "정답: 장염비브리오균 식중독\n(원문에 표기된 정답)\n\n해설:\n문제의 설명은 비브리오속 균의 일반적인 특징임\n\n보기 풀이:\n· 살모넬라균 식중독 → 달걀·육류, 고열이 특징\n· 병원성 대장균 식중독 → 분변 오염\n· 장염비브리오균 식중독 → 정답 — 호염성, 어패류·생선회\n· 캠필로박터균 식중독 → 닭고기 등, 미호기성"
+  },
+  {
+   "id": 6,
+   "question": "[위생사 44회 2교시 47번] 3~5%의 식염에서 잘 발육하는 식중독균은?",
+   "choices": [
+    "Bacillus cereus",
+    "Escherichia coli",
+    "Salmonella Enteritidis",
+    "Clostridium botulinum",
+    "Vibrio parahaemolyticus"
+   ],
+   "answer": "Vibrio parahaemolyticus",
+   "explanation": "정답: Vibrio parahaemolyticus\n(국시원 최종답안)\n\n해설:\n장염비브리오는 호염균으로 3~4% 식염에서 잘 자란다(어패류).\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· Bacillus cereus → 틀림\n· Escherichia coli → 틀림\n· Salmonella Enteritidis → 틀림\n· Clostridium botulinum → 틀림\n· Vibrio parahaemolyticus → 정답 — 호염균"
+  },
+  {
+   "id": 7,
+   "question": "[위생사 42회 2교시 47번] Vibrio parahaemolyticus에 대한 설명으로 옳은 것은?",
+   "choices": [
+    "포자를 형성한다.",
+    "그람양성의 간균이다.",
+    "편성혐기성 세균이다.",
+    "주모성 편모를 갖는다.",
+    "60℃에서 30분 가열로 사멸된다."
+   ],
+   "answer": "60℃에서 30분 가열로 사멸된다.",
+   "explanation": "정답: 60℃에서 30분 가열로 사멸된다.\n(국시원 최종답안)\n\n해설:\n장염비브리오: 그람음성, 무포자, 통성혐기성, 단모성 편모, 열에 약함(60℃ 가열로 사멸).\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· 포자를 형성한다. → 틀림\n· 그람양성의 간균이다. → 틀림 — 그람음성\n· 편성혐기성 세균이다. → 틀림\n· 주모성 편모를 갖는다. → 틀림 — 단모성\n· 60℃에서 30분 가열로 사멸된다. → 정답"
+  },
+  {
+   "id": 8,
+   "question": "[2025 1회 18번] 장출혈성대장균의 특징 및 예방방법에 대한 설명으로 틀린 것은?",
+   "choices": [
+    "오염된 식품 이외에 동물 또는 감염된 사람과의 접촉 등을 통하여 전파될 수 있다.",
+    "74℃에서 1분 이상 가열하여도 사멸되지 않는 고열에 강한 변종이다.",
+    "신선채소류는 염소계 소독제 100ppm으로 소독 후 3회 이상 세척하여 예방한다.",
+    "치료 시 항생제를 사용할 경우, 장출혈성대장균이 죽으면서 독소를 분비하여 요독증후군을 악화시킬 수 있다."
+   ],
+   "answer": "74℃에서 1분 이상 가열하여도 사멸되지 않는 고열에 강한 변종이다.",
+   "explanation": "정답: 74℃에서 1분 이상 가열하여도 사멸되지 않는 고열에 강한 변종이다.\n(원문에 표기된 정답)\n\n해설:\n74℃에서 1분 이상 가열로 사멸 가능\n\n보기 풀이:\n· 오염된 식품 이외에 동물 또는 감염된 사람과의 접촉 등을 … → 옳음\n· 74℃에서 1분 이상 가열하여도 사멸되지 않는 고열에 강한… → 틀림 (정답) — 74℃ 1분 이상 가열로 사멸\n· 신선채소류는 염소계 소독제 100ppm으로 소독 후 3회 … → 옳음\n· 치료 시 항생제를 사용할 경우, 장출혈성대장균이 죽으면서 … → 옳음"
+  },
+  {
+   "id": 9,
+   "question": "[2025 3회 19번] 장출혈성 대장균의 낮은 최소 감염량을 고려하여 검출 민감도 증가와 신속 검사를 위한 스크리닝 목적으로 우선 실시하는 검사법은?",
+   "choices": [
+    "PCR법",
+    "ELISA법",
+    "Southern blot",
+    "전기영동법"
+   ],
+   "answer": "PCR법",
+   "explanation": "정답: PCR법\n(원문에 정답이 없어 해설로 확정)\n\n해설:\n장출혈성 대장균 검사법\n- 시가독소 유전자 확인시험(PCR법 또는 Real-time PCR법)을 우선 실시\n- 시가독소 유전자가 확인된 경우 증균배양 분리배양 확인시험을 통해 장출혈성대장균으로 판정함\n\n보기 풀이:\n· PCR법 → 정답 — 시가독소 유전자 확인(PCR·Real-time PCR)\n· ELISA법 → 항원-항체 반응 검사\n· Southern blot → DNA 검출 기법(스크리닝용 아님)\n· 전기영동법 → 분리 기법"
+  },
+  {
+   "id": 10,
+   "question": "[위생사 43회 2교시 49번] 병원성대장균 O157:H7이 생성하는 독소로 옳은 것은?",
+   "choices": [
+    "베로톡신(verotoxin)",
+    "뉴로톡신(neurotoxin)",
+    "아플라톡신(aflatoxin)",
+    "에르고톡신(ergotoxin)",
+    "오크라톡신(ochratoxin)"
+   ],
+   "answer": "베로톡신(verotoxin)",
+   "explanation": "정답: 베로톡신(verotoxin)\n(국시원 최종답안)\n\n해설:\n장출혈성대장균 O157:H7은 베로톡신(시가독소)을 만들어 출혈성 대장염·용혈성요독증후군을 일으킨다.\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· 베로톡신(verotoxin) → 정답\n· 뉴로톡신(neurotoxin) → 보툴리눔\n· 아플라톡신(aflatoxin) → 곰팡이\n· 에르고톡신(ergotoxin) → 맥각\n· 오크라톡신(ochratoxin) → 곰팡이"
+  },
+  {
+   "id": 11,
+   "question": "[위생사 43회 3교시 23번] 병원성 대장균 O157:H7은 분류상 어디에 속하는가?",
+   "choices": [
+    "장관병원성 대장균",
+    "장관응집성 대장균",
+    "장관출혈성 대장균",
+    "장관침투성 대장균",
+    "장관독소원성 대장균"
+   ],
+   "answer": "장관출혈성 대장균",
+   "explanation": "정답: 장관출혈성 대장균\n(국시원 최종답안)\n\n해설:\nO157:H7 = 장관출혈성 대장균(EHEC), 베로톡신 생성.\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· 장관병원성 대장균 → EPEC\n· 장관응집성 대장균 → EAEC\n· 장관출혈성 대장균 → 정답\n· 장관침투성 대장균 → EIEC\n· 장관독소원성 대장균 → ETEC"
+  },
+  {
+   "id": 12,
+   "question": "[위생사 42회 2교시 48번] 용혈요독증후군(hemolytic uremic syndrome)을 유발하는 병원성 대장균은?",
+   "choices": [
+    "장관병원성 대장균",
+    "장관응집성 대장균",
+    "장관출혈성 대장균",
+    "장관침입성 대장균",
+    "장관독소원성 대장균"
+   ],
+   "answer": "장관출혈성 대장균",
+   "explanation": "정답: 장관출혈성 대장균\n(국시원 최종답안)\n\n해설:\n장관출혈성 대장균(O157:H7)의 베로톡신이 용혈성요독증후군을 일으킨다.\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· 장관병원성 대장균 → 틀림\n· 장관응집성 대장균 → 틀림\n· 장관출혈성 대장균 → 정답\n· 장관침입성 대장균 → 틀림\n· 장관독소원성 대장균 → 틀림"
+  },
+  {
+   "id": 13,
+   "question": "[위생사 47회 2교시 50번] 다음에서 설명하는 식중독균은?\n\n• 형태는 나선형의 간균이다.\n• 미호기성으로 5~10% 산소 존재하에서 잘 자란다.",
+   "choices": [
+    "Bacillus subtilis",
+    "Salmonella Enteritidis",
+    "Campylobacter jejuni",
+    "Vibrio parahaemolyticus",
+    "Pathogenic Escherichia coli"
+   ],
+   "answer": "Campylobacter jejuni",
+   "explanation": "정답: Campylobacter jejuni\n(국시원 최종답안)\n\n해설:\n캠필로박터 제주니는 나선형(S자) 간균, 미호기성, 42℃ 부근에서 잘 자라며 닭고기가 주 원인 식품이다.\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· Bacillus subtilis → 고초균, 호기성\n· Salmonella Enteritidis → 통성혐기성\n· Campylobacter jejuni → 정답\n· Vibrio parahaemolyticus → 호염성\n· Pathogenic Escherichia coli → 통성혐기성"
+  },
+  {
+   "id": 14,
+   "question": "[위생사 44회 2교시 48번] 다음의 설명에 해당하는 식중독균은?\n\n• 나선형 간균이다.\n• 수백 정도의 소량 균수로도 식중독을 유발한다.\n• Guillain-Barre Syndrome 증상을 동반할 수 있다.",
+   "choices": [
+    "Morganella morganii",
+    "Salmonella Enteritidis",
+    "Campylobacter jejuni",
+    "Cronobacter sakazakii",
+    "Pathogenic Escherichia coli"
+   ],
+   "answer": "Campylobacter jejuni",
+   "explanation": "정답: Campylobacter jejuni\n(국시원 최종답안)\n\n해설:\n캠필로박터 제주니: 나선형 간균, 미호기성, 적은 균수로 감염, 길랭-바레 증후군 합병 가능. 닭고기가 주 원인.\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· Morganella morganii → 히스타민 생성균\n· Salmonella Enteritidis → 틀림\n· Campylobacter jejuni → 정답\n· Cronobacter sakazakii → 분유(영유아)\n· Pathogenic Escherichia coli → 틀림"
+  },
+  {
+   "id": 15,
+   "question": "[위생사 43회 2교시 51번] 캠필로박터 식중독균에 관한 설명으로 옳은 것은?",
+   "choices": [
+    "구균",
+    "그람음성",
+    "편모 없음",
+    "포자 형성",
+    "편성혐기성"
+   ],
+   "answer": "그람음성",
+   "explanation": "정답: 그람음성\n(국시원 최종답안)\n\n해설:\n캠필로박터: 그람음성 나선형 간균, 편모 있음, 포자 없음, 미호기성.\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· 구균 → 틀림 — 나선형 간균\n· 그람음성 → 정답\n· 편모 없음 → 틀림\n· 포자 형성 → 틀림\n· 편성혐기성 → 틀림 — 미호기성"
+  },
+  {
+   "id": 16,
+   "question": "[위생사 47회 2교시 51번] 여시니아 식중독균(Yersinia enterocolitica)의 특징은?",
+   "choices": [
+    "구균이다.",
+    "편모가 없다.",
+    "그람양성균이다.",
+    "포자를 생성한다.",
+    "냉장 조건에서도 생육이 가능하다."
+   ],
+   "answer": "냉장 조건에서도 생육이 가능하다.",
+   "explanation": "정답: 냉장 조건에서도 생육이 가능하다.\n(국시원 최종답안)\n\n해설:\n여시니아: 그람음성 간균, 주모성 편모(25℃ 정도에서), 포자 없음, 0~5℃ 저온에서도 자라는 저온균. 돼지고기·우유가 원인.\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· 구균이다. → 틀림 — 간균\n· 편모가 없다. → 틀림 — 편모 있음\n· 그람양성균이다. → 틀림 — 그람음성\n· 포자를 생성한다. → 틀림\n· 냉장 조건에서도 생육이 가능하다. → 정답 — 저온 생육"
+  },
+  {
+   "id": 17,
+   "question": "[위생사 44회 2교시 49번] 저온조건 및 진공포장상태에서도 증식이 가능한 식중독균은?",
+   "choices": [
+    "Bacillus subtilis",
+    "Escherichia coli",
+    "Clostridium botulinum",
+    "Yersinia enterocolitica",
+    "Vibrio parahaemolyticus"
+   ],
+   "answer": "Yersinia enterocolitica",
+   "explanation": "정답: Yersinia enterocolitica\n(국시원 최종답안)\n\n해설:\n여시니아는 0~5℃ 저온에서 자라고 통성혐기성이라 진공포장에서도 증식한다(돼지고기·우유).\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· Bacillus subtilis → 틀림\n· Escherichia coli → 틀림\n· Clostridium botulinum → 혐기성이지만 저온 증식은 여시니아가 대표\n· Yersinia enterocolitica → 정답\n· Vibrio parahaemolyticus → 틀림 — 저온에 약함"
+  },
+  {
+   "id": 18,
+   "question": "[위생사 42회 2교시 49번] 다음의 식중독균은?\n\n• 장내세균과에 속한다.\n• 4℃ 이하의 냉장온도에서도 증식이 가능하다.\n• 돈육의 냉장, 냉동 및 유통과정에서 주의를 요한다.",
+   "choices": [
+    "Bacillus cereus",
+    "Yersinia enterocolitica",
+    "Clostridium botulinum",
+    "Staphylococcus aureus",
+    "Vibrio parahaemolyticus"
+   ],
+   "answer": "Yersinia enterocolitica",
+   "explanation": "정답: Yersinia enterocolitica\n(국시원 최종답안)\n\n해설:\n여시니아: 장내세균과, 저온 증식, 돼지고기.\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· Bacillus cereus → 틀림\n· Yersinia enterocolitica → 정답\n· Clostridium botulinum → 틀림\n· Staphylococcus aureus → 틀림\n· Vibrio parahaemolyticus → 틀림"
+  },
+  {
+   "id": 19,
+   "question": "[위생사 47회 2교시 49번] 다음에서 설명하는 식중독균은?\n\n• 내염성이 있다.\n• 원인균은 5℃의 냉장 온도에서 생육한다.\n• 메스꺼움, 구토, 설사와 함께 수막염, 패혈증과 같은 합병증을 유발할 수도 있다.",
+   "choices": [
+    "Bacillus cereus",
+    "Listeria monocytogenes",
+    "Pathogenic Escherichia coli",
+    "Staphylococcus aureus",
+    "Clostridium perfringens"
+   ],
+   "answer": "Listeria monocytogenes",
+   "explanation": "정답: Listeria monocytogenes\n(국시원 최종답안)\n\n해설:\n리스테리아는 냉장 온도에서도 자라고 소금에도 강하다. 임산부·노약자에게 수막염, 패혈증, 유산을 일으킬 수 있다.\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· Bacillus cereus → 포자형성, 구토형·설사형\n· Listeria monocytogenes → 정답 — 냉장 생육, 수막염\n· Pathogenic Escherichia coli → 분변 오염\n· Staphylococcus aureus → 장독소, 화농\n· Clostridium perfringens → 편성혐기성, 대량조리"
+  },
+  {
+   "id": 20,
+   "question": "[위생사 43회 2교시 48번] 다음에 해당하는 식중독균은?\n\n• 그람양성 통성혐기성 간균이다.\n• 저온(5℃) 및 염분이 높은 조건에서도 증식이 가능하다.\n• 감염될 경우 패혈증이나 유산을 유발하기도 한다.",
+   "choices": [
+    "Campylobacter jejuni",
+    "Clostridium perfringens",
+    "Listeria monocytogenes",
+    "Salmonella Typhimurium",
+    "Vibrio parahaemolyticus"
+   ],
+   "answer": "Listeria monocytogenes",
+   "explanation": "정답: Listeria monocytogenes\n(국시원 최종답안)\n\n해설:\n리스테리아: 그람양성 간균, 냉장·고염에서 생육, 임산부 유산·패혈증·수막염.\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· Campylobacter jejuni → 그람음성\n· Clostridium perfringens → 편성혐기성\n· Listeria monocytogenes → 정답\n· Salmonella Typhimurium → 그람음성\n· Vibrio parahaemolyticus → 그람음성"
+  }
+ ]
+}

@@ -152,25 +152,31 @@ with open(f"{OUT}/core.json", "w", encoding="utf-8") as f:
     json.dump(core, f, ensure_ascii=False, indent=1)
 print(f"{OUT}/core.json", len(core_qs))
 
-# 2-4 위생사 2025 식품위생학 중 식중독균 문제만 모은 덱 (사용자 요청 2026-12-13)
-GERM = [("w47-food", n) for n in range(47, 54)]
-# 2026-12-13 "모음으로 해줘": 다른 기출 덱의 세균성 식중독균 문제를 뒤에 붙인다(앞 7문항 번호 유지).
-GERM += [(2025, 2), (2025, 14), (2025, 16), ("2025-1", 9), ("2025-1", 12), ("2025-1", 18), ("2025-2", 15),
-         (2023, 1), (2023, 9), (2023, 11), (2025, 19),
-         ("w44-food", 47), ("w44-food", 48), ("w44-food", 49), ("w44-food", 50), ("w44-food", 51), ("w44-law", 322), ("w44-law", 324),
-         ("w43-food", 48), ("w43-food", 49), ("w43-food", 51), ("w43-food", 52), ("w43-food", 53), ("w43-law", 323), ("w43-law", 324),
-         ("w42-food", 46), ("w42-food", 47), ("w42-food", 48), ("w42-food", 49), ("w42-food", 50), ("w42-food", 51), ("w42-food", 52), ("w42-food", 53)]
-germ_qs = []
-for k, n in GERM:
-    src = next(q for q in build(k)["questions"] if q["id"] == n)
-    germ_qs.append(dict(src, id=len(germ_qs) + 1))
-germ = {
-    "deckId": "haccp-ws47-germs",
-    "subject": "스마트 HACCP",
-    "group": G2,
-    "title": "2-7 · 식중독균 모음 (식품안전기사·위생사 기출)",
-    "questions": germ_qs,
-}
-with open(f"{OUT}/ws47-germs.json", "w", encoding="utf-8") as f:
-    json.dump(germ, f, ensure_ascii=False, indent=1)
-print(f"{OUT}/ws47-germs.json", len(germ_qs))
+# 식중독균 모음 → 비슷한 균끼리 20문항씩 두 덱 (사용자 요청 2026-12-13 "비슷한것끼리 나눠서 20개 20개로")
+# ① 독소형·포자형성균(황색포도상구균, 보툴리눔, 웰치, 세레우스, 히스타민) ② 감염형균(살모넬라, 비브리오, 대장균, 캠필로박터, 여시니아, 리스테리아)
+GERM_DECKS = [
+    ("haccp-germs-toxin", "germs-1-toxin.json", "2-7 · 식중독균 ① 독소형·포자형성균 (황색포도상구균·보툴리눔·웰치·세레우스)", [
+        (2025, 16), ("w43-food", 52),                                              # 감염형·독소형 구별
+        ("w47-food", 52), (2025, 2), ("2025-1", 12), ("w44-food", 50), ("w42-food", 50), ("w43-law", 324),  # 황색포도상구균
+        ("w47-food", 53), ("2025-1", 9), ("2025-2", 15), (2023, 1), ("w42-food", 51), ("w44-law", 324),    # 보툴리눔
+        (2023, 11), ("w43-food", 53),                                              # 치사율
+        ("w44-food", 51), ("w42-food", 46),                                        # 웰치
+        ("w42-food", 52), ("w42-food", 53)]),                                      # 세레우스, 히스타민
+    ("haccp-germs-infect", "germs-2-infect.json", "2-8 · 식중독균 ② 감염형균 (살모넬라·비브리오·대장균·캠필로박터·여시니아·리스테리아)", [
+        ("w47-food", 47), (2023, 9), ("w44-law", 322),                             # 살모넬라
+        ("w47-food", 48), (2025, 14), ("w44-food", 47), ("w42-food", 47),          # 장염비브리오
+        ("2025-1", 18), (2025, 19), ("w43-food", 49), ("w43-law", 323), ("w42-food", 48),  # 장출혈성대장균
+        ("w47-food", 50), ("w44-food", 48), ("w43-food", 51),                      # 캠필로박터
+        ("w47-food", 51), ("w44-food", 49), ("w42-food", 49),                      # 여시니아
+        ("w47-food", 49), ("w43-food", 48)]),                                      # 리스테리아
+]
+for deck_id, fname, title, items in GERM_DECKS:
+    assert len(items) == 20 and len(set(items)) == 20
+    qs = []
+    for k, n in items:
+        src = next(q for q in build(k)["questions"] if q["id"] == n)
+        qs.append(dict(src, id=len(qs) + 1))
+    with open(f"{OUT}/{fname}", "w", encoding="utf-8") as f:
+        json.dump({"deckId": deck_id, "subject": "스마트 HACCP", "group": G2, "title": title, "questions": qs},
+                  f, ensure_ascii=False, indent=1)
+    print(f"{OUT}/{fname}", len(qs))

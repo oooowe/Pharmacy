@@ -1,0 +1,261 @@
+{
+ "deckId": "haccp-germs-toxin",
+ "subject": "스마트 HACCP",
+ "group": "2단계 · 최신 기출 2025",
+ "title": "2-7 · 식중독균 ① 독소형·포자형성균 (황색포도상구균·보툴리눔·웰치·세레우스)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[2025 3회 16번] 다음 중 감염형 식중독이 아닌 것은?",
+   "choices": [
+    "장염비브리오 식중독",
+    "클로스트리디움 보툴리늄 식중독",
+    "살모넬라 식중독",
+    "리스테리아 식중독"
+   ],
+   "answer": "클로스트리디움 보툴리늄 식중독",
+   "explanation": "정답: 클로스트리디움 보툴리늄 식중독\n(원문에 표기된 정답)\n\n해설:\n클로스트리디움 보툴리늄 식중독은 독소형 식중독\n\n보기 풀이:\n· 장염비브리오 식중독 → 감염형\n· 클로스트리디움 보툴리늄 식중독 → 독소형 (정답) — 신경독소 neurotoxin\n· 살모넬라 식중독 → 감염형\n· 리스테리아 식중독 → 감염형"
+  },
+  {
+   "id": 2,
+   "question": "[위생사 43회 2교시 52번] 다음에 해당하는 식중독은?\n\n• 원인균은 그람음성 간균이다.\n• 원인균은 포자를 생성하지 않는다.\n• 원인균은 유당을 분해하여 산과 가스를 생성한다.",
+   "choices": [
+    "리스테리아",
+    "병원성대장균",
+    "황색포도상구균",
+    "바실러스 세레우스",
+    "클로스트리듐 퍼프린젠스"
+   ],
+   "answer": "병원성대장균",
+   "explanation": "정답: 병원성대장균\n(국시원 최종답안)\n\n해설:\n대장균(군): 그람음성 무포자 간균, 유당을 분해해 산과 가스를 만든다(대장균군 시험의 원리).\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· 리스테리아 → 그람양성\n· 병원성대장균 → 정답\n· 황색포도상구균 → 그람양성 구균\n· 바실러스 세레우스 → 그람양성, 포자\n· 클로스트리듐 퍼프린젠스 → 그람양성, 포자"
+  },
+  {
+   "id": 3,
+   "question": "[위생사 47회 2교시 52번] 황색포도상구균(Staphylococcus aureus)의 특징은?",
+   "choices": [
+    "장독소 생성균이다.",
+    "운동성이 있다.",
+    "그람음성균이다.",
+    "포자를 생성한다.",
+    "편성혐기성균이다."
+   ],
+   "answer": "장독소 생성균이다.",
+   "explanation": "정답: 장독소 생성균이다.\n(국시원 최종답안)\n\n해설:\n황색포도상구균: 그람양성 구균, 편모 없음(운동성 없음), 포자 없음, 통성혐기성. 내열성 장독소(enterotoxin)를 만드는 독소형.\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· 장독소 생성균이다. → 정답\n· 운동성이 있다. → 틀림\n· 그람음성균이다. → 틀림 — 그람양성\n· 포자를 생성한다. → 틀림\n· 편성혐기성균이다. → 틀림 — 통성혐기성"
+  },
+  {
+   "id": 4,
+   "question": "[2025 3회 2번] 황색포도상구균에 대한 설명으로 틀린 것은?",
+   "choices": [
+    "잠복기가 짧은 편으로 급격히 식중독이 발병한다.",
+    "그람양성의 무포자 구균이다.",
+    "장내독소인 enterotoxin에 의한 독소형 식중독균이다.",
+    "황색포도상구균의 독소는 대부분 단백질 성분이므로 열처리에 의해 쉽게 분해된다."
+   ],
+   "answer": "황색포도상구균의 독소는 대부분 단백질 성분이므로 열처리에 의해 쉽게 분해된다.",
+   "explanation": "정답: 황색포도상구균의 독소는 대부분 단백질 성분이므로 열처리에 의해 쉽게 분해된다.\n(원문에 정답이 없어 해설로 확정)\n\n해설:\n황색포도상구균의 독소\n- 장독소인 enterotoxin\n- 면역학적 성질에 따라 A~E의 5형으로 구분\n- trypsin 등의 단백질 분해효소에 의하여 불활성화되지 않음\n- 식품에 생성될 때에는 내열성이 매우 커짐(100℃에서 1시간 가열해도 활성을 잃지 않음)\n\n보기 풀이:\n· 잠복기가 짧은 편으로 급격히 식중독이 발병한다. → 맞음 — 잠복기 1~6시간(평균 3시간)으로 세균성 식중독 중 가장 짧음\n· 그람양성의 무포자 구균이다. → 맞음\n· 장내독소인 enterotoxin에 의한 독소형 식중독균이다… → 맞음\n· 황색포도상구균의 독소는 대부분 단백질 성분이므로 열처리에 … → 틀림 (정답) — enterotoxin은 내열성이 커서 100℃ 1시간 가열에도 활성 유지"
+  },
+  {
+   "id": 5,
+   "question": "[2025 1회 12번] 식품취급자가 화농성 질환이 있는 경우 감염되기 쉬운 식중독균은?",
+   "choices": [
+    "황색포도상구균",
+    "바실러스 세레우스균",
+    "살모넬라균",
+    "장염비브리오균"
+   ],
+   "answer": "황색포도상구균",
+   "explanation": "정답: 황색포도상구균\n(원문에 표기된 정답)\n\n해설:\n황색포도상구균은 화농성 환자에게서 자주 발견되므로 화농성 환자는 식품취급을 금해야 함\n\n보기 풀이:\n· 황색포도상구균 → 정답 — 화농(고름)의 대표 원인균\n· 바실러스 세레우스균 → 토양 세균, 곡류·전분\n· 살모넬라균 → 동물(닭·쥐 등)이 전파\n· 장염비브리오균 → 어패류, 호염성"
+  },
+  {
+   "id": 6,
+   "question": "[위생사 44회 2교시 50번] 다음의 설명에 해당하는 식중독균은?\n\n• 화농균이다.\n• 내열성 독소 생성균이다.\n• 그람양성의 비운동성 통성혐기성균이다.",
+   "choices": [
+    "Vibrio cholerae",
+    "Escherichia coli",
+    "Clostridium botulinum",
+    "Listeria monocytogenes",
+    "Staphylococcus aureus"
+   ],
+   "answer": "Staphylococcus aureus",
+   "explanation": "정답: Staphylococcus aureus\n(국시원 최종답안)\n\n해설:\n황색포도상구균: 화농균, 내열성 장독소(enterotoxin), 그람양성, 운동성 없음, 통성혐기성.\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· Vibrio cholerae → 콜레라\n· Escherichia coli → 틀림\n· Clostridium botulinum → 편성혐기성, 신경독\n· Listeria monocytogenes → 운동성 있음\n· Staphylococcus aureus → 정답"
+  },
+  {
+   "id": 7,
+   "question": "[위생사 42회 2교시 50번] 다음의 식중독을 일으키는 균은?\n\n• 잠복기가 평균 3시간으로 매우 짧다.\n• 구토가 나타나며 발열이 거의 없다.\n• 유제품, 식육제품, 도시락 등이 원인식품이다.",
+   "choices": [
+    "Campylobacter jejuni",
+    "Yersinia enterocolitica",
+    "Staphylococcus aureus",
+    "Listeria monocytogenes",
+    "Salmonella Typhimurium"
+   ],
+   "answer": "Staphylococcus aureus",
+   "explanation": "정답: Staphylococcus aureus\n(국시원 최종답안)\n\n해설:\n황색포도상구균: 잠복기 가장 짧음(평균 3시간), 구토, 발열 거의 없음.\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· Campylobacter jejuni → 틀림\n· Yersinia enterocolitica → 틀림\n· Staphylococcus aureus → 정답\n· Listeria monocytogenes → 틀림\n· Salmonella Typhimurium → 고열"
+  },
+  {
+   "id": 8,
+   "question": "[위생사 43회 3교시 24번] 식품 섭취 후 2~4시간 내에 심한 구역, 구토, 설사를 유발하는 독소형 식중독 균은?",
+   "choices": [
+    "브루셀라(Brucella)",
+    "살모넬라(Salmonella)",
+    "에어로모나스(Aeromonas)",
+    "캠필로박터(Campylobacter)",
+    "황색포도상구균(Staphylococcus)"
+   ],
+   "answer": "황색포도상구균(Staphylococcus)",
+   "explanation": "정답: 황색포도상구균(Staphylococcus)\n(국시원 최종답안)\n\n해설:\n황색포도상구균은 잠복기가 가장 짧은(평균 3시간) 독소형 식중독이다.\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· 브루셀라(Brucella) → 감염병\n· 살모넬라(Salmonella) → 감염형\n· 에어로모나스(Aeromonas) → 감염형\n· 캠필로박터(Campylobacter) → 감염형\n· 황색포도상구균(Staphylococcus) → 정답"
+  },
+  {
+   "id": 9,
+   "question": "[위생사 47회 2교시 53번] 보툴리눔 식중독균(Clostridium botulinum)의 특징은?",
+   "choices": [
+    "간균이다.",
+    "단모균이다.",
+    "그람음성균이다.",
+    "통성혐기성균이다.",
+    "포자를 생성하지 않는다."
+   ],
+   "answer": "간균이다.",
+   "explanation": "정답: 간균이다.\n(국시원 최종답안)\n\n해설:\n보툴리눔: 그람양성 간균, 주모성 편모, 편성혐기성, 내열성 포자 형성. 신경독소(neurotoxin), 치사율 높음.\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· 간균이다. → 정답\n· 단모균이다. → 틀림 — 주모균\n· 그람음성균이다. → 틀림 — 그람양성\n· 통성혐기성균이다. → 틀림 — 편성혐기성\n· 포자를 생성하지 않는다. → 틀림 — 포자 형성"
+  },
+  {
+   "id": 10,
+   "question": "[2025 1회 9번] Clostridium botulinum 관련 설명으로 옳지 않은 것은?",
+   "choices": [
+    "Gram 양성의 아포 형성균이다.",
+    "A~G까지 7가지 형으로 분류된다.",
+    "아포는 열에 약하다.",
+    "독소는 매우 독성이 강하다."
+   ],
+   "answer": "아포는 열에 약하다.",
+   "explanation": "정답: 아포는 열에 약하다.\n(원문에 표기된 정답)\n\n해설:\nClostridium botulinum의 아포는 120℃에서 20분 이상 가열해야 사멸하지만, 독소는 열에 약하여 80℃에서 30분 가열하면 활성 상실\n\n보기 풀이:\n· Gram 양성의 아포 형성균이다. → 옳음\n· A~G까지 7가지 형으로 분류된다. → 옳음\n· 아포는 열에 약하다. → 옳지 않음 (정답) — 아포는 내열성 강함(120℃ 20분), 약한 것은 독소(80℃ 30분)\n· 독소는 매우 독성이 강하다. → 옳음 — 신경독소, 치사율 높음"
+  },
+  {
+   "id": 11,
+   "question": "[2025 2회 15번] Clostridium botulinum 관련 설명으로 옳지 않은 것은?",
+   "choices": [
+    "Gram 양성의 아포 형성균이다.",
+    "신경독소인 neurotoxin을 생성한다.",
+    "독소는 열에 안정적이며 가열로 파괴하기 어렵다.",
+    "아포는 혈청학적으로 A~G의 7가지 형으로 분류한다."
+   ],
+   "answer": "독소는 열에 안정적이며 가열로 파괴하기 어렵다.",
+   "explanation": "정답: 독소는 열에 안정적이며 가열로 파괴하기 어렵다.\n(원문에 표기된 정답)\n\n해설:\nClostridium botulinum의 아포(포자)는 내열성이 강하지만, 독소는 내열성이 약함\n\n보기 풀이:\n· Gram 양성의 아포 형성균이다. → 옳음\n· 신경독소인 neurotoxin을 생성한다. → 옳음\n· 독소는 열에 안정적이며 가열로 파괴하기 어렵다. → 옳지 않음 (정답) — 독소는 열에 약함(80℃ 30분), 강한 것은 아포\n· 아포는 혈청학적으로 A~G의 7가지 형으로 분류한다. → 문제집 정답 기준으로 옳은 보기로 처리"
+  },
+  {
+   "id": 12,
+   "question": "[2023 3회 1번] 주요 증상으로써 호흡 곤란, 연하 곤란, 복시, 실성 등의 현상이 일어나고 그 잠복기가 보통 12~18시간인 것은?",
+   "choices": [
+    "Salmonella 식중독",
+    "포도상구균 식중독",
+    "Botulinus균 식중독",
+    "Welchii균 식중독"
+   ],
+   "answer": "Botulinus균 식중독",
+   "explanation": "정답: Botulinus균 식중독\n(원문에 정답이 없어 해설로 확정)\n\n해설:\n- Salmonella 식중독: 심한 고열이 특징, 12~24(48)시간\n- 포도상구균 식중독: 급성 위장염 증세, 세균성 식중독 중 가장 짧음(1~6시간, 평균 3시간)\n- Botulinus균 식중독: 신경마비 증세(호흡곤란, 연하곤란, 복시, 실성) 12~18시간\n- Welchii균 식중독: 설사, 복통 등, 8~12시간\n\n보기 풀이:\n· Salmonella 식중독 → 고열, 12~24(48)시간\n· 포도상구균 식중독 → 급성 위장염, 1~6시간\n· Botulinus균 식중독 → 정답 — 신경마비, 12~18시간\n· Welchii균 식중독 → 설사·복통, 8~12시간"
+  },
+  {
+   "id": 13,
+   "question": "[위생사 42회 2교시 51번] Clostridium botulinum이 생산하는 독소는?",
+   "choices": [
+    "삭시톡신(saxitoxin)",
+    "시큐톡신(cicutoxin)",
+    "베로톡신(verotoxin)",
+    "뉴로톡신(neurotoxin)",
+    "엔테로톡신(enterotoxin)"
+   ],
+   "answer": "뉴로톡신(neurotoxin)",
+   "explanation": "정답: 뉴로톡신(neurotoxin)\n(국시원 최종답안)\n\n해설:\n보툴리눔 = 신경독소(neurotoxin).\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· 삭시톡신(saxitoxin) → 패독\n· 시큐톡신(cicutoxin) → 독미나리\n· 베로톡신(verotoxin) → O157\n· 뉴로톡신(neurotoxin) → 정답\n· 엔테로톡신(enterotoxin) → 포도상구균 등"
+  },
+  {
+   "id": 14,
+   "question": "[위생사 44회 3교시 24번] 다음에서 설명하는 식중독균은?\n\n• 그람양성 간균이며, 편성혐기성균이다.\n• 내열성 포자를 형성하고 신경독소를 생산한다.\n• 통조림 제품과 관련된 식중독의 원인균이다.",
+   "choices": [
+    "Bacillus cereus",
+    "Morganella morganii",
+    "Campylobacter jejuni",
+    "Clostridium botulinum",
+    "Listeria monocytogenes"
+   ],
+   "answer": "Clostridium botulinum",
+   "explanation": "정답: Clostridium botulinum\n(국시원 최종답안)\n\n해설:\n보툴리눔: 그람양성 간균, 편성혐기성, 내열성 포자, 신경독소, 통조림.\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· Bacillus cereus → 통성혐기성\n· Morganella morganii → 히스타민\n· Campylobacter jejuni → 미호기성\n· Clostridium botulinum → 정답\n· Listeria monocytogenes → 포자 없음"
+  },
+  {
+   "id": 15,
+   "question": "[2023 3회 11번] 다음 세균성 식중독 중 일반적으로 치사율이 가장 높은 것은?",
+   "choices": [
+    "캠필로박터 식중독",
+    "보툴리누스 식중독",
+    "포도상구균 식중독",
+    "살모넬라균 식중독"
+   ],
+   "answer": "보툴리누스 식중독",
+   "explanation": "정답: 보툴리누스 식중독\n(원문에 정답이 없어 해설로 확정)\n\n해설:\n보툴리누스 식중독\n- 원인균: Clostridium botulinum\n- 특징: 신경독소인 neurotoxin 생성\n- 증상: 신경마비 증세, 치사율 15~20%\n\n보기 풀이:\n· 캠필로박터 식중독 → 틀림\n· 보툴리누스 식중독 → 정답 — 신경독소, 치사율 15~20%\n· 포도상구균 식중독 → 틀림\n· 살모넬라균 식중독 → 틀림"
+  },
+  {
+   "id": 16,
+   "question": "[위생사 43회 2교시 53번] 세균성 식중독에서 치사율이 가장 높은 것은?",
+   "choices": [
+    "살모넬라",
+    "여시니아",
+    "보툴리누스",
+    "캠필로박터",
+    "황색포도상구균"
+   ],
+   "answer": "보툴리누스",
+   "explanation": "정답: 보툴리누스\n(국시원 최종답안)\n\n해설:\n보툴리누스 식중독은 신경독소로 치사율이 가장 높다. (식품안전기사 2023 11번과 같은 내용)\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· 살모넬라 → 틀림\n· 여시니아 → 틀림\n· 보툴리누스 → 정답\n· 캠필로박터 → 틀림\n· 황색포도상구균 → 틀림"
+  },
+  {
+   "id": 17,
+   "question": "[위생사 44회 2교시 51번] 포자형성균으로, 가열조리 후에도 식품에 증식하기 쉬운 식중독균은?",
+   "choices": [
+    "Vibrio vulnificus",
+    "Campylobacter jejuni",
+    "Clostridium perfringens",
+    "Listeria monocytogenes",
+    "Salmonella Typhimurium"
+   ],
+   "answer": "Clostridium perfringens",
+   "explanation": "정답: Clostridium perfringens\n(국시원 최종답안)\n\n해설:\n웰치균(C. perfringens)은 포자가 가열에서 살아남아 대량 조리 후 천천히 식는 동안 증식한다.\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· Vibrio vulnificus → 포자 없음\n· Campylobacter jejuni → 포자 없음\n· Clostridium perfringens → 정답\n· Listeria monocytogenes → 포자 없음\n· Salmonella Typhimurium → 포자 없음"
+  },
+  {
+   "id": 18,
+   "question": "[위생사 42회 2교시 46번] 감염독소형(생체 내 독소형) 식중독을 일으키는 세균은?",
+   "choices": [
+    "Campylobacter jejuni",
+    "Staphylococcus aureus",
+    "Clostridium perfringens",
+    "Listeria monocytogenes",
+    "Vibrio parahaemolyticus"
+   ],
+   "answer": "Clostridium perfringens",
+   "explanation": "정답: Clostridium perfringens\n(국시원 최종답안)\n\n해설:\n웰치균은 장 안에서 포자를 만들며 독소를 내는 생체 내 독소형(중간형)이다. 황색포도상구균은 식품 내 독소형.\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· Campylobacter jejuni → 감염형\n· Staphylococcus aureus → 식품 내 독소형\n· Clostridium perfringens → 정답\n· Listeria monocytogenes → 감염형\n· Vibrio parahaemolyticus → 감염형"
+  },
+  {
+   "id": 19,
+   "question": "[위생사 42회 2교시 52번] 다음의 식중독을 일으키는 균은?\n\n• 엔테로톡신(enterotoxin)이 식중독을 유발한다.\n• 식중독 형태에는 설사형과 구토형이 있다.\n• 동·식물성 단백질 및 전분질 식품에 의한 것이 많다.",
+   "choices": [
+    "Bacillus cereus",
+    "Campylobacter coli",
+    "Salmonella Enteritidis",
+    "Yersinia enterocolitica",
+    "Listeria monocytogenes"
+   ],
+   "answer": "Bacillus cereus",
+   "explanation": "정답: Bacillus cereus\n(국시원 최종답안)\n\n해설:\n바실러스 세레우스: 설사형(식육·수프)·구토형(쌀밥·볶음밥).\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· Bacillus cereus → 정답\n· Campylobacter coli → 틀림\n· Salmonella Enteritidis → 틀림\n· Yersinia enterocolitica → 틀림\n· Listeria monocytogenes → 틀림"
+  },
+  {
+   "id": 20,
+   "question": "[위생사 42회 2교시 53번] 히스타민(histamine)을 생성하여 알레르기성 식중독을 유발하는 세균은?",
+   "choices": [
+    "Vibrio vulnificus",
+    "Morganella morganii",
+    "Cronobacter sakazakii",
+    "Yersinia enterocolitica",
+    "Clostridium botulinum"
+   ],
+   "answer": "Morganella morganii",
+   "explanation": "정답: Morganella morganii\n(국시원 최종답안)\n\n해설:\nMorganella morganii가 붉은살 생선의 히스티딘을 탈탄산해 히스타민을 만든다.\n(해설: Claude 작성 — 문제지에 해설 없음)\n\n보기 풀이:\n· Vibrio vulnificus → 패혈증\n· Morganella morganii → 정답\n· Cronobacter sakazakii → 분유\n· Yersinia enterocolitica → 저온\n· Clostridium botulinum → 신경독"
+  }
+ ]
+}
