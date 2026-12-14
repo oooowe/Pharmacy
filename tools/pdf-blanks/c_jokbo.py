@@ -215,4 +215,5 @@ D2 = [
 DECKS = [
     ("foodchem-jokbo-1", "D-1 · 재작년 기말 족보 원문 (28문항)", D1, G),
     ("foodchem-jokbo-2", "D-2 · 족보형 변형 (비타민 B·무기질·지방산)", D2, G),
+    ("foodchem-jokbo-3", "D-3 · 족보 서술형만 (5문항)", [q for q in D1 if q["question"].startswith("[족보 서술")], G),
 ]
