@@ -1,0 +1,447 @@
+{
+ "deckId": "foodchem-marked-6",
+ "subject": "식품화학",
+ "group": "★◆ 별표·밑줄 모아보기",
+ "title": "★◆ 6 · p.45–53 지방질·비타민",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[★ p.45] 자동산화로 나쁜 맛과 냄새를 내는 저분자 물질 두 가지는?",
+   "answer": [
+    "알데히드류, 케톤류",
+    "알데히드류케톤류",
+    "케톤류,알데히드류",
+    "케톤류알데히드류",
+    "알데히드류,케톤",
+    "알데히드류케톤",
+    "케톤,알데히드류",
+    "케톤알데히드류",
+    "알데히드,케톤류",
+    "알데히드케톤류",
+    "케톤류,알데히드",
+    "케톤류알데히드",
+    "알데히드,케톤",
+    "알데히드케톤",
+    "케톤,알데히드",
+    "케톤알데히드"
+   ],
+   "explanation": "정답: 알데히드류, 케톤류\n\n근거: 강의노트 p.45\n'→ 저분자의 알데히드류, 케톤류 (나쁜 맛, 냄새) 또는 중합물 형성'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 2,
+   "question": "[★ p.45] 효소적 산화형 산패에서 불포화 지방산을 산화하여 hydroperoxide 생성을 촉매하는 효소는?",
+   "answer": [
+    "Lipoxygenase",
+    "리폭시게나아제",
+    "리폭시게나제"
+   ],
+   "explanation": "정답: Lipoxygenase\n\n근거: 강의노트 p.45\n'효소적 산화형 산패 / Lipoxygenase: 불포화 지방산을 산화 → hydroperoxide (과산화물) 생성 반응을 촉매'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 3,
+   "question": "[◆ p.45] Hydroperoxide 분해를 촉매하는 효소는?",
+   "answer": [
+    "Lipoxyhydroperoxidase",
+    "리폭시하이드로퍼옥시다아제"
+   ],
+   "explanation": "정답: Lipoxyhydroperoxidase\n\n근거: 강의노트 p.45\n'Lipoxyhydroperoxidase: Hydroperoxide 분해를 촉매'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 4,
+   "question": "[★ p.45] Lipoxygenase와 Lipoxyhydroperoxidase의 역할을 바르게 짝지은 것은?",
+   "answer": "Lipoxygenase – hydroperoxide 생성 / Lipoxyhydroperoxidase – hydroperoxide 분해",
+   "choices": [
+    "Lipoxygenase – hydroperoxide 생성 / Lipoxyhydroperoxidase – hydroperoxide 분해",
+    "Lipoxygenase – hydroperoxide 분해 / Lipoxyhydroperoxidase – hydroperoxide 생성",
+    "둘 다 hydroperoxide 생성",
+    "둘 다 가수분해형 산패 효소"
+   ],
+   "explanation": "정답: Lipoxygenase – hydroperoxide 생성 / Lipoxyhydroperoxidase – hydroperoxide 분해\n\n근거: 강의노트 p.45\n'Lipoxygenase: 불포화 지방산을 산화 → hydroperoxide 생성 반응을 촉매 / Lipoxyhydroperoxidase: Hydroperoxide 분해를 촉매'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 5,
+   "question": "[★ p.46] 지방산화의 1차 생성물인 과산화물(hydroperoxide)을 측정하는 값은?",
+   "answer": [
+    "과산화물가",
+    "peroxide value",
+    "PV"
+   ],
+   "explanation": "정답: 과산화물가\n\n근거: 강의노트 p.46\n'과산화물가 (peroxide value): 지방산화의 1차 생성물인 과산화물 (hydroperoxide)을 측정 / 유지의 산패 정도와 유도기간 측정시 이용 / 유지 1 kg에 함유된 과산화물의 mmol, meq 수'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 6,
+   "question": "[★ p.46] 과산화물가의 단위는?",
+   "answer": [
+    "유지 1 kg에 함유된 과산화물의 mmol, meq 수",
+    "meq/kg",
+    "mmol/kg",
+    "meq"
+   ],
+   "explanation": "정답: 유지 1 kg에 함유된 과산화물의 mmol, meq 수\n\n근거: 강의노트 p.46\n'유지 1 kg에 함유된 과산화물의 mmol, meq 수'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 7,
+   "question": "[★ p.46] 과산화물가의 단점으로 옳은 것은?",
+   "answer": "산패가 진행되면 정점 후 오히려 감소한다",
+   "choices": [
+    "2차 생성물만 측정한다",
+    "산패가 진행되면 정점 후 오히려 감소한다",
+    "유도기간 측정에 쓸 수 없다",
+    "저온에서 과산화물이 분해된다"
+   ],
+   "explanation": "정답: 산패가 진행되면 정점 후 오히려 감소한다\n\n근거: 강의노트 p.46\n'단점: 산패 진행될수록 과산화물 함량이 증가하나 어느 정점에 이르면 감소됨 / 고온에서 과산화물 분해됨'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 8,
+   "question": "[◆ p.46] malonaldehyde를 측정하며 적자색 복합체를 538 nm에서 재는 2차 생성물 측정값은?",
+   "answer": [
+    "TBA가",
+    "TBA",
+    "thiobarbituric acid"
+   ],
+   "explanation": "정답: TBA가\n\n근거: 강의노트 p.46\n'TBA (Thiobabituric acid)가: 2차 지방생성물질 측정 / malonaldehyde + thiobabituric acid → 적자색 복합체 → 흡광도 @ 538 nm'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 9,
+   "question": "[◆ p.47] 총 카르보닐 화합물 측정에서 유지에 작용시키는 시약과 생기는 결정의 색은? (시약, 색 순)",
+   "answer": [
+    "2,4-dinitro phenyl hydrazine, 적색",
+    "2,4-dinitro phenyl hydrazine적색",
+    "DNPH,적색"
+   ],
+   "explanation": "정답: 2,4-dinitro phenyl hydrazine, 적색\n\n근거: 강의노트 p.47\n'2,4-dinitro phenyl hydrazine 을 유지에 작용 → 카보닐 화합물을 phenyl hydrazone 유도체 형성 → 적색 결정, KOH 용액에 용해'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 10,
+   "question": "[★ p.47] 식물성유에 많으며 α-, β-, γ-, δ- 형이 있는 천연 항산화제는?",
+   "answer": [
+    "토코페롤",
+    "tocopherol"
+   ],
+   "explanation": "정답: 토코페롤\n\n근거: 강의노트 p.47\n'천연 항산화제: 토코페롤 (tocopherol) / 식물성유에 함량이 많음, α-, β-, γ-, δ-tocopherol'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 11,
+   "question": "[★ p.47] 항산화제의 정의 두 가지 중 '기간'에 관한 것은?",
+   "answer": [
+    "유도기간을 연장시켜주는 물질",
+    "유도기간연장",
+    "유도기간"
+   ],
+   "explanation": "정답: 유도기간을 연장시켜주는 물질\n\n근거: 강의노트 p.47\n'항산화제 (Antioxidant): 유지의 산패 진행을 억제하여 주는 물질 / 유도기간을 연장시켜주는 물질'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 12,
+   "question": "[★ p.48] 노트의 천연 항산화제 네 가지는?",
+   "answer": [
+    "토코페롤, 세사몰, 고시폴, 폴리페놀류",
+    "토코페롤세사몰고시폴폴리페놀류",
+    "토코페롤,세사몰,폴리페놀류,고시폴",
+    "토코페롤세사몰폴리페놀류고시폴",
+    "토코페롤,고시폴,세사몰,폴리페놀류",
+    "토코페롤고시폴세사몰폴리페놀류",
+    "토코페롤,고시폴,폴리페놀류,세사몰",
+    "토코페롤고시폴폴리페놀류세사몰",
+    "토코페롤,폴리페놀류,세사몰,고시폴",
+    "토코페롤폴리페놀류세사몰고시폴",
+    "토코페롤,폴리페놀류,고시폴,세사몰",
+    "토코페롤폴리페놀류고시폴세사몰",
+    "세사몰,토코페롤,고시폴,폴리페놀류",
+    "세사몰토코페롤고시폴폴리페놀류",
+    "세사몰,토코페롤,폴리페놀류,고시폴",
+    "세사몰토코페롤폴리페놀류고시폴",
+    "세사몰,고시폴,토코페롤,폴리페놀류",
+    "세사몰고시폴토코페롤폴리페놀류",
+    "세사몰,고시폴,폴리페놀류,토코페롤",
+    "세사몰고시폴폴리페놀류토코페롤",
+    "세사몰,폴리페놀류,토코페롤,고시폴",
+    "세사몰폴리페놀류토코페롤고시폴",
+    "세사몰,폴리페놀류,고시폴,토코페롤",
+    "세사몰폴리페놀류고시폴토코페롤",
+    "고시폴,토코페롤,세사몰,폴리페놀류",
+    "고시폴토코페롤세사몰폴리페놀류",
+    "고시폴,토코페롤,폴리페놀류,세사몰",
+    "고시폴토코페롤폴리페놀류세사몰",
+    "고시폴,세사몰,토코페롤,폴리페놀류",
+    "고시폴세사몰토코페롤폴리페놀류",
+    "고시폴,세사몰,폴리페놀류,토코페롤",
+    "고시폴세사몰폴리페놀류토코페롤",
+    "고시폴,폴리페놀류,토코페롤,세사몰",
+    "고시폴폴리페놀류토코페롤세사몰",
+    "고시폴,폴리페놀류,세사몰,토코페롤",
+    "고시폴폴리페놀류세사몰토코페롤",
+    "폴리페놀류,토코페롤,세사몰,고시폴",
+    "폴리페놀류토코페롤세사몰고시폴",
+    "폴리페놀류,토코페롤,고시폴,세사몰",
+    "폴리페놀류토코페롤고시폴세사몰",
+    "폴리페놀류,세사몰,토코페롤,고시폴",
+    "폴리페놀류세사몰토코페롤고시폴",
+    "폴리페놀류,세사몰,고시폴,토코페롤",
+    "폴리페놀류세사몰고시폴토코페롤",
+    "폴리페놀류,고시폴,토코페롤,세사몰",
+    "폴리페놀류고시폴토코페롤세사몰",
+    "폴리페놀류,고시폴,세사몰,토코페롤",
+    "폴리페놀류고시폴세사몰토코페롤",
+    "tocopherol,sesamol,gossypol,polyphenols",
+    "tocopherolsesamolgossypolpolyphenols",
+    "tocopherol,sesamol,polyphenols,gossypol",
+    "tocopherolsesamolpolyphenolsgossypol",
+    "tocopherol,gossypol,sesamol,polyphenols",
+    "tocopherolgossypolsesamolpolyphenols",
+    "tocopherol,gossypol,polyphenols,sesamol",
+    "tocopherolgossypolpolyphenolssesamol",
+    "tocopherol,polyphenols,sesamol,gossypol",
+    "tocopherolpolyphenolssesamolgossypol",
+    "tocopherol,polyphenols,gossypol,sesamol",
+    "tocopherolpolyphenolsgossypolsesamol",
+    "sesamol,tocopherol,gossypol,polyphenols",
+    "sesamoltocopherolgossypolpolyphenols",
+    "sesamol,tocopherol,polyphenols,gossypol",
+    "sesamoltocopherolpolyphenolsgossypol",
+    "sesamol,gossypol,tocopherol,polyphenols",
+    "sesamolgossypoltocopherolpolyphenols",
+    "sesamol,gossypol,polyphenols,tocopherol",
+    "sesamolgossypolpolyphenolstocopherol",
+    "sesamol,polyphenols,tocopherol,gossypol",
+    "sesamolpolyphenolstocopherolgossypol",
+    "sesamol,polyphenols,gossypol,tocopherol",
+    "sesamolpolyphenolsgossypoltocopherol",
+    "gossypol,tocopherol,sesamol,polyphenols",
+    "gossypoltocopherolsesamolpolyphenols",
+    "gossypol,tocopherol,polyphenols,sesamol",
+    "gossypoltocopherolpolyphenolssesamol",
+    "gossypol,sesamol,tocopherol,polyphenols",
+    "gossypolsesamoltocopherolpolyphenols",
+    "gossypol,sesamol,polyphenols,tocopherol",
+    "gossypolsesamolpolyphenolstocopherol",
+    "gossypol,polyphenols,tocopherol,sesamol",
+    "gossypolpolyphenolstocopherolsesamol",
+    "gossypol,polyphenols,sesamol,tocopherol",
+    "gossypolpolyphenolssesamoltocopherol",
+    "polyphenols,tocopherol,sesamol,gossypol",
+    "polyphenolstocopherolsesamolgossypol",
+    "polyphenols,tocopherol,gossypol,sesamol",
+    "polyphenolstocopherolgossypolsesamol",
+    "polyphenols,sesamol,tocopherol,gossypol",
+    "polyphenolssesamoltocopherolgossypol",
+    "polyphenols,sesamol,gossypol,tocopherol",
+    "polyphenolssesamolgossypoltocopherol",
+    "polyphenols,gossypol,tocopherol,sesamol",
+    "polyphenolsgossypoltocopherolsesamol",
+    "polyphenols,gossypol,sesamol,tocopherol",
+    "polyphenolsgossypolsesamoltocopherol",
+    "tocopherol,sesamol,gossypol,폴리페놀",
+    "tocopherolsesamolgossypol폴리페놀",
+    "tocopherol,sesamol,폴리페놀,gossypol",
+    "tocopherolsesamol폴리페놀gossypol",
+    "tocopherol,gossypol,sesamol,폴리페놀",
+    "tocopherolgossypolsesamol폴리페놀",
+    "tocopherol,gossypol,폴리페놀,sesamol",
+    "tocopherolgossypol폴리페놀sesamol",
+    "tocopherol,폴리페놀,sesamol,gossypol",
+    "tocopherol폴리페놀sesamolgossypol",
+    "tocopherol,폴리페놀,gossypol,sesamol",
+    "tocopherol폴리페놀gossypolsesamol",
+    "sesamol,tocopherol,gossypol,폴리페놀",
+    "sesamoltocopherolgossypol폴리페놀",
+    "sesamol,tocopherol,폴리페놀,gossypol",
+    "sesamoltocopherol폴리페놀gossypol",
+    "sesamol,gossypol,tocopherol,폴리페놀",
+    "sesamolgossypoltocopherol폴리페놀",
+    "sesamol,gossypol,폴리페놀,tocopherol",
+    "sesamolgossypol폴리페놀tocopherol",
+    "sesamol,폴리페놀,tocopherol,gossypol",
+    "sesamol폴리페놀tocopherolgossypol",
+    "sesamol,폴리페놀,gossypol,tocopherol",
+    "sesamol폴리페놀gossypoltocopherol",
+    "gossypol,tocopherol,sesamol,폴리페놀",
+    "gossypoltocopherolsesamol폴리페놀",
+    "gossypol,tocopherol,폴리페놀,sesamol",
+    "gossypoltocopherol폴리페놀sesamol",
+    "gossypol,sesamol,tocopherol,폴리페놀",
+    "gossypolsesamoltocopherol폴리페놀",
+    "gossypol,sesamol,폴리페놀,tocopherol",
+    "gossypolsesamol폴리페놀tocopherol",
+    "gossypol,폴리페놀,tocopherol,sesamol",
+    "gossypol폴리페놀tocopherolsesamol",
+    "gossypol,폴리페놀,sesamol,tocopherol",
+    "gossypol폴리페놀sesamoltocopherol",
+    "폴리페놀,tocopherol,sesamol,gossypol",
+    "폴리페놀tocopherolsesamolgossypol",
+    "폴리페놀,tocopherol,gossypol,sesamol",
+    "폴리페놀tocopherolgossypolsesamol",
+    "폴리페놀,sesamol,tocopherol,gossypol",
+    "폴리페놀sesamoltocopherolgossypol",
+    "폴리페놀,sesamol,gossypol,tocopherol",
+    "폴리페놀sesamolgossypoltocopherol",
+    "폴리페놀,gossypol,tocopherol,sesamol",
+    "폴리페놀gossypoltocopherolsesamol",
+    "폴리페놀,gossypol,sesamol,tocopherol",
+    "폴리페놀gossypolsesamoltocopherol"
+   ],
+   "explanation": "정답: 토코페롤, 세사몰, 고시폴, 폴리페놀류\n\n근거: 강의노트 p.47–48\n'천연 항산화제: 토코페롤 / 세사몰 (참기름) / 고시폴 (면실유) / 폴리페놀류 (polyphenols)'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 13,
+   "question": "[★ p.48] 다음 중 천연 항산화제가 아닌 것은?",
+   "answer": "아민계 항산화제",
+   "choices": [
+    "토코페롤",
+    "세사몰",
+    "폴리페놀류",
+    "아민계 항산화제"
+   ],
+   "explanation": "정답: 아민계 항산화제\n\n근거: 강의노트 p.48\n'천연 항산화제: 토코페롤, 세사몰, 고시폴, 폴리페놀류 / 합성 항산화제: 페놀계, 아민계, 유황계 항산화제'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 14,
+   "question": "[◆ p.49] 체내에서 Niacin으로 전환되는 아미노산은?",
+   "answer": [
+    "Tryptophan",
+    "트립토판"
+   ],
+   "explanation": "정답: Tryptophan\n\np.53: 60mg 트립토판에서 1mg 니아신 생성\n\n근거: 강의노트 p.49\n'Tryptophan → Niacin'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 15,
+   "question": "[◆ p.50] 대표적인 프로비타민 A는?",
+   "answer": [
+    "β-carotene",
+    "베타카로틴",
+    "b-carotene",
+    "베타카로텐"
+   ],
+   "explanation": "정답: β-carotene\n\n근거: 강의노트 p.50\n'2) 프로비타민 A: α-carotene, β-carotene, γ-carotene, β-cryptoxanthin'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 16,
+   "question": "[◆ p.50] 1 μg RAE = (　　) IU retinol",
+   "answer": [
+    "3.33",
+    "3.33 IU"
+   ],
+   "explanation": "정답: 3.33\n\n반대로 1 IU retinol = 0.3 μg RAE\n\n근거: 강의노트 p.50\n'1 μg RAE = 3.33 IU (international unit, 국제단위) retinol'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 17,
+   "question": "[◆ p.50] RAE와 IU의 뜻을 순서대로 쓰시오.",
+   "answer": [
+    "레티놀 활성 당량, 국제단위",
+    "레티놀 활성 당량국제단위",
+    "레티놀 활성 당량,international unit",
+    "레티놀 활성 당량international unit",
+    "Retinol Activity Equivalent,국제단위",
+    "Retinol Activity Equivalent국제단위",
+    "Retinol Activity Equivalent,international unit",
+    "Retinol Activity Equivalentinternational unit"
+   ],
+   "explanation": "정답: 레티놀 활성 당량, 국제단위\n\n근거: 강의노트 p.50\n'1 μg RAE (Retinol Activity Equivalent, 레티놀 활성 당량) / IU (international unit, 국제단위)'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 18,
+   "question": "[◆ p.51] 비타민 E의 화학명(이름)은?",
+   "answer": [
+    "토코페롤",
+    "tocopherol"
+   ],
+   "explanation": "정답: 토코페롤\n\n근거: 강의노트 p.51\n'비타민 E: Tocol의 유도체 / Chromanol ring + phytyl group / α, β, γ, δ-tocopherol 존재'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 19,
+   "question": "[◆ p.51] 토코페롤의 생물학적 활성(비타민 E 효력)이 가장 큰 것은?",
+   "answer": "α-tocopherol",
+   "choices": [
+    "α-tocopherol",
+    "β-tocopherol",
+    "γ-tocopherol",
+    "δ-tocopherol"
+   ],
+   "explanation": "정답: α-tocopherol\n\n근거: 강의노트 p.51\n'생물학적 활성: α- (100%) > β- (50%) > γ- (26%) > δ- (10%)'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 20,
+   "question": "[◆ p.51] 토코페롤의 산화방지 효과가 가장 큰 것은?",
+   "answer": "δ-tocopherol",
+   "choices": [
+    "α-tocopherol",
+    "β-tocopherol",
+    "γ-tocopherol",
+    "δ-tocopherol"
+   ],
+   "explanation": "정답: δ-tocopherol\n\n생물학적 활성 순서와 정반대 — 짝으로 기억.\n\n근거: 강의노트 p.51\n'산화방지 효과: δ- > γ- > β- > α-tocopherol'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 21,
+   "question": "[◆ p.51] 비타민 E의 대표 생리 기능은?",
+   "answer": [
+    "항산화",
+    "항산화효과",
+    "산화방지"
+   ],
+   "explanation": "정답: 항산화\n\n근거: 강의노트 p.51\n'항산화 효과: 다른 물질들이 산소와 결합되고 손상되는 것을 방지 / 식품 내 불포화지방산, 인지방질, 비타민 A의 산화 억제 / 세포의 노화 방지'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 22,
+   "question": "[◆ p.52] 비타민 B₂의 이름과, 이것이 구성성분인 조효소 두 가지를 쓰시오. (이름, 조효소)",
+   "answer": [
+    "리보플라빈, FAD, FMN",
+    "리보플라빈FADFMN",
+    "riboflavin,FAD,FMN",
+    "riboflavinFADFMN",
+    "리보플라빈,FMN,FAD"
+   ],
+   "explanation": "정답: 리보플라빈, FAD, FMN\n\n근거: 강의노트 p.52\n'리보플라빈 (비타민 B2): 생체 내의 산화환원효소에 관여하는 조효소 FAD와 FMN 구성성분'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 23,
+   "question": "[◆ p.52] 생체 내의 산화환원 효소에 관여하는 조효소 FAD와 FMN의 구성성분인 비타민은?",
+   "answer": [
+    "리보플라빈",
+    "riboflavin",
+    "비타민 B2",
+    "B2"
+   ],
+   "explanation": "정답: 리보플라빈\n\n근거: 강의노트 p.52\n'생체 내의 산화환원효소에 관여하는 조효소 FAD와 FMN 구성성분'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 24,
+   "question": "[◆ p.53] 비타민 B₃ 니아신의 화학명은?",
+   "answer": [
+    "nicotinic acid",
+    "니코틴산"
+   ],
+   "explanation": "정답: nicotinic acid\n\n근거: 강의노트 p.53\n'Niacin (니아신): nicotinic acid (nicotinic acid amide, nicotinamide로 존재)'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 25,
+   "question": "[◆ p.53] 니아신(nicotinamide)이 구성성분인 조효소 두 가지는?",
+   "answer": [
+    "NAD, NADP",
+    "NADNADP",
+    "NADP,NAD",
+    "NADPNAD"
+   ],
+   "explanation": "정답: NAD, NADP\n\n근거: 강의노트 p.53\n'Nicotinamide: NAD, NADP의 구성성분 / 체내 전자전달 반응에 쓰이는 조효소, 산화 환원 반응에 관여'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 26,
+   "question": "[◆ p.53] NAD, NADP의 구성성분인 비타민은?",
+   "answer": [
+    "니아신",
+    "niacin",
+    "비타민 B3",
+    "B3"
+   ],
+   "explanation": "정답: 니아신\n\n근거: 강의노트 p.53\n'NAD, NADP (체내 전자전달 반응에 쓰이는 조효소)의 구성성분으로 체내 산화 환원 반응에 관여'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 27,
+   "question": "[◆ p.53] 니아신 결핍증(피부염)은?",
+   "answer": [
+    "펠라그라",
+    "pellagra"
+   ],
+   "explanation": "정답: 펠라그라\n\n근거: 강의노트 p.53\n'결핍증: 피부염 펠라그라 발생, 설사, 소화장애, 지능저하'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  }
+ ]
+}

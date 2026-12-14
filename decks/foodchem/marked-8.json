@@ -1,0 +1,450 @@
+{
+ "deckId": "foodchem-marked-8",
+ "subject": "식품화학",
+ "group": "★◆ 별표·밑줄 모아보기",
+ "title": "★◆ 8 · p.57–63 무기질·효소",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[◆ p.57] 칼슘 흡수를 방해하는 것: 시금치의 (　　), 쌀겨 속의 (　　), 섬유소",
+   "answer": [
+    "수산, 피틴산",
+    "수산피틴산",
+    "피틴산,수산",
+    "피틴산수산",
+    "oxalic acid,phytin",
+    "oxalic acidphytin",
+    "phytin,oxalic acid",
+    "phytinoxalic acid",
+    "oxalic acid,phytic acid",
+    "oxalic acidphytic acid",
+    "phytic acid,oxalic acid",
+    "phytic acidoxalic acid"
+   ],
+   "explanation": "정답: 수산, 피틴산\n\n근거: 강의노트 p.57\n'시금치의 수산(oxalic acid), 쌀겨속의 피틴산 (phytin), 섬유소 → 칼슘흡수 방해'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 2,
+   "question": "[◆ p.57] 칼슘 흡수를 증가시키는 것 네 가지는?",
+   "answer": [
+    "단백질, 유당, 비타민 C, 비타민 D",
+    "단백질유당비타민 C비타민 D",
+    "단백질,유당,비타민 D,비타민 C",
+    "단백질유당비타민 D비타민 C",
+    "단백질,비타민 C,유당,비타민 D",
+    "단백질비타민 C유당비타민 D",
+    "단백질,비타민 C,비타민 D,유당",
+    "단백질비타민 C비타민 D유당",
+    "단백질,비타민 D,유당,비타민 C",
+    "단백질비타민 D유당비타민 C",
+    "단백질,비타민 D,비타민 C,유당",
+    "단백질비타민 D비타민 C유당",
+    "유당,단백질,비타민 C,비타민 D",
+    "유당단백질비타민 C비타민 D",
+    "유당,단백질,비타민 D,비타민 C",
+    "유당단백질비타민 D비타민 C",
+    "유당,비타민 C,단백질,비타민 D",
+    "유당비타민 C단백질비타민 D",
+    "유당,비타민 C,비타민 D,단백질",
+    "유당비타민 C비타민 D단백질",
+    "유당,비타민 D,단백질,비타민 C",
+    "유당비타민 D단백질비타민 C",
+    "유당,비타민 D,비타민 C,단백질",
+    "유당비타민 D비타민 C단백질",
+    "비타민 C,단백질,유당,비타민 D",
+    "비타민 C단백질유당비타민 D",
+    "비타민 C,단백질,비타민 D,유당",
+    "비타민 C단백질비타민 D유당",
+    "비타민 C,유당,단백질,비타민 D",
+    "비타민 C유당단백질비타민 D",
+    "비타민 C,유당,비타민 D,단백질",
+    "비타민 C유당비타민 D단백질",
+    "비타민 C,비타민 D,단백질,유당",
+    "비타민 C비타민 D단백질유당",
+    "비타민 C,비타민 D,유당,단백질",
+    "비타민 C비타민 D유당단백질",
+    "비타민 D,단백질,유당,비타민 C",
+    "비타민 D단백질유당비타민 C",
+    "비타민 D,단백질,비타민 C,유당",
+    "비타민 D단백질비타민 C유당",
+    "비타민 D,유당,단백질,비타민 C",
+    "비타민 D유당단백질비타민 C",
+    "비타민 D,유당,비타민 C,단백질",
+    "비타민 D유당비타민 C단백질",
+    "비타민 D,비타민 C,단백질,유당",
+    "비타민 D비타민 C단백질유당",
+    "비타민 D,비타민 C,유당,단백질",
+    "비타민 D비타민 C유당단백질"
+   ],
+   "explanation": "정답: 단백질, 유당, 비타민 C, 비타민 D\n\n근거: 강의노트 p.57\n'단백질, 유당, 비타민 C, 비타민 D → 칼슘흡수 증가'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 3,
+   "question": "[◆ p.57] 칼슘 흡수에 대한 설명으로 틀린 것은?",
+   "answer": "유당은 칼슘 흡수를 방해한다",
+   "choices": [
+    "시금치의 수산은 칼슘 흡수를 방해한다",
+    "쌀겨의 피틴산은 칼슘 흡수를 방해한다",
+    "유당은 칼슘 흡수를 방해한다",
+    "비타민 D는 칼슘 흡수를 증가시킨다"
+   ],
+   "explanation": "정답: 유당은 칼슘 흡수를 방해한다\n\n근거: 강의노트 p.57\n'시금치의 수산, 쌀겨속의 피틴산, 섬유소 → 칼슘흡수 방해 / 단백질, 유당, 비타민 C, 비타민 D → 칼슘흡수 증가'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 4,
+   "question": "[◆ p.57] 인(P)의 75%는 무엇과 결합하여 뼈대를 구성하는가?",
+   "answer": [
+    "칼슘",
+    "Ca"
+   ],
+   "explanation": "정답: 칼슘\n\n근거: 강의노트 p.57\n'인 (P) 1) 분포: 75%는 칼슘과 결합하여 뼈대 구성 / 나머지는 유기물과 결합하여 연조직에 존재'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 5,
+   "question": "[◆ p.58] 곡류 외피의 phytic acid가 불용성 염을 만들어 흡수를 저해하는 무기질은?",
+   "answer": [
+    "Mg",
+    "마그네슘"
+   ],
+   "explanation": "정답: Mg\n\n근거: 강의노트 p.58\n'곡류외피의 phytic acid: Mg과 불용성 염을 형성 → 흡수저해'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 6,
+   "question": "[◆ p.58] cysteine, cystine, methionine 등 아미노산·단백질의 구성성분인 무기질은?",
+   "answer": [
+    "S",
+    "황",
+    "sulfur"
+   ],
+   "explanation": "정답: S\n\n근거: 강의노트 p.58\n'황 (Sulfur, S): cysteine, cystine, methionine 등 아미노산, 단백질의 구성성분'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 7,
+   "question": "[◆ p.59] 철이 Fe²⁺와 Fe³⁺ 사이를 쉽게 산화 환원하여 유지나 비타민 C 산화를 촉진하는 작용은?",
+   "answer": [
+    "전이원소 작용",
+    "전이작용",
+    "전이원소"
+   ],
+   "explanation": "정답: 전이원소 작용\n\n근거: 강의노트 p.59\n'전이원소: 제1철인 Fe2+과 제2철인 Fe3+ 이온 사이를 쉽게 산화 환원하여 유지나 비타민 C 산화를 촉진하고 금속 킬레이트 형성'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 8,
+   "question": "[◆ p.59] 사람이 흡수할 수 있는 철은? (제1철 / 제2철)",
+   "answer": "제1철 (Fe²⁺)",
+   "choices": [
+    "제1철 (Fe²⁺)",
+    "제2철 (Fe³⁺)"
+   ],
+   "explanation": "정답: 제1철 (Fe²⁺)\n\n근거: 강의노트 p.59\n'사람이 흡수 할 수 있는 것은 제1철 (Fe2+)이고, 제2철 (Fe3+)은 거의 흡수되지 않음'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 9,
+   "question": "[◆ p.59] 비타민 C 산화효소, 폴리페놀 산화효소의 성분인 무기질은?",
+   "answer": [
+    "Cu",
+    "구리",
+    "copper"
+   ],
+   "explanation": "정답: Cu\n\n근거: 강의노트 p.59\n'Cu (구리): 연체동물, 갑각류의 혈색소인 헤모시아닌 / 비타민 C 산화효소, 폴리페놀 산화효소'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 10,
+   "question": "[◆ p.59] 췌장 호르몬인 인슐린 생성에 관여하는 무기질은?",
+   "answer": [
+    "Zn",
+    "아연"
+   ],
+   "explanation": "정답: Zn\n\n크롬(Cr)은 '인슐린 작용 강화' — 헷갈리지 말 것.\n\n근거: 강의노트 p.59\n'Zn (아연): 췌장의 호르몬인 인슐린 생성에 관여'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 11,
+   "question": "[◆ p.60] 갑상선 호르몬인 티록신의 구성성분인 무기질은?",
+   "answer": [
+    "I",
+    "요오드",
+    "아이오딘",
+    "iodine"
+   ],
+   "explanation": "정답: I\n\n근거: 강의노트 p.60\n'I (요오드): 갑상선 호르몬인 티록신의 구성성분 / 결핍증: 갑상선 비대증'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 12,
+   "question": "[◆ p.60] pyruvate carboxylase, arginase, glutamine synthetase, superoxide dismutase의 보조인자로 작용하는 무기질은?",
+   "answer": [
+    "Mn",
+    "망간"
+   ],
+   "explanation": "정답: Mn\n\n근거: 강의노트 p.60\n'Mn (망간): pyrubate carboxylase, arginase, glutamine synthetase, superoxide dismutase의 보조인자로 작용'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 13,
+   "question": "[◆ p.60] Glutathione peroxidase의 성분으로 항산화 작용과 비타민 E 절약작용, 암예방을 하는 무기질은?",
+   "answer": [
+    "Se",
+    "셀레늄",
+    "selenium"
+   ],
+   "explanation": "정답: Se\n\n근거: 강의노트 p.60\n'Se (셀레늄): Glutathione peroxidase의 성분 / 항산화 작용 및 비타민 E 절약작용 / 암예방'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 14,
+   "question": "[◆ p.60] 무기질과 기능의 짝이 틀린 것은?",
+   "answer": "Mn – 티록신의 구성성분",
+   "choices": [
+    "I – 티록신의 구성성분",
+    "Se – Glutathione peroxidase의 성분",
+    "Cr – 인슐린 작용 강화",
+    "Mn – 티록신의 구성성분"
+   ],
+   "explanation": "정답: Mn – 티록신의 구성성분\n\n근거: 강의노트 p.60–61\n'I: 티록신 / Se: Glutathione peroxidase / Cr: 인슐린 작용 강화 / Mn: 여러 효소의 보조인자 / F: 충치 억제'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 15,
+   "question": "[◆ p.61] 당내성 인자의 필수성분으로 인슐린 작용을 강화하는 무기질은?",
+   "answer": [
+    "Cr",
+    "크롬",
+    "chromium"
+   ],
+   "explanation": "정답: Cr\n\n근거: 강의노트 p.61\n'Cr (크롬): 당내성 인자의 필수성분 / 인슐린 작용 강화하여 탄수화물, 지방질, 단백질 대사에 관여'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 16,
+   "question": "[◆ p.61] 화학적 변화 중 '식물성 색소 고정하여 변색 방지'의 예 두 가지는? (금속: 식품 색소)",
+   "answer": [
+    "Fe, Al: 가지의 안토시아닌, Cu: 완두콩의 클로로필",
+    "Fe, Al: 가지의 안토시아닌Cu: 완두콩의 클로로필",
+    "Cu: 완두콩의 클로로필,Fe, Al: 가지의 안토시아닌",
+    "Cu: 완두콩의 클로로필Fe, Al: 가지의 안토시아닌",
+    "가지,완두콩",
+    "안토시아닌,클로로필"
+   ],
+   "explanation": "정답: Fe, Al: 가지의 안토시아닌, Cu: 완두콩의 클로로필\n\n뜻이 맞으면 '맞은 걸로 처리'.\n\n근거: 강의노트 p.61\n'식물성 색소 고정하여 변색 방지 / 예) Fe, Al: 가지의 안토시아닌 색소 고정 / 예) Cu: 완두콩의 클로로필 고정'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 17,
+   "question": "[◆ p.61] 금속이온 용출 중 살균 작용을 하는 이온 두 가지는?",
+   "answer": [
+    "Ag⁺, Cu²⁺",
+    "Ag⁺Cu²⁺",
+    "Cu²⁺,Ag⁺",
+    "Cu²⁺Ag⁺",
+    "Ag,Cu",
+    "AgCu",
+    "Cu,Ag",
+    "CuAg",
+    "은,구리",
+    "은구리",
+    "구리,은",
+    "구리은"
+   ],
+   "explanation": "정답: Ag⁺, Cu²⁺\n\n근거: 강의노트 p.61\n'Ag+, Cu2+: 살균 작용 / Cu2+: 비타민 C 산화 촉진 / Fe2+, Cu2+: 산화효소 촉진'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 18,
+   "question": "[◆ p.62] 복합 단백질 효소(holoenzyme) = (　　) + 비단백질 부분",
+   "answer": [
+    "apoenzyme",
+    "아포효소",
+    "아포엔자임"
+   ],
+   "explanation": "정답: apoenzyme\n\n근거: 강의노트 p.62\n'복합 단백질 효소: 홀로엔자임 (holoenzyme) / apoenzyme + 비단백질 부분인 조효소(coenzyme), 보결분자단(prosthetic group), 또는 금속이온 (metal ion)'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 19,
+   "question": "[◆ p.62] holoenzyme의 비단백질 부분 세 가지는?",
+   "answer": [
+    "조효소, 보결분자단, 금속이온",
+    "조효소보결분자단금속이온",
+    "조효소,금속이온,보결분자단",
+    "조효소금속이온보결분자단",
+    "보결분자단,조효소,금속이온",
+    "보결분자단조효소금속이온",
+    "보결분자단,금속이온,조효소",
+    "보결분자단금속이온조효소",
+    "금속이온,조효소,보결분자단",
+    "금속이온조효소보결분자단",
+    "금속이온,보결분자단,조효소",
+    "금속이온보결분자단조효소",
+    "조효소,보결분자단,metal ion",
+    "조효소보결분자단metal ion",
+    "조효소,metal ion,보결분자단",
+    "조효소metal ion보결분자단",
+    "보결분자단,조효소,metal ion",
+    "보결분자단조효소metal ion",
+    "보결분자단,metal ion,조효소",
+    "보결분자단metal ion조효소",
+    "metal ion,조효소,보결분자단",
+    "metal ion조효소보결분자단",
+    "metal ion,보결분자단,조효소",
+    "metal ion보결분자단조효소",
+    "조효소,prosthetic group,금속이온",
+    "조효소prosthetic group금속이온",
+    "조효소,금속이온,prosthetic group",
+    "조효소금속이온prosthetic group",
+    "prosthetic group,조효소,금속이온",
+    "prosthetic group조효소금속이온",
+    "prosthetic group,금속이온,조효소",
+    "prosthetic group금속이온조효소",
+    "금속이온,조효소,prosthetic group",
+    "금속이온조효소prosthetic group",
+    "금속이온,prosthetic group,조효소",
+    "금속이온prosthetic group조효소",
+    "조효소,prosthetic group,metal ion",
+    "조효소prosthetic groupmetal ion",
+    "조효소,metal ion,prosthetic group",
+    "조효소metal ionprosthetic group",
+    "prosthetic group,조효소,metal ion",
+    "prosthetic group조효소metal ion",
+    "prosthetic group,metal ion,조효소",
+    "prosthetic groupmetal ion조효소",
+    "metal ion,조효소,prosthetic group",
+    "metal ion조효소prosthetic group",
+    "metal ion,prosthetic group,조효소",
+    "metal ionprosthetic group조효소",
+    "coenzyme,보결분자단,금속이온",
+    "coenzyme보결분자단금속이온",
+    "coenzyme,금속이온,보결분자단",
+    "coenzyme금속이온보결분자단",
+    "보결분자단,coenzyme,금속이온",
+    "보결분자단coenzyme금속이온",
+    "보결분자단,금속이온,coenzyme",
+    "보결분자단금속이온coenzyme",
+    "금속이온,coenzyme,보결분자단",
+    "금속이온coenzyme보결분자단",
+    "금속이온,보결분자단,coenzyme",
+    "금속이온보결분자단coenzyme",
+    "coenzyme,보결분자단,metal ion",
+    "coenzyme보결분자단metal ion",
+    "coenzyme,metal ion,보결분자단",
+    "coenzymemetal ion보결분자단",
+    "보결분자단,coenzyme,metal ion",
+    "보결분자단coenzymemetal ion",
+    "보결분자단,metal ion,coenzyme",
+    "보결분자단metal ioncoenzyme",
+    "metal ion,coenzyme,보결분자단",
+    "metal ioncoenzyme보결분자단",
+    "metal ion,보결분자단,coenzyme",
+    "metal ion보결분자단coenzyme",
+    "coenzyme,prosthetic group,금속이온",
+    "coenzymeprosthetic group금속이온",
+    "coenzyme,금속이온,prosthetic group",
+    "coenzyme금속이온prosthetic group",
+    "prosthetic group,coenzyme,금속이온",
+    "prosthetic groupcoenzyme금속이온",
+    "prosthetic group,금속이온,coenzyme",
+    "prosthetic group금속이온coenzyme",
+    "금속이온,coenzyme,prosthetic group",
+    "금속이온coenzymeprosthetic group",
+    "금속이온,prosthetic group,coenzyme",
+    "금속이온prosthetic groupcoenzyme",
+    "coenzyme,prosthetic group,metal ion",
+    "coenzymeprosthetic groupmetal ion",
+    "coenzyme,metal ion,prosthetic group",
+    "coenzymemetal ionprosthetic group",
+    "prosthetic group,coenzyme,metal ion",
+    "prosthetic groupcoenzymemetal ion",
+    "prosthetic group,metal ion,coenzyme",
+    "prosthetic groupmetal ioncoenzyme",
+    "metal ion,coenzyme,prosthetic group",
+    "metal ioncoenzymeprosthetic group",
+    "metal ion,prosthetic group,coenzyme",
+    "metal ionprosthetic groupcoenzyme"
+   ],
+   "explanation": "정답: 조효소, 보결분자단, 금속이온\n\n근거: 강의노트 p.62\n'apoenzyme + 비단백질 부분인 조효소(coenzyme), 보결분자단(prosthetic group), 또는 금속이온 (metal ion)'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 20,
+   "question": "[◆ p.62] 보조인자 중 효소와 '강하게' 결합한 것과 '느슨하게' 결합한 것을 순서대로 쓰시오.",
+   "answer": [
+    "보결족, 조효소",
+    "보결족조효소",
+    "보결분자단,coenzyme",
+    "보결분자단coenzyme",
+    "prosthetic group,coenzyme",
+    "prosthetic groupcoenzyme"
+   ],
+   "explanation": "정답: 보결족, 조효소\n\n근거: 강의노트 p.62\n'보조인자 (cofactor): 효소와 강하게 결합되어 있는 보결족 (prosthetic group) / 효소와 느슨하게 결합되어 있는 조효소 (coenzyme) / (예) 비타민과 그 유도체'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 21,
+   "question": "[◆ p.62] 조효소의 예로 노트에 나온 것은?",
+   "answer": "비타민과 그 유도체",
+   "choices": [
+    "비타민과 그 유도체",
+    "금속이온",
+    "아미노산",
+    "지방산"
+   ],
+   "explanation": "정답: 비타민과 그 유도체\n\n근거: 강의노트 p.62\n'효소와 느슨하게 결합되어 있는 조효소 (coenzyme) / (예) 비타민과 그 유도체'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 22,
+   "question": "[◆ p.62] 관용명에서 옛날 명칭 그대로 사용하는 효소의 예 세 가지는?",
+   "answer": [
+    "pepsin, rennin, trypsin",
+    "pepsinrennintrypsin",
+    "pepsin,trypsin,rennin",
+    "pepsintrypsinrennin",
+    "rennin,pepsin,trypsin",
+    "renninpepsintrypsin",
+    "rennin,trypsin,pepsin",
+    "rennintrypsinpepsin",
+    "trypsin,pepsin,rennin",
+    "trypsinpepsinrennin",
+    "trypsin,rennin,pepsin",
+    "trypsinrenninpepsin"
+   ],
+   "explanation": "정답: pepsin, rennin, trypsin\n\n근거: 강의노트 p.62\n'관용명: 옛날 명칭 그대로를 사용 (예: pepsin, rennin, trypsin)'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 23,
+   "question": "[◆ p.63] 계통명은 기질과 촉매 반응의 형식에 따라 몇 가지로 구분하는가?",
+   "answer": [
+    "6",
+    "6가지",
+    "여섯"
+   ],
+   "explanation": "정답: 6\n\n근거: 강의노트 p.63\n'계통명: 1961년 국제생화학연합 효소위원회에서 제안 / 기질과 촉매 반응의 형식에 따라 크게 6가지로 구분'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 24,
+   "question": "[★ p.63] Glucose-6-phosphatase의 계통명은?",
+   "answer": [
+    "D-glucose-6-phosphatate phosphorylase",
+    "D-glucose-6-phosphate phosphorylase"
+   ],
+   "explanation": "정답: D-glucose-6-phosphatate phosphorylase\n\n교수님 별표 '계통명?: D-glucose' 항목. 계통명은 D-glucose로 시작한다.\n\n근거: 강의노트 p.63\n'관용명: Glucose-6-phosphatase / 계통명: D-glucose-6-phosphatate phosphorylase'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 25,
+   "question": "[★ p.63] 'D-glucose-6-phosphatate phosphorylase'는 관용명인가 계통명인가?",
+   "answer": "계통명",
+   "choices": [
+    "관용명",
+    "계통명"
+   ],
+   "explanation": "정답: 계통명\n\n근거: 강의노트 p.63\n'관용명: Glucose-6-phosphatase / 계통명: D-glucose-6-phosphatate phosphorylase'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 26,
+   "question": "[◆ p.63] 효소 6가지 분류를 EC 번호 순서대로 쓰시오.",
+   "answer": [
+    "산화 환원 효소, 전이 효소, 가수분해 효소, 제거 효소, 이성화 효소, 합성 효소",
+    "산화 환원 효소전이 효소가수분해 효소제거 효소이성화 효소합성 효소",
+    "oxidoreductase,transferase,hydrolase,lyase,isomerase,ligase"
+   ],
+   "explanation": "정답: 산화 환원 효소, 전이 효소, 가수분해 효소, 제거 효소, 이성화 효소, 합성 효소\n\n영어로 써도 정답.\n\n근거: 강의노트 p.63\n'1. 산화 환원 효소 (Oxidoreductase) 2. 전이 효소 (Transferase) 3. 가수분해 효소 (Hydrolase) 4. 제거 효소 (Lyase) 5. 이성화 효소 (Isomerase) 6. 합성 효소 (Ligase, Synthetase)'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 27,
+   "question": "[◆ p.63] 한 기질의 functional group(methyl기, acetyl기, amino기, 인산기)을 다른 기질로 옮기는 효소는? (예: amino transferase)",
+   "answer": [
+    "전이 효소",
+    "transferase"
+   ],
+   "explanation": "정답: 전이 효소\n\n근거: 강의노트 p.63\n'2. 전이 효소 (Transferase): 한 기질의 functional group을 다른 기질로 옮김 / Functional group: methyl기, acetyl기, amino기, 인산기 / (예) amino transferase'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  }
+ ]
+}

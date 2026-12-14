@@ -1,0 +1,393 @@
+{
+ "deckId": "foodchem-marked-3",
+ "subject": "식품화학",
+ "group": "★◆ 별표·밑줄 모아보기",
+ "title": "★◆ 3 · p.35–39 단백질·지방질",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[◆ p.35] 변성 단백질의 성질로 옳은 것은?",
+   "answer": "반응성 증가",
+   "choices": [
+    "반응성 감소",
+    "반응성 증가",
+    "생물학적 활성 증가",
+    "소화 억제"
+   ],
+   "explanation": "정답: 반응성 증가\n\n근거: 강의노트 p.35\n'변성 단백질의 성질: (1) 생물학적 특성 상실 (2) 효소에 의한 단백질 분해(소화 촉진) (3) 반응성 증가 (4) 용해도 변화 (불용화, 응고, 겔화)'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 2,
+   "question": "[◆ p.35] 변성으로 -OH, -SH, -COOH, -NH₂ 기가 드러나 활성기가 되면 나타나는 성질은?",
+   "answer": "반응성 증가",
+   "explanation": "정답: 반응성 증가\n\n근거: 강의노트 p.35\n'(3) 반응성 증가: -OH, -SH, -COOH, -NH2 기 → 활성기, 반응성 증가'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 3,
+   "question": "[◆ p.35] 변성 시 소수성기가 표면에 나와 친수성이 감소하면 나타나는 성질은?",
+   "answer": [
+    "용해도 감소",
+    "용해도 변화",
+    "불용화"
+   ],
+   "explanation": "정답: 용해도 감소\n\n근거: 강의노트 p.35\n'(4) 용해도 변화 (불용화, 응고, 겔화): 소수성기가 표면에 → 친수성 감소 → 용해도 감소'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 4,
+   "question": "[◆ p.35] 육류, 어패류, 달걀 등을 60~70°C로 가열하면 응고되는 현상은?",
+   "answer": [
+    "열응고",
+    "heat coagulation"
+   ],
+   "explanation": "정답: 열응고\n\n근거: 강의노트 p.35\n'육류, 어패류, 달걀 등은 60~70°C로 가열하면 응고 → 열응고 (heat coagulation)현상 / 주요 단백질인 알부민과 글로불린 불용화'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 5,
+   "question": "[◆ p.36] 물리적 요인에 의한 변성 중 동결 변성을 줄이는 동결 방법과, 오래 동결 저장한 식품 표면에 생기는 현상은?",
+   "answer": [
+    "급속동결, 동결화상",
+    "급속동결동결화상",
+    "급속동결,freeze burn",
+    "급속동결freeze burn",
+    "quick freezing,동결화상",
+    "quick freezing동결화상",
+    "quick freezing,freeze burn",
+    "quick freezingfreeze burn"
+   ],
+   "explanation": "정답: 급속동결, 동결화상\n\n근거: 강의노트 p.36\n'동결에 의한 변성: 식품을 동결하여 오래 저장하면 단백질 변성 (불용) / 급속동결 (quick freezing) / 동결화상 (freeze burn)'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 6,
+   "question": "[◆ p.36] 식품 중 단백질이 그 식품 자신이 가지고 있는 단백 효소에 의해 가수분해되는 것은?",
+   "answer": [
+    "자기소화",
+    "autolysis"
+   ],
+   "explanation": "정답: 자기소화\n\n근거: 강의노트 p.36\n'자기소화 (autolysis): 식품 중 단백질이 그 식품 자신이 가지고 있는 단백 효소에 의해 가수분해 되는 것 / 육류의 자기소화 → 맛 향상, 미생물 번식 시작'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 7,
+   "question": "[◆ p.36] 육류의 자기소화 결과 두 가지는?",
+   "answer": [
+    "맛 향상, 미생물 번식 시작",
+    "맛 향상미생물 번식 시작",
+    "미생물 번식 시작,맛 향상",
+    "미생물 번식 시작맛 향상"
+   ],
+   "explanation": "정답: 맛 향상, 미생물 번식 시작\n\n근거: 강의노트 p.36\n'육류의 자기소화 → 맛 향상, 미생물 번식 시작'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 8,
+   "question": "[★ p.37] 구조에 따른 지방질 분류 세 가지는?",
+   "answer": [
+    "단순지방질, 복합지방질, 유도지방질",
+    "단순지방질복합지방질유도지방질",
+    "단순지방질,유도지방질,복합지방질",
+    "단순지방질유도지방질복합지방질",
+    "복합지방질,단순지방질,유도지방질",
+    "복합지방질단순지방질유도지방질",
+    "복합지방질,유도지방질,단순지방질",
+    "복합지방질유도지방질단순지방질",
+    "유도지방질,단순지방질,복합지방질",
+    "유도지방질단순지방질복합지방질",
+    "유도지방질,복합지방질,단순지방질",
+    "유도지방질복합지방질단순지방질"
+   ],
+   "explanation": "정답: 단순지방질, 복합지방질, 유도지방질\n\n근거: 강의노트 p.37\n'지방질의 분류 – 구조: 단순지방질 / 복합지방질 / 유도지방질'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 9,
+   "question": "[★ p.37] 지방산 + 알코올의 에스테르 화합물인 지방질은?",
+   "answer": [
+    "단순지방질",
+    "simple lipids",
+    "simple lipid"
+   ],
+   "explanation": "정답: 단순지방질\n\n근거: 강의노트 p.37\n'단순지방질 (simple lipids): 지방산+알코올의 에스테르 화합물 / 유지(fats and oil), 왁스류, 스테롤 에스테르'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 10,
+   "question": "[★ p.37] 단순지방질의 종류 세 가지는?",
+   "answer": [
+    "유지, 왁스류, 스테롤 에스테르",
+    "유지왁스류스테롤 에스테르",
+    "유지,스테롤 에스테르,왁스류",
+    "유지스테롤 에스테르왁스류",
+    "왁스류,유지,스테롤 에스테르",
+    "왁스류유지스테롤 에스테르",
+    "왁스류,스테롤 에스테르,유지",
+    "왁스류스테롤 에스테르유지",
+    "스테롤 에스테르,유지,왁스류",
+    "스테롤 에스테르유지왁스류",
+    "스테롤 에스테르,왁스류,유지",
+    "스테롤 에스테르왁스류유지",
+    "fats and oils,waxes,sterol ester",
+    "fats and oilswaxessterol ester",
+    "fats and oils,sterol ester,waxes",
+    "fats and oilssterol esterwaxes",
+    "waxes,fats and oils,sterol ester",
+    "waxesfats and oilssterol ester",
+    "waxes,sterol ester,fats and oils",
+    "waxessterol esterfats and oils",
+    "sterol ester,fats and oils,waxes",
+    "sterol esterfats and oilswaxes",
+    "sterol ester,waxes,fats and oils",
+    "sterol esterwaxesfats and oils",
+    "fats and oils,왁스,sterol ester",
+    "fats and oils왁스sterol ester",
+    "fats and oils,sterol ester,왁스",
+    "fats and oilssterol ester왁스",
+    "왁스,fats and oils,sterol ester",
+    "왁스fats and oilssterol ester",
+    "왁스,sterol ester,fats and oils",
+    "왁스sterol esterfats and oils",
+    "sterol ester,fats and oils,왁스",
+    "sterol esterfats and oils왁스",
+    "sterol ester,왁스,fats and oils",
+    "sterol ester왁스fats and oils"
+   ],
+   "explanation": "정답: 유지, 왁스류, 스테롤 에스테르\n\n근거: 강의노트 p.37\n'단순지방질: 유지(fats and oil), 왁스류, 스테롤 에스테르'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 11,
+   "question": "[★ p.37] 다음 중 단순지방질이 아닌 것은?",
+   "answer": "인지방질",
+   "choices": [
+    "유지",
+    "왁스류",
+    "스테롤 에스테르",
+    "인지방질"
+   ],
+   "explanation": "정답: 인지방질\n\n근거: 강의노트 p.37\n'단순지방질: 유지, 왁스류, 스테롤 에스테르 / 복합지방질: 인지방질, 당지방질, 단백지방질, 황지방질'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 12,
+   "question": "[◆ p.37] 단순지방질 + 다른 원자단이 결합된 지방질과 그 종류 네 가지를 쓰시오.",
+   "answer": [
+    "복합지방질",
+    "인지방질,당지방질,단백지방질,황지방질",
+    "인지방질당지방질단백지방질황지방질",
+    "인지방질,당지방질,황지방질,단백지방질",
+    "인지방질당지방질황지방질단백지방질",
+    "인지방질,단백지방질,당지방질,황지방질",
+    "인지방질단백지방질당지방질황지방질",
+    "인지방질,단백지방질,황지방질,당지방질",
+    "인지방질단백지방질황지방질당지방질",
+    "인지방질,황지방질,당지방질,단백지방질",
+    "인지방질황지방질당지방질단백지방질",
+    "인지방질,황지방질,단백지방질,당지방질",
+    "인지방질황지방질단백지방질당지방질",
+    "당지방질,인지방질,단백지방질,황지방질",
+    "당지방질인지방질단백지방질황지방질",
+    "당지방질,인지방질,황지방질,단백지방질",
+    "당지방질인지방질황지방질단백지방질",
+    "당지방질,단백지방질,인지방질,황지방질",
+    "당지방질단백지방질인지방질황지방질",
+    "당지방질,단백지방질,황지방질,인지방질",
+    "당지방질단백지방질황지방질인지방질",
+    "당지방질,황지방질,인지방질,단백지방질",
+    "당지방질황지방질인지방질단백지방질",
+    "당지방질,황지방질,단백지방질,인지방질",
+    "당지방질황지방질단백지방질인지방질",
+    "단백지방질,인지방질,당지방질,황지방질",
+    "단백지방질인지방질당지방질황지방질",
+    "단백지방질,인지방질,황지방질,당지방질",
+    "단백지방질인지방질황지방질당지방질",
+    "단백지방질,당지방질,인지방질,황지방질",
+    "단백지방질당지방질인지방질황지방질",
+    "단백지방질,당지방질,황지방질,인지방질",
+    "단백지방질당지방질황지방질인지방질",
+    "단백지방질,황지방질,인지방질,당지방질",
+    "단백지방질황지방질인지방질당지방질",
+    "단백지방질,황지방질,당지방질,인지방질",
+    "단백지방질황지방질당지방질인지방질",
+    "황지방질,인지방질,당지방질,단백지방질",
+    "황지방질인지방질당지방질단백지방질",
+    "황지방질,인지방질,단백지방질,당지방질",
+    "황지방질인지방질단백지방질당지방질",
+    "황지방질,당지방질,인지방질,단백지방질",
+    "황지방질당지방질인지방질단백지방질",
+    "황지방질,당지방질,단백지방질,인지방질",
+    "황지방질당지방질단백지방질인지방질",
+    "황지방질,단백지방질,인지방질,당지방질",
+    "황지방질단백지방질인지방질당지방질",
+    "황지방질,단백지방질,당지방질,인지방질",
+    "황지방질단백지방질당지방질인지방질"
+   ],
+   "explanation": "정답: 복합지방질\n\n이름(복합지방질)만 써도, 종류 네 가지만 써도 인정.\n\n근거: 강의노트 p.37\n'복합지방질 (compound lipids): 단순지방질 + 다른 원자단이 결합된 화합물 / 인지방질, 당지방질, 단백지방질, 황지방질'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 13,
+   "question": "[◆ p.37] 단순지방질이나 복합지방질의 가수분해로 얻어지는 지방질은?",
+   "answer": [
+    "유도지방질",
+    "derived lipids"
+   ],
+   "explanation": "정답: 유도지방질\n\n근거: 강의노트 p.37\n'유도지방질 (derived lipids): 단순지방질이나 복합지방질의 가수분해로 얻어지는 것 / 지방산 알코올, 탄화수소, 지용성 색소 및 비타민'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 14,
+   "question": "[◆ p.37] 알칼리에 의한 ester의 가수분해로, 지방산을 알칼리로 중화하는 반응은?",
+   "answer": [
+    "검화",
+    "비누화",
+    "saponification",
+    "검화/비누화"
+   ],
+   "explanation": "정답: 검화\n\n근거: 강의노트 p.37\n'검화/비누화 (Saponification): 알칼리에 의한 ester의 가수분해 → 지방산을 알칼리로 중화하는 반응'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 15,
+   "question": "[◆ p.37] 다음 중 비검화유(알칼리에 의해 가수분해되지 않음)는?",
+   "answer": "스테롤류",
+   "choices": [
+    "유지류",
+    "왁스류",
+    "인지방질",
+    "스테롤류"
+   ],
+   "explanation": "정답: 스테롤류\n\n근거: 강의노트 p.37\n'검화유: 유지류, 왁스류, 인지방질, 당지방질 / 비검화유: 스테롤류, 탄화수소류, 지용성 비타민류'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 16,
+   "question": "[◆ p.37] 비검화유 세 가지는?",
+   "answer": [
+    "스테롤류, 탄화수소류, 지용성 비타민류",
+    "스테롤류탄화수소류지용성 비타민류",
+    "스테롤류,지용성 비타민류,탄화수소류",
+    "스테롤류지용성 비타민류탄화수소류",
+    "탄화수소류,스테롤류,지용성 비타민류",
+    "탄화수소류스테롤류지용성 비타민류",
+    "탄화수소류,지용성 비타민류,스테롤류",
+    "탄화수소류지용성 비타민류스테롤류",
+    "지용성 비타민류,스테롤류,탄화수소류",
+    "지용성 비타민류스테롤류탄화수소류",
+    "지용성 비타민류,탄화수소류,스테롤류",
+    "지용성 비타민류탄화수소류스테롤류"
+   ],
+   "explanation": "정답: 스테롤류, 탄화수소류, 지용성 비타민류\n\n근거: 강의노트 p.37\n'비검화유: 알칼리에 의해서 가수분해되지 않음 / 스테롤류, 탄화수소류, 지용성 비타민류'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 17,
+   "question": "[★ p.37] Triglyceride = 1 (　　) + 3 (　　). 순서대로 쓰시오.",
+   "answer": [
+    "Glycerol, Fatty acids",
+    "GlycerolFatty acids",
+    "Glycerol,지방산",
+    "Glycerol지방산",
+    "글리세롤,Fatty acids",
+    "글리세롤Fatty acids",
+    "글리세롤,지방산",
+    "글리세롤지방산"
+   ],
+   "explanation": "정답: Glycerol, Fatty acids\n\n근거: 강의노트 p.37\n'Triglyceride = 1 Glycerol + 3 Fatty acids (FA) / Triglyceride = ESTERS of glycerol and 3 fatty acids'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 18,
+   "question": "[★ p.37] Triglyceride에서 글리세롤과 지방산 사이의 결합은?",
+   "answer": [
+    "에스테르 결합",
+    "ester",
+    "에스테르",
+    "ester 결합"
+   ],
+   "explanation": "정답: 에스테르 결합\n\n근거: 강의노트 p.37\n'Triglyceride = ESTERS of glycerol and 3 fatty acids'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 19,
+   "question": "[★ p.37] [그리기] 글리세롤 1분자와 지방산 3분자로 Triglyceride가 만들어지는 결합을 그리고 설명하시오. (머릿속으로 그린 뒤 '정답 보기')",
+   "answer": [
+    "에스테르 결합",
+    "에스테르"
+   ],
+   "explanation": "정답: 에스테르 결합\n\n모범답안 (그림을 글로 옮김):\n\n  H₂C–O–CO–R₁\n   |\n   HC–O–CO–R₂      ← 글리세롤 뼈대(C 3개)\n   |\n  H₂C–O–CO–R₃\n\n· 글리세롤의 –OH 3개 + 지방산 3분자의 –COOH(carboxyl기) 가 반응\n· 물(H₂O) 3분자가 빠지면서 에스테르(ester) 결합 3개 형성\n· 1 Glycerol + 3 Fatty acids → Triglyceride + 3 H₂O\n\n채점 핵심어: 글리세롤 1 + 지방산 3 / 에스테르 결합 / 물 3분자 제거\n직접 써 본 뒤 핵심어가 다 들어갔으면 '맞은 걸로 처리'.\n\n근거: 강의노트 p.37\n'Triglyceride = 1 Glycerol + 3 Fatty acids (FA) / ESTERS of glycerol and 3 fatty acids'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 20,
+   "question": "[◆ p.38] 지방산의 탄소 수는 (짝수 / 홀수)이다.",
+   "answer": "짝수",
+   "choices": [
+    "짝수",
+    "홀수"
+   ],
+   "explanation": "정답: 짝수\n\n근거: 강의노트 p.38\n'지방산의 탄소 수는 짝수이다'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 21,
+   "question": "[◆ p.38] 분자 내에 이중결합을 가지고 있지 않은 지방산은?",
+   "answer": [
+    "포화지방산",
+    "saturated fatty acids",
+    "포화"
+   ],
+   "explanation": "정답: 포화지방산\n\n근거: 강의노트 p.38\n'포화지방산 (saturated fatty acids): 분자 내에 이중결합을 가지고 있지 않음 / 불포화지방산: 이중결합을 가지고 있음'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 22,
+   "question": "[◆ p.38] 불포화지방산의 이중결합 형태 두 가지는?",
+   "answer": [
+    "cis, trans",
+    "cistrans",
+    "trans,cis",
+    "transcis"
+   ],
+   "explanation": "정답: cis, trans\n\n한국어: 시스, 트랜스\n\n근거: 강의노트 p.38\n'불포화 지방산의 이중결합은 cis 아니면 trans형 / 대부분은 불안정한 cis형을 취함'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 23,
+   "question": "[◆ p.38] 천연 불포화지방산이 대부분 취하는 형태는?",
+   "answer": "cis형",
+   "choices": [
+    "cis형",
+    "trans형"
+   ],
+   "explanation": "정답: cis형\n\n근거: 강의노트 p.38\n'대부분은 불안정한 cis형을 취함'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 24,
+   "question": "[◆ p.39] 계통명(IUPAC)을 만드는 규칙: 모체 탄화수소 끝의 'e'를 빼고 (　　)를 붙인다. (hexane → hexanoic acid)",
+   "answer": [
+    "oic",
+    "-oic",
+    "oic acid"
+   ],
+   "explanation": "정답: oic\n\n근거: 강의노트 p.39\n'(1) Remove terminal 'e' from parent and add suffix 'oic' / hexane → hexanoic acid'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 25,
+   "question": "[◆ p.39] hexanoic acid에 이중결합이 1개 있으면 (　　), 2개 있으면 (　　)이다. 순서대로 쓰시오.",
+   "answer": [
+    "hexenoic acid, hexadienoic acid",
+    "hexenoic acidhexadienoic acid",
+    "hexenoic,hexadienoic"
+   ],
+   "explanation": "정답: hexenoic acid, hexadienoic acid\n\n근거: 강의노트 p.39\n'(2) 1 double bond, hexanoic acid → hexenoic acid / (3) 2 double bonds → hexadienoic acid'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 26,
+   "question": "[★ p.39] C16 포화지방산의 관용명과 계통명은? (관용명, 계통명 순)",
+   "answer": [
+    "Palmitic acid, Hexadecanoic acid",
+    "Palmitic acidHexadecanoic acid",
+    "palmitic,hexadecanoic",
+    "palmitichexadecanoic",
+    "팔미트산,hexadecanoic",
+    "팔미트산hexadecanoic"
+   ],
+   "explanation": "정답: Palmitic acid, Hexadecanoic acid\n\n슬라이드: 융점 62.9°C, 일반 동식물 유지\n\n근거: 강의노트 p.39\n'C16, Hexadecanoic acid = Palmitic acid'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 27,
+   "question": "[★ p.39] C18 포화지방산(C18:0)의 관용명과 계통명은? (관용명, 계통명 순)",
+   "answer": [
+    "Stearic acid, Octadecanoic acid",
+    "Stearic acidOctadecanoic acid",
+    "stearic,octadecanoic",
+    "stearicoctadecanoic",
+    "스테아르산,octadecanoic",
+    "스테아르산octadecanoic"
+   ],
+   "explanation": "정답: Stearic acid, Octadecanoic acid\n\n슬라이드: 융점 69.6°C\n\n근거: 강의노트 p.39\n'C18, Octadecanoic acid = Stearic acid / C18:0 계통명: Octadecane → Octadecanoic acid'\n\n★ 교수님 별표 항목"
+  }
+ ]
+}

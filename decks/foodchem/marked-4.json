@@ -1,0 +1,343 @@
+{
+ "deckId": "foodchem-marked-4",
+ "subject": "식품화학",
+ "group": "★◆ 별표·밑줄 모아보기",
+ "title": "★◆ 4 · p.39–42 지방질",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[★ p.39] Palmitic acid의 탄소 수:이중결합 수 표기는?",
+   "answer": [
+    "C16:0",
+    "16:0",
+    "C16"
+   ],
+   "explanation": "정답: C16:0\n\n근거: 강의노트 p.39\n'C16, Hexadecanoic acid = Palmitic acid'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 2,
+   "question": "[★ p.39] Hexadecanoic acid의 관용명은?",
+   "answer": [
+    "Palmitic acid",
+    "palmitic",
+    "팔미트산",
+    "팔미틱산"
+   ],
+   "explanation": "정답: Palmitic acid\n\n근거: 강의노트 p.39\n'C16, Hexadecanoic acid = Palmitic acid'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 3,
+   "question": "[★ p.39] Octadecanoic acid의 관용명은?",
+   "answer": [
+    "Stearic acid",
+    "stearic",
+    "스테아르산",
+    "스테아린산"
+   ],
+   "explanation": "정답: Stearic acid\n\n근거: 강의노트 p.39\n'C18, Octadecanoic acid = Stearic acid'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 4,
+   "question": "[★ p.39] C18:1 지방산(9번 탄소에 이중결합)의 관용명과 계통명은? (관용명, 계통명 순)",
+   "answer": [
+    "Oleic acid, 9-octadecenoic acid",
+    "Oleic acid9-octadecenoic acid",
+    "oleic,9-octadecenoic",
+    "oleic9-octadecenoic",
+    "올레산,9-octadecenoic",
+    "올레산9-octadecenoic"
+   ],
+   "explanation": "정답: Oleic acid, 9-octadecenoic acid\n\n근거: 수업 슬라이드 '불포화지방산 (Unsaturated FA)' 표\n'C18:1 | Oleic | 9-octadecenoic | 융점 16.3°C | 일반 동,식물유지'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 5,
+   "question": "[★ p.39] 9-octadecenoic acid의 관용명은?",
+   "answer": [
+    "Oleic acid",
+    "oleic",
+    "올레산",
+    "올레인산"
+   ],
+   "explanation": "정답: Oleic acid\n\n근거: 수업 슬라이드 '불포화지방산 (Unsaturated FA)' 표\n'C18:1 | Oleic | 9-octadecenoic'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 6,
+   "question": "[★ p.39] C18:2 지방산의 관용명과 계통명은? (관용명, 계통명 순)",
+   "answer": [
+    "Linoleic acid, 9,12-octadecadienoic acid",
+    "Linoleic acid9,12-octadecadienoic acid",
+    "linoleic,9,12-octadecadienoic",
+    "linoleic9,12-octadecadienoic",
+    "리놀레산,9,12-octadecadienoic",
+    "리놀레산9,12-octadecadienoic"
+   ],
+   "explanation": "정답: Linoleic acid, 9,12-octadecadienoic acid\n\n근거: 강의노트 p.39\n'이중결합 9, 12번째 C에 있음 / 계통명: 9,12-octadecadienoic acid / 관용명: Linoleic acid'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 7,
+   "question": "[★ p.39] 9,12-octadecadienoic acid의 관용명은?",
+   "answer": [
+    "Linoleic acid",
+    "linoleic",
+    "리놀레산"
+   ],
+   "explanation": "정답: Linoleic acid\n\n근거: 강의노트 p.39\n'계통명: 9,12-octadecadienoic acid / 관용명: Linoleic acid'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 8,
+   "question": "[★ p.39] C18:3 지방산의 관용명과 계통명은? (관용명, 계통명 순)",
+   "answer": [
+    "Linolenic acid, 9,12,15-octadecatrienoic acid",
+    "Linolenic acid9,12,15-octadecatrienoic acid",
+    "linolenic,9,12,15-octadecatrienoic",
+    "linolenic9,12,15-octadecatrienoic",
+    "리놀렌산,9,12,15-octadecatrienoic",
+    "리놀렌산9,12,15-octadecatrienoic",
+    "리노렌산,9,12,15-octadecatrienoic",
+    "리노렌산9,12,15-octadecatrienoic"
+   ],
+   "explanation": "정답: Linolenic acid, 9,12,15-octadecatrienoic acid\n\n근거: 수업 슬라이드 '불포화지방산 (Unsaturated FA)' 표\n'C18:3 | Linolenic | 9,12,15-octadecatrienoic | 융점 -11.0°C'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 9,
+   "question": "[★ p.39] 9,12,15-octadecatrienoic acid의 탄소 수:이중결합 수 표기는?",
+   "answer": [
+    "C18:3",
+    "18:3"
+   ],
+   "explanation": "정답: C18:3\n\n근거: 수업 슬라이드 '불포화지방산 (Unsaturated FA)' 표\n'C18:3 | Linolenic | 9,12,15-octadecatrienoic'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 10,
+   "question": "[★ p.39] Linoleic acid의 표기는?",
+   "answer": "C18:2",
+   "choices": [
+    "C18:0",
+    "C18:1",
+    "C18:2",
+    "C18:3"
+   ],
+   "explanation": "정답: C18:2\n\n근거: 강의노트 p.39\n'리놀레산 (linoleic acid, C18:2, n-6)'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 11,
+   "question": "[★ p.39] Oleic acid의 표기는?",
+   "answer": "C18:1",
+   "choices": [
+    "C16:0",
+    "C18:0",
+    "C18:1",
+    "C18:3"
+   ],
+   "explanation": "정답: C18:1\n\n근거: 수업 슬라이드 '불포화지방산 (Unsaturated FA)' 표\n'C18:1 | Oleic | 9-octadecenoic'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 12,
+   "question": "[★ p.39] 계통명에서 이중결합 수를 나타내는 말: 1개 -en-, 2개 (　　), 3개 (　　). 순서대로 쓰시오.",
+   "answer": [
+    "dien, trien",
+    "dientrien",
+    "dienoic,trienoic",
+    "-dien-,-trien-"
+   ],
+   "explanation": "정답: dien, trien\n\n근거: 수업 슬라이드 '불포화지방산 (Unsaturated FA)' 표\n'9-octadecenoic (1개) / 9,12-octadecadienoic (2개) / 9,12,15-octadecatrienoic (3개)'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 13,
+   "question": "[◆ p.39] 지방산 표기법 '탄소 수:이중결합 수'로 EPA와 DHA를 쓰시오. (EPA, DHA 순)",
+   "answer": [
+    "20:5, 22:6",
+    "20:522:6",
+    "C20:5,C22:6"
+   ],
+   "explanation": "정답: 20:5, 22:6\n\n근거: 강의노트 p.39\n'EPA (Eicosapentaenoic acid) 20:5 (n-3) / DHA (Docosahexaenoic acid) 22:6 (n-3)'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 14,
+   "question": "[★ p.40] 레시틴(Lecithin)의 다른 이름은?",
+   "answer": [
+    "Phosphatidyl choline",
+    "포스파티딜콜린",
+    "PC"
+   ],
+   "explanation": "정답: Phosphatidyl choline\n\n퀴즈①에도 '레시틴 = (　)'로 나왔다.\n\n근거: 강의노트 p.40\n'레시틴 (Lecithin) / Phosphatidyl choline'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 15,
+   "question": "[★ p.40] Phosphatidyl choline의 일반 이름은?",
+   "answer": [
+    "레시틴",
+    "lecithin"
+   ],
+   "explanation": "정답: 레시틴\n\n근거: 강의노트 p.40\n'레시틴 (Lecithin) / Phosphatidyl choline'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 16,
+   "question": "[★ p.40] 레시틴이 유화제로 쓰이는 이유는?",
+   "answer": [
+    "친유성 + 친수성",
+    "양성물질",
+    "친유성과친수성",
+    "친수성과친유성"
+   ],
+   "explanation": "정답: 친유성 + 친수성\n\n뜻이 맞으면 '맞은 걸로 처리'.\n\n근거: 강의노트 p.40\n'양성물질: 친유성 + 친수성 / 유화제로 사용 (마가린, 샐러드드레싱, 마요네즈, 아이스크림)'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 17,
+   "question": "[★ p.40] 레시틴에 대한 설명으로 틀린 것은?",
+   "answer": "스핑고신을 함유한 스핑고인지방질이다",
+   "choices": [
+    "Phosphatidyl choline이라고도 한다",
+    "난황과 두류에 있다",
+    "친유성과 친수성을 모두 가진다",
+    "스핑고신을 함유한 스핑고인지방질이다"
+   ],
+   "explanation": "정답: 스핑고신을 함유한 스핑고인지방질이다\n\n레시틴은 글리세로인지방질이다. 스핑고신을 가진 것은 스핑고미엘린.\n\n근거: 강의노트 p.40\n'레시틴: Phosphatidyl choline / 동물의 뇌, 신경계, 간장, 심장, 난황 및 두류 / 양성물질: 친유성 + 친수성 / 유화제로 사용'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 18,
+   "question": "[◆ p.40] Phosphatidyl ethanolamine(PE)과 Phosphatidyl serine(PS)을 무엇이라 하는가?",
+   "answer": [
+    "세팔린",
+    "cephalin"
+   ],
+   "explanation": "정답: 세팔린\n\n근거: 강의노트 p.40\n'세팔린 (Cephalin): 동물의 조직 (뇌, 신경조직 중 지방질), 두류, 대두유 / Phosphatidyl ethanolamine (PE) / Phosphatidyl serine (PS)'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 19,
+   "question": "[◆ p.40] Phosphatidyl inositol을 무엇이라 하는가?",
+   "answer": [
+    "포스포이노시티드",
+    "phosphoinositide"
+   ],
+   "explanation": "정답: 포스포이노시티드\n\n근거: 강의노트 p.40\n'포스포이노시티드 (Phosphoinositide): 동물 조직, 곡류의 배아, 효모 / Phosphatidyl inositol'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 20,
+   "question": "[◆ p.40] 쌀이나 곡류에 미량 존재하며 용혈작용(hemolysis)을 가진 독성 인지방질은?",
+   "answer": [
+    "리소포스파티드",
+    "lysophosphatide"
+   ],
+   "explanation": "정답: 리소포스파티드\n\n근거: 강의노트 p.40\n'리소포스파티드 (Lysophosphatide): 쌀이나 기타곡류에 미량 존재 / 용혈작용 (hemolysis)을 가진 독성물질'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 21,
+   "question": "[◆ p.40] 글리세로인지방질 네 가지(레시틴 포함)를 쓰시오.",
+   "answer": [
+    "레시틴, 세팔린, 포스포이노시티드, 리소포스파티드",
+    "레시틴세팔린포스포이노시티드리소포스파티드",
+    "레시틴,세팔린,리소포스파티드,포스포이노시티드",
+    "레시틴세팔린리소포스파티드포스포이노시티드",
+    "레시틴,포스포이노시티드,세팔린,리소포스파티드",
+    "레시틴포스포이노시티드세팔린리소포스파티드",
+    "레시틴,포스포이노시티드,리소포스파티드,세팔린",
+    "레시틴포스포이노시티드리소포스파티드세팔린",
+    "레시틴,리소포스파티드,세팔린,포스포이노시티드",
+    "레시틴리소포스파티드세팔린포스포이노시티드",
+    "레시틴,리소포스파티드,포스포이노시티드,세팔린",
+    "레시틴리소포스파티드포스포이노시티드세팔린",
+    "세팔린,레시틴,포스포이노시티드,리소포스파티드",
+    "세팔린레시틴포스포이노시티드리소포스파티드",
+    "세팔린,레시틴,리소포스파티드,포스포이노시티드",
+    "세팔린레시틴리소포스파티드포스포이노시티드",
+    "세팔린,포스포이노시티드,레시틴,리소포스파티드",
+    "세팔린포스포이노시티드레시틴리소포스파티드",
+    "세팔린,포스포이노시티드,리소포스파티드,레시틴",
+    "세팔린포스포이노시티드리소포스파티드레시틴",
+    "세팔린,리소포스파티드,레시틴,포스포이노시티드",
+    "세팔린리소포스파티드레시틴포스포이노시티드",
+    "세팔린,리소포스파티드,포스포이노시티드,레시틴",
+    "세팔린리소포스파티드포스포이노시티드레시틴",
+    "포스포이노시티드,레시틴,세팔린,리소포스파티드",
+    "포스포이노시티드레시틴세팔린리소포스파티드",
+    "포스포이노시티드,레시틴,리소포스파티드,세팔린",
+    "포스포이노시티드레시틴리소포스파티드세팔린",
+    "포스포이노시티드,세팔린,레시틴,리소포스파티드",
+    "포스포이노시티드세팔린레시틴리소포스파티드",
+    "포스포이노시티드,세팔린,리소포스파티드,레시틴",
+    "포스포이노시티드세팔린리소포스파티드레시틴",
+    "포스포이노시티드,리소포스파티드,레시틴,세팔린",
+    "포스포이노시티드리소포스파티드레시틴세팔린",
+    "포스포이노시티드,리소포스파티드,세팔린,레시틴",
+    "포스포이노시티드리소포스파티드세팔린레시틴",
+    "리소포스파티드,레시틴,세팔린,포스포이노시티드",
+    "리소포스파티드레시틴세팔린포스포이노시티드",
+    "리소포스파티드,레시틴,포스포이노시티드,세팔린",
+    "리소포스파티드레시틴포스포이노시티드세팔린",
+    "리소포스파티드,세팔린,레시틴,포스포이노시티드",
+    "리소포스파티드세팔린레시틴포스포이노시티드",
+    "리소포스파티드,세팔린,포스포이노시티드,레시틴",
+    "리소포스파티드세팔린포스포이노시티드레시틴",
+    "리소포스파티드,포스포이노시티드,레시틴,세팔린",
+    "리소포스파티드포스포이노시티드레시틴세팔린",
+    "리소포스파티드,포스포이노시티드,세팔린,레시틴",
+    "리소포스파티드포스포이노시티드세팔린레시틴"
+   ],
+   "explanation": "정답: 레시틴, 세팔린, 포스포이노시티드, 리소포스파티드\n\n플라스마로겐을 넣어 써도 뜻이 맞으면 '맞은 걸로 처리'.\n\n근거: 강의노트 p.40\n'(1) 글리세로인지방질: 레시틴, 세팔린, 포스포이노시티드, 리소포스파티드 (+ 플라스마로겐 p.41)'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 22,
+   "question": "[◆ p.41] 스핑고미엘린 = (　　) + 지방산 + 인산 + 콜린",
+   "answer": [
+    "스핑고신",
+    "sphingosine"
+   ],
+   "explanation": "정답: 스핑고신\n\n근거: 강의노트 p.41\n'(2) 스핑고인지방질: 스핑고미엘린 (Sphingomyelin) / 스핑고신 (sphingosine) + 지방산 + 인산 + 콜린'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 23,
+   "question": "[◆ p.41] 스핑고신을 가진 인지방질 분류는?",
+   "answer": [
+    "스핑고인지방질",
+    "sphingophospholipid"
+   ],
+   "explanation": "정답: 스핑고인지방질\n\n근거: 강의노트 p.41\n'(2) 스핑고인지방질 (Sphingophospholipid) / 스핑고미엘린 / 뇌, 신경조직 중의 지방질에 존재'\n\n◆ 교수님 강조(빨간 밑줄) 항목"
+  },
+  {
+   "id": 24,
+   "question": "[★ p.42] [융점] 포화지방산은 탄소 수가 많을수록 융점이 (　　)진다.",
+   "answer": [
+    "높아",
+    "높아진다",
+    "높다",
+    "증가"
+   ],
+   "explanation": "정답: 높아\n\n노트 p.42 '(2) 융점' 그림 문제와 연결된다.\n\n근거: 수업 슬라이드 '포화지방산 (Saturated FA)' 표\n'C4 Butyric -7.9 / C8 Caprylic 16.3 / C12 Lauric 43.9 / C16 Palmitic 62.9 / C18 Stearic 69.6 / C30 Melissic 93.6 (°C)'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 25,
+   "question": "[★ p.42] [융점] 같은 C18이면 이중결합이 많을수록 융점이 (　　)진다.",
+   "answer": [
+    "낮아",
+    "낮아진다",
+    "낮다",
+    "감소"
+   ],
+   "explanation": "정답: 낮아\n\n근거: 수업 슬라이드 '포화지방산 (Saturated FA)' 표 / 수업 슬라이드 '불포화지방산 (Unsaturated FA)' 표\n'C18:0 Stearic 69.6 > C18:1 Oleic 16.3 > C18:2 Linoleic -5.0 > C18:3 Linolenic -11.0 (°C)'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 26,
+   "question": "[★ p.42] [융점] 융점이 가장 높은 것은?",
+   "answer": "Stearic acid (C18:0)",
+   "choices": [
+    "Stearic acid (C18:0)",
+    "Oleic acid (C18:1)",
+    "Linoleic acid (C18:2)",
+    "Linolenic acid (C18:3)"
+   ],
+   "explanation": "정답: Stearic acid (C18:0)\n\n근거: 수업 슬라이드 '포화지방산 (Saturated FA)' 표 / 수업 슬라이드 '불포화지방산 (Unsaturated FA)' 표\n'C18:0 Stearic 69.6 > C18:1 Oleic 16.3 > C18:2 Linoleic -5.0 > C18:3 Linolenic -11.0 (°C)'\n\n★ 교수님 별표 항목"
+  },
+  {
+   "id": 27,
+   "question": "[★ p.42] [융점] C18 지방산 네 가지(0~3)를 융점이 높은 것부터 관용명으로 쓰시오.",
+   "answer": [
+    "Stearic, Oleic, Linoleic, Linolenic",
+    "StearicOleicLinoleicLinolenic",
+    "stearicacid,oleicacid,linoleicacid,linolenicacid",
+    "스테아르산,올레산,리놀레산,리놀렌산"
+   ],
+   "explanation": "정답: Stearic, Oleic, Linoleic, Linolenic\n\n근거: 수업 슬라이드 '포화지방산 (Saturated FA)' 표 / 수업 슬라이드 '불포화지방산 (Unsaturated FA)' 표\n'C18:0 Stearic 69.6 > C18:1 Oleic 16.3 > C18:2 Linoleic -5.0 > C18:3 Linolenic -11.0 (°C)'\n\n★ 교수님 별표 항목"
+  }
+ ]
+}
