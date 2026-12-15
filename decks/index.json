@@ -128,6 +128,18 @@
     "haccp/ws42-food.json",
     "haccp/ws44-law.json",
     "haccp/ws43-law.json",
-    "haccp/ws42-law.json"
+    "haccp/ws42-law.json",
+    "foodmicro/basic-1.json",
+    "foodmicro/basic-2.json",
+    "foodmicro/basic-3.json",
+    "foodmicro/r1-1.json",
+    "foodmicro/r1-2.json",
+    "foodmicro/r1-3.json",
+    "foodmicro/r2-1.json",
+    "foodmicro/r2-2.json",
+    "foodmicro/r2-3.json",
+    "foodmicro/jokbo-1.json",
+    "foodmicro/jokbo-zym.json",
+    "foodmicro/mock-1.json"
   ]
 }

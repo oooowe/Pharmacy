@@ -1,0 +1,360 @@
+{
+ "deckId": "foodmicro-mock-1",
+ "subject": "식품미생물학실험",
+ "group": "E · 실전 모의",
+ "title": "실전 모의 · 전 범위 (30문항)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[2강 · 고압증기멸균] 121℃·15분 고압증기멸균 뒤 배지를 꺼내는 과정으로 옳은 것은?",
+   "choices": [
+    "압력이 떨어지면(약 80℃ 이하) 열고, 45–50℃로 식혀 분주한다",
+    "121℃일 때 바로 열고, 굳기 전에 곧바로 분주한다",
+    "압력이 떨어지면 열고, 4℃까지 충분히 식혀 분주한다",
+    "멸균 도중에 뚜껑을 열어 agar를 더 넣고 다시 닫는다"
+   ],
+   "answer": "압력이 떨어지면(약 80℃ 이하) 열고, 45–50℃로 식혀 분주한다",
+   "explanation": "핵심: 고압증기멸균은 121℃에서 15분 — 내생포자(endospore)까지 죽이는 조건이다."
+  },
+  {
+   "id": 2,
+   "question": "[2강 · 배지 종류 · 적용] 김치에서 유산균을 순수 분리하려고 한다. 가장 알맞은 배지는?",
+   "choices": [
+    "MRS agar",
+    "Nutrient agar",
+    "Petrifilm AC",
+    "1% agarose gel"
+   ],
+   "answer": "MRS agar",
+   "explanation": "핵심: Nutrient는 범용 배지, MRS는 유산균 배지(sodium acetate로 경쟁균 억제, pH 6.2–6.5)."
+  },
+  {
+   "id": 3,
+   "question": "[2강 · 배지 만들기] MRS 배지 500 mL를 만들 때 필요한 재료의 양으로 옳은 것은?",
+   "choices": [
+    "MRS 27.5 g + agar 7.5 g",
+    "MRS 4 g + agar 7.5 g",
+    "MRS 27.5 g + agar 75 g",
+    "MRS 55 g + agar 15 g"
+   ],
+   "answer": "MRS 27.5 g + agar 7.5 g",
+   "explanation": "핵심: agar는 상온에서 안 녹음 → 121℃ 15분 멸균 → 80℃ 이하에서 열고 → 45–50℃로 식혀 약 25 mL 분주 → 굳으면 뒤집어 보관."
+  },
+  {
+   "id": 4,
+   "question": "[3강 · 순수 분리] 식품 속 미생물을 하나씩 떼어 내어 특성을 정확히 알기 위한 과정과 방법이 바르게 짝지어진 것은?",
+   "choices": [
+    "순수 분리 — 획선도말",
+    "순수 분리 — 평판도말",
+    "균 수 측정 — 획선도말",
+    "균주 보존 — 연속 희석"
+   ],
+   "answer": "순수 분리 — 획선도말",
+   "explanation": "핵심: 순수 분리 = 섞인 균을 단일 콜로니로 떼어 냄 — 단일 콜로니는 미생물 하나에서 출발했다고 본다."
+  },
+  {
+   "id": 5,
+   "question": "[3강 · 획선도말 · 그림] 그림의 도말법에서 쓰는 도구와 목적은?\n[[img:foodmicro/images/streak.jpg|획선도말 그림]]",
+   "choices": [
+    "백금이 — 단일 콜로니 분리",
+    "유리도말봉 — 단일 콜로니 분리",
+    "백금이 — 총 개체수 측정",
+    "유리도말봉 — 총 개체수 측정"
+   ],
+   "answer": "백금이 — 단일 콜로니 분리",
+   "explanation": "핵심: 획선도말(streaking) = 백금이를 벌겋게 화염살균하며 45–150° 각도로 선을 이어 그어 균을 묽힘 → 순수 분리."
+  },
+  {
+   "id": 6,
+   "question": "[3강 · 평판도말 · 아닌 것] 평판도말에 대한 설명으로 옳지 않은 것은?",
+   "choices": [
+    "백금이로 45–150° 각을 이루며 선을 긋는다",
+    "시료 약 0.1 mL를 배지 위에 분주한다",
+    "유리도말봉을 화염멸균 후 식혀 쓴다",
+    "시료가 마르면 뒤집어 배양한다"
+   ],
+   "answer": "백금이로 45–150° 각을 이루며 선을 긋는다",
+   "explanation": "핵심: 평판도말(spreading) = 시료 약 0.1 mL를 유리도말봉으로 배지 전체에 고르게 펴 바름 → 총 개체수·성장 패턴 관찰."
+  },
+  {
+   "id": 7,
+   "question": "[3강 · 시료 용액] 액상 식품 시료로 시료 용액을 만드는 방법은?",
+   "choices": [
+    "멸균 0.85% 식염수 9 mL에 시료 1 mL",
+    "멸균 0.85% 식염수 1 mL에 시료 9 mL",
+    "70% 에탄올 9 mL에 시료 1 mL",
+    "증류수 500 mL에 시료 1 mL"
+   ],
+   "answer": "멸균 0.85% 식염수 9 mL에 시료 1 mL",
+   "explanation": "핵심: 시료 용액 = 멸균 0.85% 식염수 9 mL + 시료 1 g(액체는 1 mL), 배양은 뚜껑이 아래로 오게."
+  },
+  {
+   "id": 8,
+   "question": "[4강 · 계대배양 · 적용] 후속 실험을 위해 순수 분리한 균주를 계속 유지하려고 한다. 알맞은 방법은?",
+   "choices": [
+    "새 고체배지에 3분할 획선으로 옮겨 키운다",
+    "Petrifilm에 1 mL 분주한다",
+    "methylene blue로 염색한다",
+    "3% KOH와 섞는다"
+   ],
+   "answer": "새 고체배지에 3분할 획선으로 옮겨 키운다",
+   "explanation": "핵심: 계대배양 = 주기적으로 새 배지에 옮겨 균주를 건강히 보존하고 대를 잇는 것(순수분리 확인도 됨)."
+  },
+  {
+   "id": 9,
+   "question": "[4강 · 콜로니·세포 형태 · 그림] 그림의 세포 형태 중 '막대 모양'에 해당하지 않는 것은?\n[[img:foodmicro/images/cell-shapes.jpg|세균 세포 형태]]",
+   "choices": [
+    "Coccus",
+    "Bacillus",
+    "Coccobacillus",
+    "Fusiform bacillus"
+   ],
+   "answer": "Coccus",
+   "explanation": "핵심: 콜로니는 모양·크기·색상·질감으로, 세포는 형태·크기·배열로 미생물을 구별한다."
+  },
+  {
+   "id": 10,
+   "question": "[4강 · 콜로니·세포 형태] 콜로니 관찰로 미생물을 구별할 수 있는 이유는?",
+   "choices": [
+    "종마다 콜로니의 모양·크기·색상·질감이 다르기 때문",
+    "모든 콜로니는 같은 색이기 때문",
+    "콜로니 안에 여러 종이 섞여 있기 때문",
+    "콜로니 크기로 CFU를 알 수 있기 때문"
+   ],
+   "answer": "종마다 콜로니의 모양·크기·색상·질감이 다르기 때문",
+   "explanation": "핵심: 콜로니는 모양·크기·색상·질감으로, 세포는 형태·크기·배열로 미생물을 구별한다."
+  },
+  {
+   "id": 11,
+   "question": "[4강 · 단순염색] 단순염색에서 염색 없이 관찰하면 어려운 이유는?",
+   "choices": [
+    "세포가 움직이고 잘 보이지 않기 때문",
+    "세포가 바로 죽기 때문",
+    "현미경 배율이 부족하기 때문",
+    "세포벽이 녹기 때문"
+   ],
+   "answer": "세포가 움직이고 잘 보이지 않기 때문",
+   "explanation": "핵심: 단순염색 = 음전하(핵산·산성 다당류)에 양전하 염료(0.5% methylene blue)가 붙음 — 뒷면 화염 열고정, 1–2분 염색."
+  },
+  {
+   "id": 12,
+   "question": "[4강 · 단순염색] 단순염색 순서로 옳은 것은?",
+   "choices": [
+    "증류수에 콜로니 현탁 → 열고정 → methylene blue → 세척 → 관찰",
+    "열고정 → 증류수에 콜로니 현탁 → 세척 → methylene blue → 관찰",
+    "methylene blue → 열고정 → 증류수에 콜로니 현탁 → 관찰",
+    "증류수에 콜로니 현탁 → methylene blue → 탈색 → Safranin → 관찰"
+   ],
+   "answer": "증류수에 콜로니 현탁 → 열고정 → methylene blue → 세척 → 관찰",
+   "explanation": "핵심: 단순염색 = 음전하(핵산·산성 다당류)에 양전하 염료(0.5% methylene blue)가 붙음 — 뒷면 화염 열고정, 1–2분 염색."
+  },
+  {
+   "id": 13,
+   "question": "[4강 · 일반세균수 · 계산] 10⁻⁴ 희석 Petrifilm(1 mL ≒ 1 g)에서 콜로니 52개가 나왔다. CFU/g는?",
+   "choices": [
+    "5.2 × 10⁵",
+    "5.2 × 10³",
+    "5.2 × 10⁴",
+    "5.2 × 10⁶"
+   ],
+   "answer": "5.2 × 10⁵",
+   "explanation": "52 × 10⁴ = 520,000 = 5.2 × 10⁵.\n\n핵심: 일반세균수 = 10배 연속 희석 → Petrifilm AC에 1 mL → 35℃ 24–48시간 → 25–250개 판 계수, CFU/g = 콜로니 수 ÷ 접종 g × 희석배수."
+  },
+  {
+   "id": 14,
+   "question": "[4강 · 일반세균수 · 옳은 것] 일반세균수 측정에 대한 설명으로 옳은 것은?",
+   "choices": [
+    "tetrazolium으로 발색된 콜로니를 계수기로 센다",
+    "Petrifilm은 121℃에서 배양한다",
+    "콜로니 300개 이상인 판만 계산한다",
+    "희석 없이 원액만 분주한다"
+   ],
+   "answer": "tetrazolium으로 발색된 콜로니를 계수기로 센다",
+   "explanation": "핵심: 일반세균수 = 10배 연속 희석 → Petrifilm AC에 1 mL → 35℃ 24–48시간 → 25–250개 판 계수, CFU/g = 콜로니 수 ÷ 접종 g × 희석배수."
+  },
+  {
+   "id": 15,
+   "question": "[5강 · Gram 염색 · 그림] 그림에서 보라색 구균과 붉은색 간균을 바르게 판정한 것은?\n[[img:foodmicro/images/gram-result.jpg|Gram 염색 결과(왼쪽 보라 구균, 오른쪽 붉은 간균)]]",
+   "choices": [
+    "보라색 구균 — 그람양성 / 붉은색 간균 — 그람음성",
+    "보라색 구균 — 그람음성 / 붉은색 간균 — 그람양성",
+    "둘 다 그람양성",
+    "둘 다 그람음성"
+   ],
+   "answer": "보라색 구균 — 그람양성 / 붉은색 간균 — 그람음성",
+   "explanation": "핵심: Gram 염색 = Crystal violet → Iodine → 알코올 탈색 → Safranin; 양성은 보라(두꺼운 펩티도글리칸), 음성은 붉은색."
+  },
+  {
+   "id": 16,
+   "question": "[5강 · Gram 염색] Gram 염색 시약을 쓰는 순서대로 나열한 것은?",
+   "choices": [
+    "Crystal violet → Iodine → 95% 에탄올 → Safranin O",
+    "Iodine → Crystal violet → Safranin O → 95% 에탄올",
+    "Crystal violet → 95% 에탄올 → Iodine → Safranin O",
+    "Safranin O → Iodine → 95% 에탄올 → Crystal violet"
+   ],
+   "answer": "Crystal violet → Iodine → 95% 에탄올 → Safranin O",
+   "explanation": "핵심: Gram 염색 = Crystal violet → Iodine → 알코올 탈색 → Safranin; 양성은 보라(두꺼운 펩티도글리칸), 음성은 붉은색."
+  },
+  {
+   "id": 17,
+   "question": "[5강 · KOH test · 적용] 어떤 균이 Gram 염색에서 붉게 보였다. 같은 균의 KOH test 결과로 예상되는 것은?",
+   "choices": [
+    "점성이 생겨 끈적하게 늘어난다",
+    "점성이 없다",
+    "즉시 기포가 생긴다",
+    "10초 안에 보라색이 된다"
+   ],
+   "answer": "점성이 생겨 끈적하게 늘어난다",
+   "explanation": "핵심: 3% KOH에 섞어 끈적(점성)하면 그람음성 — 얇은 세포벽이 녹아 DNA가 흘러나온다."
+  },
+  {
+   "id": 18,
+   "question": "[5강 · Catalase test · 적용] Staphylococcus와 Streptococcus를 구별하는 데 알맞은 시험은?",
+   "choices": [
+    "Catalase test",
+    "KOH test",
+    "단순염색",
+    "전기영동"
+   ],
+   "answer": "Catalase test",
+   "explanation": "핵심: Catalase = 3% H₂O₂를 물과 산소로 분해 → 즉시 기포면 양성(Staphylococcus +, Streptococcus −)."
+  },
+  {
+   "id": 19,
+   "question": "[5강 · Oxidase test · 아닌 것] Oxidase test에 대한 설명으로 옳지 않은 것은?",
+   "choices": [
+    "3% H₂O₂를 떨어뜨려 기포를 본다",
+    "cytochrome c oxidase를 확인한다",
+    "TMPD 시약을 쓴다",
+    "10초 이내 보라색이면 양성"
+   ],
+   "answer": "3% H₂O₂를 떨어뜨려 기포를 본다",
+   "explanation": "핵심: Oxidase = TMPD 시약이 10초 안에 보라색이면 양성 — cytochrome c oxidase(전자전달계 마지막 단계)."
+  },
+  {
+   "id": 20,
+   "question": "[6강 · PCR 단계] 실험의 PCR 프로그램에서 30회 반복하는 구간으로 옳은 것은?",
+   "choices": [
+    "95℃ 30초 → 54℃ 45초 → 72℃ 60초",
+    "95℃ 600초 → 72℃ 600초 → 10℃",
+    "54℃ 30초 → 95℃ 45초 → 72℃ 60초",
+    "72℃ 30초 → 54℃ 45초 → 95℃ 60초"
+   ],
+   "answer": "95℃ 30초 → 54℃ 45초 → 72℃ 60초",
+   "explanation": "핵심: PCR = 변성(92–95℃) → 결합(55–65℃, primer 결합) → 신장(72℃, DNA 중합효소)."
+  },
+  {
+   "id": 21,
+   "question": "[6강 · PCR 재료·증폭] Colony PCR에서 negative control로 쓰는 것은?",
+   "choices": [
+    "콜로니 없이 멸균 정제수를 넣은 premix 튜브",
+    "콜로니를 두 배로 넣어 진하게 만든 튜브",
+    "DNA size marker를 넣은 500 µL 튜브",
+    "Safranin O를 1 µL 넣은 premix 튜브"
+   ],
+   "answer": "콜로니 없이 멸균 정제수를 넣은 premix 튜브",
+   "explanation": "핵심: PCR n회 → 이론상 2ⁿ배; 재료 = 주형(콜로니)·primer(27F/1492R)·내열성 DNA 중합효소·완충액·dNTP 4종."
+  },
+  {
+   "id": 22,
+   "question": "[6강 · 전기영동 · 적용] PCR product를 전기영동했더니 A 밴드는 멀리, B 밴드는 가까이 이동했다. 옳은 해석은?",
+   "choices": [
+    "A가 B보다 크기가 작은 DNA다",
+    "A가 B보다 크기가 큰 DNA다",
+    "A와 B는 크기가 같다",
+    "A는 RNA, B는 DNA다"
+   ],
+   "answer": "A가 B보다 크기가 작은 DNA다",
+   "explanation": "핵심: 전기영동 = DNA를 크기로 분리, 작은 DNA가 빨리 감; 속도 요인 = DNA 크기·agarose 농도·DNA 형태·전압·buffer 조성."
+  },
+  {
+   "id": 23,
+   "question": "[6강 · 전기영동] 전기영동 결과(PCR product 크기)를 관찰하는 장비는?",
+   "choices": [
+    "UV-transilluminator",
+    "광학현미경(100X 렌즈)",
+    "고압증기멸균기(autoclave)",
+    "볼텍스 믹서(vortex mixer)"
+   ],
+   "answer": "UV-transilluminator",
+   "explanation": "핵심: 전기영동 = DNA를 크기로 분리, 작은 DNA가 빨리 감; 속도 요인 = DNA 크기·agarose 농도·DNA 형태·전압·buffer 조성."
+  },
+  {
+   "id": 24,
+   "question": "[6강 · BLAST] BLAST 결과 해석으로 옳은 것은?",
+   "choices": [
+    "입력한 서열은 유사도가 가장 높은 균주일 가능성이 크다",
+    "목록의 가장 마지막에 나온 균주가 정답이다",
+    "유사도와 상관없이 목록의 균은 모두 같은 종이다",
+    "결과에는 단백질 3차 구조만 나열된다"
+   ],
+   "answer": "입력한 서열은 유사도가 가장 높은 균주일 가능성이 크다",
+   "explanation": "핵심: BLAST = NCBI → Nucleotide BLAST → Enter Query Sequence에 16S rRNA gene 서열(약 1,500 bp) → 16S ribosomal RNA DB."
+  },
+  {
+   "id": 25,
+   "question": "[2강 · 고압증기멸균 · 단답] 고압증기멸균의 조건은 몇 ℃에서 몇 분인가? (예: 100℃ 10분)",
+   "answer": [
+    "121℃ 15분",
+    "121℃15분",
+    "121도 15분",
+    "121도15분",
+    "121℃, 15분",
+    "121,15"
+   ],
+   "explanation": "정답: 121℃ 15분\n\n핵심: 고압증기멸균은 121℃에서 15분 — 내생포자(endospore)까지 죽이는 조건이다."
+  },
+  {
+   "id": 26,
+   "question": "[4강 · 계대배양 · 단답] 획선도말로 새 배지에 옮겨 균주를 유지하는 방법은?",
+   "answer": [
+    "계대배양",
+    "계대 배양",
+    "subculture"
+   ],
+   "explanation": "정답: 계대배양\n\n핵심: 계대배양 = 주기적으로 새 배지에 옮겨 균주를 건강히 보존하고 대를 잇는 것(순수분리 확인도 됨)."
+  },
+  {
+   "id": 27,
+   "question": "[4강 · 일반세균수 · 단답] Petrifilm AC의 콜로니를 붉게 발색시키는 지시제는? (영어)",
+   "answer": [
+    "tetrazolium",
+    "테트라졸륨"
+   ],
+   "explanation": "정답: tetrazolium\n\n핵심: 일반세균수 = 10배 연속 희석 → Petrifilm AC에 1 mL → 35℃ 24–48시간 → 25–250개 판 계수, CFU/g = 콜로니 수 ÷ 접종 g × 희석배수."
+  },
+  {
+   "id": 28,
+   "question": "[5강 · Catalase test · 단답] Catalase test에서 생기는 기포는 어떤 기체인가?",
+   "answer": [
+    "산소",
+    "o2",
+    "O₂",
+    "산소(O2)",
+    "산소기체"
+   ],
+   "explanation": "정답: 산소\n\n핵심: Catalase = 3% H₂O₂를 물과 산소로 분해 → 즉시 기포면 양성(Staphylococcus +, Streptococcus −)."
+  },
+  {
+   "id": 29,
+   "question": "[6강 · PCR 재료·증폭 · 단답] PCR을 10회 반복하면 이론상 몇 배인가? (숫자만)",
+   "answer": [
+    "1024",
+    "1,024",
+    "1024배",
+    "2^10"
+   ],
+   "explanation": "정답: 1024\n\n핵심: PCR n회 → 이론상 2ⁿ배; 재료 = 주형(콜로니)·primer(27F/1492R)·내열성 DNA 중합효소·완충액·dNTP 4종."
+  },
+  {
+   "id": 30,
+   "question": "[6강 · BLAST · 단답] BLAST에서 분석할 서열을 붙여 넣는 섹션 이름은? (영어)",
+   "answer": [
+    "enter query sequence",
+    "enterquerysequence"
+   ],
+   "explanation": "정답: enter query sequence\n\n핵심: BLAST = NCBI → Nucleotide BLAST → Enter Query Sequence에 16S rRNA gene 서열(약 1,500 bp) → 16S ribosomal RNA DB."
+  }
+ ]
+}

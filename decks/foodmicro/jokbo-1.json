@@ -1,0 +1,311 @@
+{
+ "deckId": "foodmicro-jokbo-1",
+ "subject": "식품미생물학실험",
+ "group": "D · 족보 대비",
+ "title": "D-1 · 기말 족보 + 변형 (25문항)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[2강 · 고압증기멸균 · 족보 원문] 고압증기멸균 살균 시간과 온도는?",
+   "choices": [
+    "121℃, 15분",
+    "100℃, 15분",
+    "121℃, 60분",
+    "134℃, 5분",
+    "80℃, 30분"
+   ],
+   "answer": "121℃, 15분",
+   "explanation": "내생포자까지 비활성화하는 조건 = 121℃에서 15분.\n\n핵심: 고압증기멸균은 121℃에서 15분 — 내생포자(endospore)까지 죽이는 조건이다."
+  },
+  {
+   "id": 2,
+   "question": "[3강 · 획선도말 · 족보 원문] 그림에 나와 있는 도말법은?\n[[img:foodmicro/images/streak.jpg|획선도말 그림]]",
+   "choices": [
+    "획선도말(streaking)",
+    "평판도말(spreading)",
+    "주입평판법",
+    "단순염색"
+   ],
+   "answer": "획선도말(streaking)",
+   "explanation": "백금이로 선을 긋고, 방향을 바꿔(45–150°) 다시 긋는 그림 → 획선도말.\n\n핵심: 획선도말(streaking) = 백금이를 벌겋게 화염살균하며 45–150° 각도로 선을 이어 그어 균을 묽힘 → 순수 분리."
+  },
+  {
+   "id": 3,
+   "question": "[3강 · 평판도말 · 족보 변형] 그림에 나와 있는 도말법은?\n[[img:foodmicro/images/spread.jpg|평판도말 그림]]",
+   "choices": [
+    "평판도말(spreading)",
+    "획선도말(streaking)",
+    "계대배양",
+    "연속 희석"
+   ],
+   "answer": "평판도말(spreading)",
+   "explanation": "시료를 떨어뜨리고 유리도말봉(ㄱ자 막대)으로 전체에 편 그림 → 평판도말.\n\n핵심: 평판도말(spreading) = 시료 약 0.1 mL를 유리도말봉으로 배지 전체에 고르게 펴 바름 → 총 개체수·성장 패턴 관찰."
+  },
+  {
+   "id": 4,
+   "question": "[3강 · 획선도말 · 족보 원문] 획선도말법에 사용되는 도구는?",
+   "choices": [
+    "백금이",
+    "유리도말봉",
+    "1회용 스프레더",
+    "마이크로 피펫",
+    "볼텍스 믹서"
+   ],
+   "answer": "백금이",
+   "explanation": "획선도말 = 백금이(접종구). 유리도말봉·스프레더는 평판도말.\n\n핵심: 획선도말(streaking) = 백금이를 벌겋게 화염살균하며 45–150° 각도로 선을 이어 그어 균을 묽힘 → 순수 분리."
+  },
+  {
+   "id": 5,
+   "question": "[3강 · 평판도말 · 족보 변형] 평판도말법에 사용되는 도구는?",
+   "choices": [
+    "유리도말봉",
+    "백금이",
+    "접종루프",
+    "이쑤시개",
+    "계수기"
+   ],
+   "answer": "유리도말봉",
+   "explanation": "핵심: 평판도말(spreading) = 시료 약 0.1 mL를 유리도말봉으로 배지 전체에 고르게 펴 바름 → 총 개체수·성장 패턴 관찰."
+  },
+  {
+   "id": 6,
+   "question": "[6강 · PCR 단계 · 족보 원문] PCR의 단계로 알맞은 것은?",
+   "choices": [
+    "변성(Denaturation) → 결합(Annealing) → 신장(Elongation)",
+    "결합(Annealing) → 변성(Denaturation) → 신장(Elongation)",
+    "변성(Denaturation) → 신장(Elongation) → 결합(Annealing)",
+    "신장(Elongation) → 변성(Denaturation) → 결합(Annealing)",
+    "결합(Annealing) → 신장(Elongation) → 변성(Denaturation)"
+   ],
+   "answer": "변성(Denaturation) → 결합(Annealing) → 신장(Elongation)",
+   "explanation": "핵심: PCR = 변성(92–95℃) → 결합(55–65℃, primer 결합) → 신장(72℃, DNA 중합효소)."
+  },
+  {
+   "id": 7,
+   "question": "[6강 · PCR 단계 · 족보 원문] PCR의 결합 반응에 대한 설명으로 옳은 것은?",
+   "choices": [
+    "약 55–65℃에서 primer가 단일가닥 DNA의 상보적 서열에 결합한다",
+    "약 92–95℃에서 두 가닥 DNA가 단일가닥으로 분리된다",
+    "약 72℃에서 DNA 중합효소가 상보적 염기를 합성한다",
+    "약 55–65℃에서 DNA 중합효소가 primer를 분해한다",
+    "약 92–95℃에서 primer가 상보적 서열에 결합한다"
+   ],
+   "answer": "약 55–65℃에서 primer가 단일가닥 DNA의 상보적 서열에 결합한다",
+   "explanation": "결합(Annealing) = 온도를 낮춰 primer가 붙는 단계. 실험 프로그램에서는 54℃ 45초.\n\n핵심: PCR = 변성(92–95℃) → 결합(55–65℃, primer 결합) → 신장(72℃, DNA 중합효소)."
+  },
+  {
+   "id": 8,
+   "question": "[6강 · PCR 단계 · 족보 변형] PCR의 변성 반응에 대한 설명으로 옳은 것은?",
+   "choices": [
+    "약 92–95℃의 열로 두 가닥 DNA를 단일가닥으로 떨어뜨린다",
+    "약 55–65℃에서 primer가 상보적 서열에 결합한다",
+    "약 72℃에서 DNA 중합효소가 새 가닥을 합성한다",
+    "약 4℃에서 DNA를 보관한다"
+   ],
+   "answer": "약 92–95℃의 열로 두 가닥 DNA를 단일가닥으로 떨어뜨린다",
+   "explanation": "핵심: PCR = 변성(92–95℃) → 결합(55–65℃, primer 결합) → 신장(72℃, DNA 중합효소)."
+  },
+  {
+   "id": 9,
+   "question": "[6강 · 전기영동 · 족보 원문] 전기영동에서 이동속도에 영향을 주지 않는 요인은?",
+   "choices": [
+    "DNA를 넣은 튜브의 종류",
+    "DNA 크기",
+    "agarose 농도",
+    "DNA 형태",
+    "전압"
+   ],
+   "answer": "DNA를 넣은 튜브의 종류",
+   "explanation": "노트의 요인: DNA 크기, agarose 농도, DNA 형태, 전압, buffer 조성. 이 다섯 개를 통째로 외우자.\n\n핵심: 전기영동 = DNA를 크기로 분리, 작은 DNA가 빨리 감; 속도 요인 = DNA 크기·agarose 농도·DNA 형태·전압·buffer 조성."
+  },
+  {
+   "id": 10,
+   "question": "[6강 · 전기영동 · 족보 원문] 전기영동 시 주의사항으로 옳은 것 두 가지는?\nㄱ. agarose 용액을 60℃ 정도로 식힌 후 DNA 염색시약을 넣는다\nㄴ. gel을 casting tray에 부을 때 기포가 생기지 않게 조심한다\nㄷ. gel은 buffer 밖으로 드러나게 TAE buffer를 조금만 붓는다\nㄹ. DNA size marker는 마지막 well에만 넣는다",
+   "choices": [
+    "ㄱ, ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄹ",
+    "ㄷ, ㄹ",
+    "ㄱ, ㄹ"
+   ],
+   "answer": "ㄱ, ㄴ",
+   "explanation": "ㄷ: gel이 잠길 정도로 buffer를 붓는다. ㄹ: size marker는 첫 번째 well.\n그 밖의 주의: loading 할 때 gel이 찢어지지 않게 조심, 100 V에서 약 15분.\n\n핵심: 전기영동 = DNA를 크기로 분리, 작은 DNA가 빨리 감; 속도 요인 = DNA 크기·agarose 농도·DNA 형태·전압·buffer 조성."
+  },
+  {
+   "id": 11,
+   "question": "[5강 · Catalase test · 족보 원문] Catalase test 실험에서 사용되는 용액은?",
+   "choices": [
+    "3% 과산화수소수(H₂O₂)",
+    "3% 수산화칼륨(KOH)",
+    "TMPD 시약",
+    "0.5% methylene blue",
+    "Safranin O"
+   ],
+   "answer": "3% 과산화수소수(H₂O₂)",
+   "explanation": "핵심: Catalase = 3% H₂O₂를 물과 산소로 분해 → 즉시 기포면 양성(Staphylococcus +, Streptococcus −)."
+  },
+  {
+   "id": 12,
+   "question": "[5강 · KOH test · 족보 원문] KOH test에서 사용되는 용액은?",
+   "choices": [
+    "3% 수산화칼륨(KOH) 용액",
+    "3% 과산화수소수(H₂O₂)",
+    "TMPD 시약",
+    "95% 에탄올",
+    "0.85% 식염수"
+   ],
+   "answer": "3% 수산화칼륨(KOH) 용액",
+   "explanation": "핵심: 3% KOH에 섞어 끈적(점성)하면 그람음성 — 얇은 세포벽이 녹아 DNA가 흘러나온다."
+  },
+  {
+   "id": 13,
+   "question": "[5강 · Oxidase test · 족보 변형] Oxidase test에서 사용되는 시약은?",
+   "choices": [
+    "TMPD 시약",
+    "3% 과산화수소수(H₂O₂)",
+    "3% 수산화칼륨(KOH)",
+    "Crystal violet",
+    "Iodine 용액"
+   ],
+   "answer": "TMPD 시약",
+   "explanation": "TMPD = tetramethyl-p-phenylenediamine.\n\n핵심: Oxidase = TMPD 시약이 10초 안에 보라색이면 양성 — cytochrome c oxidase(전자전달계 마지막 단계)."
+  },
+  {
+   "id": 14,
+   "question": "[6강 · BLAST · 족보 원문] BLAST의 Enter Query Sequence 섹션에 어떤 것을 입력해야 하는가?",
+   "choices": [
+    "분석할 16S rRNA gene 염기서열(약 1,500 bp)",
+    "찾고 싶은 균의 학명",
+    "논문 제목(PubMed)",
+    "16S ribosomal RNA 데이터베이스 이름",
+    "PCR primer 이름(27F, 1492R)"
+   ],
+   "answer": "분석할 16S rRNA gene 염기서열(약 1,500 bp)",
+   "explanation": "Query = 내가 알고 싶은 서열. DB 이름은 Choose Search Set에서 고른다.\n\n핵심: BLAST = NCBI → Nucleotide BLAST → Enter Query Sequence에 16S rRNA gene 서열(약 1,500 bp) → 16S ribosomal RNA DB."
+  },
+  {
+   "id": 15,
+   "question": "[6강 · BLAST · 족보 변형] BLAST의 Choose Search Set 섹션에서 선택하는 데이터베이스는?",
+   "choices": [
+    "16S ribosomal RNA sequences (Bacteria and Archaea)",
+    "Human genomic plus transcript sequences",
+    "PubMed literature database (articles)",
+    "Protein Data Bank proteins (PDB)"
+   ],
+   "answer": "16S ribosomal RNA sequences (Bacteria and Archaea)",
+   "explanation": "rRNA/ITS databases → 16S ribosomal RNA sequences (Bacteria and Archaea).\n\n핵심: BLAST = NCBI → Nucleotide BLAST → Enter Query Sequence에 16S rRNA gene 서열(약 1,500 bp) → 16S ribosomal RNA DB."
+  },
+  {
+   "id": 16,
+   "question": "[⚠ 노트 밖 · API ZYM · 족보 원문] API ZYM kit의 첫 번째 well은 무엇을 검출하는가?",
+   "choices": [
+    "대조(control) — 기질 없음",
+    "Alkaline phosphatase",
+    "Lipase (C14)",
+    "β-galactosidase"
+   ],
+   "answer": "대조(control) — 기질 없음",
+   "explanation": "⚠ 노트에 없는 내용이에요. API ZYM 키트 제조사(bioMérieux)의 공개 설명을 바탕으로 만들었어요. 수업에서 다르게 들었다면 수업 내용을 따르세요.\n20개 칸 중 1번 칸은 기질이 없는 대조(control)이고, 나머지 19칸이 효소 19가지를 본다(2번 칸이 alkaline phosphatase).\n\n핵심: API ZYM = 19가지 효소 활성을 한 번에 보는 키트; 1번 칸은 기질 없는 대조, 반응 뒤 ZYM A·ZYM B를 떨어뜨려 색으로 판정."
+  },
+  {
+   "id": 17,
+   "question": "[⚠ 노트 밖 · API ZYM · 족보 원문] ZYM A 시약의 용도로 올바른 것은?",
+   "choices": [
+    "배양 후 ZYM B와 함께 넣어 색을 내는 검출 시약",
+    "배양 전에 세균을 풀어 주는 현탁(희석)액",
+    "스트립을 쓰기 전 멸균하는 소독용 시약",
+    "그람음성균의 세포벽을 녹여 점성을 내는 시약"
+   ],
+   "answer": "배양 후 ZYM B와 함께 넣어 색을 내는 검출 시약",
+   "explanation": "⚠ 노트에 없는 내용이에요. API ZYM 키트 제조사(bioMérieux)의 공개 설명을 바탕으로 만들었어요. 수업에서 다르게 들었다면 수업 내용을 따르세요.\n배양(37℃ 약 4시간) 후 각 칸에 ZYM A 1방울 + ZYM B 1방울 → 약 5분 뒤 색의 세기로 판정. ZYM A(계면활성제 포함)는 ZYM B의 발색 염료(Fast Blue BB)가 잘 녹아 반응하게 돕는다.\n\n핵심: API ZYM = 19가지 효소 활성을 한 번에 보는 키트; 1번 칸은 기질 없는 대조, 반응 뒤 ZYM A·ZYM B를 떨어뜨려 색으로 판정."
+  },
+  {
+   "id": 18,
+   "question": "[4강 · 계대배양 · 족보 단답] 세포증식 방법의 하나로 주기적으로 새로운 배지에 이식하는 것은?",
+   "answer": [
+    "계대배양",
+    "계대 배양",
+    "subculture"
+   ],
+   "explanation": "정답: 계대배양\n4강 본문: 계대배양은 주기적으로 새 배지에 이식하여 균주를 건강히 보존하고 세포의 대를 이어감.\n\n핵심: 계대배양 = 주기적으로 새 배지에 옮겨 균주를 건강히 보존하고 대를 잇는 것(순수분리 확인도 됨)."
+  },
+  {
+   "id": 19,
+   "question": "[6강 · PCR 재료·증폭 · 족보 단답] PCR을 5회 반복하면 이론상 몇 배의 유전자가 증폭되는가? (숫자만)",
+   "answer": [
+    "32",
+    "32배",
+    "2^5",
+    "2⁵"
+   ],
+   "explanation": "정답: 32\n2⁵ = 2×2×2×2×2 = 32.\n\n핵심: PCR n회 → 이론상 2ⁿ배; 재료 = 주형(콜로니)·primer(27F/1492R)·내열성 DNA 중합효소·완충액·dNTP 4종."
+  },
+  {
+   "id": 20,
+   "question": "[6강 · PCR 재료·증폭 · 변형 단답] PCR을 4회 반복하면 이론상 몇 배의 유전자가 증폭되는가? (숫자만)",
+   "answer": [
+    "16",
+    "16배",
+    "2^4",
+    "2⁴"
+   ],
+   "explanation": "정답: 16\n2⁴ = 16.\n\n핵심: PCR n회 → 이론상 2ⁿ배; 재료 = 주형(콜로니)·primer(27F/1492R)·내열성 DNA 중합효소·완충액·dNTP 4종."
+  },
+  {
+   "id": 21,
+   "question": "[5강 · Catalase test · 족보 단답] Catalase test에서 기포가 발생하면 양성인가, 음성인가?",
+   "answer": [
+    "양성",
+    "catalase 양성",
+    "positive",
+    "+"
+   ],
+   "explanation": "정답: 양성\n[[img:foodmicro/images/catalase.jpg|Catalase test 양성(왼쪽)·음성(오른쪽)]]\n\n핵심: Catalase = 3% H₂O₂를 물과 산소로 분해 → 즉시 기포면 양성(Staphylococcus +, Streptococcus −)."
+  },
+  {
+   "id": 22,
+   "question": "[5강 · KOH test · 족보 단답] KOH test에서 점성을 띠면 그람양성균인가, 그람음성균인가?",
+   "answer": [
+    "그람음성균",
+    "그람음성",
+    "음성",
+    "gram negative",
+    "gram-negative"
+   ],
+   "explanation": "정답: 그람음성균\n[[img:foodmicro/images/koh.jpg|KOH test — 접종루프를 들면 실처럼 늘어남]]\n\n핵심: 3% KOH에 섞어 끈적(점성)하면 그람음성 — 얇은 세포벽이 녹아 DNA가 흘러나온다."
+  },
+  {
+   "id": 23,
+   "question": "[5강 · KOH test · 변형 단답] KOH test에서 점성이 없으면 그람양성균인가, 그람음성균인가?",
+   "answer": [
+    "그람양성균",
+    "그람양성",
+    "양성",
+    "gram positive",
+    "gram-positive"
+   ],
+   "explanation": "정답: 그람양성균\n\n핵심: 3% KOH에 섞어 끈적(점성)하면 그람음성 — 얇은 세포벽이 녹아 DNA가 흘러나온다."
+  },
+  {
+   "id": 24,
+   "question": "[5강 · Oxidase test · 변형 단답] Oxidase test에서 10초 이내 보라색으로 변하면 양성인가, 음성인가?",
+   "answer": [
+    "양성",
+    "oxidase 양성",
+    "positive",
+    "+"
+   ],
+   "explanation": "정답: 양성\n[[img:foodmicro/images/oxidase.jpg|Oxidase test 양성(왼쪽)·음성(오른쪽)]]\n\n핵심: Oxidase = TMPD 시약이 10초 안에 보라색이면 양성 — cytochrome c oxidase(전자전달계 마지막 단계)."
+  },
+  {
+   "id": 25,
+   "question": "[⚠ 노트 밖 · API ZYM · 족보 단답] API ZYM kit는 몇 가지 효소의 활성을 빠르게 검사할 수 있는가? (숫자만)",
+   "answer": [
+    "19",
+    "19가지",
+    "19개"
+   ],
+   "explanation": "정답: 19\n⚠ 노트에 없는 내용이에요. API ZYM 키트 제조사(bioMérieux)의 공개 설명을 바탕으로 만들었어요. 수업에서 다르게 들었다면 수업 내용을 따르세요.\n칸은 20개지만 1번은 대조라서 효소는 19가지.\n\n핵심: API ZYM = 19가지 효소 활성을 한 번에 보는 키트; 1번 칸은 기질 없는 대조, 반응 뒤 ZYM A·ZYM B를 떨어뜨려 색으로 판정."
+  }
+ ]
+}

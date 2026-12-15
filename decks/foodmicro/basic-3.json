@@ -1,0 +1,224 @@
+{
+ "deckId": "foodmicro-basic-3",
+ "subject": "식품미생물학실험",
+ "group": "A · 기본 개념",
+ "title": "A-3 · 5·6강 염색·시험·PCR (18문항)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[5강 · Gram 염색] Gram 염색은 세균의 무엇의 차이로 양성과 음성을 나누는가?",
+   "choices": [
+    "세포벽 구조",
+    "콜로니 색",
+    "효소 생산 여부",
+    "DNA 크기"
+   ],
+   "answer": "세포벽 구조",
+   "explanation": "개념 카드 · Gram 염색\n- 1884년 Christian Gram이 개발\n- 그람양성: 두꺼운 펩티도글리칸 → 염색이 유지 → 보라색\n- 그람음성: 얇은 펩티도글리칸 + 외막 → 알코올에 탈색 → Safranin으로 붉은색\n[[img:foodmicro/images/gram-result.jpg|Gram 염색 결과(왼쪽 보라 구균, 오른쪽 붉은 간균)]]\n\n핵심: Gram 염색 = Crystal violet → Iodine → 알코올 탈색 → Safranin; 양성은 보라(두꺼운 펩티도글리칸), 음성은 붉은색."
+  },
+  {
+   "id": 2,
+   "question": "[5강 · Gram 염색] Gram 염색의 순서로 옳은 것은?",
+   "choices": [
+    "Crystal violet → Iodine → 알코올 탈색 → Safranin",
+    "Safranin → Iodine → 알코올 탈색 → Crystal violet",
+    "Crystal violet → 알코올 탈색 → Iodine → Safranin",
+    "Iodine → Crystal violet → Safranin → 알코올 탈색"
+   ],
+   "answer": "Crystal violet → Iodine → 알코올 탈색 → Safranin",
+   "explanation": "시간: CV 1분 → (물 세척) → Iodine 매염 1분 → (세척) → 탈색제(에탄올/아세톤) 약 30초 → (세척) → Safranin 대조염색 1분 → (세척) → 커버글라스 덮고 관찰.\n도말: 증류수 1–2방울에 콜로니 현탁 → 알코올 램프에 빠르게 2–3회 통과시켜 고정.\n\n핵심: Gram 염색 = Crystal violet → Iodine → 알코올 탈색 → Safranin; 양성은 보라(두꺼운 펩티도글리칸), 음성은 붉은색."
+  },
+  {
+   "id": 3,
+   "question": "[5강 · Gram 염색] Gram 염색 후 그람양성균과 그람음성균의 색은?",
+   "choices": [
+    "양성 보라색, 음성 붉은색",
+    "양성 붉은색, 음성 보라색",
+    "양성 파란색, 음성 노란색",
+    "둘 다 보라색"
+   ],
+   "answer": "양성 보라색, 음성 붉은색",
+   "explanation": "[[img:foodmicro/images/gram-result.jpg|Gram 염색 결과(왼쪽 보라 구균, 오른쪽 붉은 간균)]]\n양성 = Crystal violet이 남아 보라, 음성 = 탈색 후 Safranin의 붉은색.\n\n핵심: Gram 염색 = Crystal violet → Iodine → 알코올 탈색 → Safranin; 양성은 보라(두꺼운 펩티도글리칸), 음성은 붉은색."
+  },
+  {
+   "id": 4,
+   "question": "[5강 · Gram 염색] 그람양성균이 그람음성처럼 붉게 보일 수 있는 경우가 아닌 것은?",
+   "choices": [
+    "Safranin으로 1분간 대조염색했을 때",
+    "고정할 때 지나치게 강하게 가열했을 때",
+    "탈색제로 너무 오래 탈색했을 때",
+    "사멸기 상태의 그람양성균일 때"
+   ],
+   "answer": "Safranin으로 1분간 대조염색했을 때",
+   "explanation": "과한 열고정·과한 탈색·너무 강한 세척 → CV-I 복합체가 빠져 음성처럼 보임. 사멸기 그람양성균도 음성처럼 염색될 수 있다. Safranin 1분은 정상 과정.\n\n핵심: Gram 염색 = Crystal violet → Iodine → 알코올 탈색 → Safranin; 양성은 보라(두꺼운 펩티도글리칸), 음성은 붉은색."
+  },
+  {
+   "id": 5,
+   "question": "[5강 · KOH test] KOH test에 쓰는 용액은?",
+   "choices": [
+    "3% KOH 용액",
+    "3% H₂O₂ 용액",
+    "TMPD 시약",
+    "0.5% methylene blue"
+   ],
+   "answer": "3% KOH 용액",
+   "explanation": "개념 카드 · KOH test\n- 염색 없이 그람양성/음성을 구별하는 방법\n- 콜로니 + 3% KOH 한 방울 → 접종루프로 섞고 들어올림\n- 점성(끈적, 실처럼 늘어남) → 그람음성: 얇은 벽이 강염기에 녹아 DNA 유출\n- 점성 없음 → 그람양성: 두꺼운 펩티도글리칸은 KOH에 반응하지 않음\n[[img:foodmicro/images/koh.jpg|KOH test — 접종루프를 들면 실처럼 늘어남]]\n\n핵심: 3% KOH에 섞어 끈적(점성)하면 그람음성 — 얇은 세포벽이 녹아 DNA가 흘러나온다."
+  },
+  {
+   "id": 6,
+   "question": "[5강 · KOH test] KOH test에서 혼합물이 끈적하게 늘어나면?",
+   "choices": [
+    "그람음성균",
+    "그람양성균",
+    "catalase 양성",
+    "oxidase 양성"
+   ],
+   "answer": "그람음성균",
+   "explanation": "[[img:foodmicro/images/koh.jpg|KOH test — 접종루프를 들면 실처럼 늘어남]]\n끈적 = 세포벽이 녹아 DNA가 나옴 = 얇은 벽 = 그람음성.\n\n핵심: 3% KOH에 섞어 끈적(점성)하면 그람음성 — 얇은 세포벽이 녹아 DNA가 흘러나온다."
+  },
+  {
+   "id": 7,
+   "question": "[5강 · Catalase test] Catalase test에 쓰는 용액은?",
+   "choices": [
+    "3% 과산화수소수(H₂O₂)",
+    "3% 수산화칼륨(KOH)",
+    "TMPD 시약",
+    "Crystal violet"
+   ],
+   "answer": "3% 과산화수소수(H₂O₂)",
+   "explanation": "개념 카드 · Catalase test\n- catalase: H₂O₂ → 물 + 산소 (산화 스트레스로부터 세포 보호)\n- 콜로니 + 3% H₂O₂ 한 방울 → 섞음\n- 즉시 기포(산소) → 양성 / 기포 없거나 미미 → 음성\n- 호기성 미생물 대부분 + 일부 혐기성이 생산\n- 예: Staphylococcus 양성, Streptococcus 음성\n[[img:foodmicro/images/catalase.jpg|Catalase test 양성(왼쪽)·음성(오른쪽)]]\n\n핵심: Catalase = 3% H₂O₂를 물과 산소로 분해 → 즉시 기포면 양성(Staphylococcus +, Streptococcus −)."
+  },
+  {
+   "id": 8,
+   "question": "[5강 · Catalase test] Catalase test에서 즉시 기포가 생겼다. 판정과 기포의 정체는?",
+   "choices": [
+    "양성 · 산소(O₂)",
+    "음성 · 산소(O₂)",
+    "양성 · 이산화탄소(CO₂)",
+    "음성 · 수소(H₂)"
+   ],
+   "answer": "양성 · 산소(O₂)",
+   "explanation": "[[img:foodmicro/images/catalase.jpg|Catalase test 양성(왼쪽)·음성(오른쪽)]]\ncatalase가 H₂O₂를 물과 산소로 분해 → 산소 기포.\n\n핵심: Catalase = 3% H₂O₂를 물과 산소로 분해 → 즉시 기포면 양성(Staphylococcus +, Streptococcus −)."
+  },
+  {
+   "id": 9,
+   "question": "[5강 · Catalase test] Catalase test 결과가 바르게 짝지어진 것은?",
+   "choices": [
+    "Staphylococcus 양성, Streptococcus 음성",
+    "Staphylococcus 음성, Streptococcus 양성",
+    "둘 다 양성",
+    "둘 다 음성"
+   ],
+   "answer": "Staphylococcus 양성, Streptococcus 음성",
+   "explanation": "Staphylococcus(포도상구균) +, Streptococcus(연쇄상구균) −. 'Staph는 Stop 없이 거품'으로 외우자.\n\n핵심: Catalase = 3% H₂O₂를 물과 산소로 분해 → 즉시 기포면 양성(Staphylococcus +, Streptococcus −)."
+  },
+  {
+   "id": 10,
+   "question": "[5강 · Oxidase test] Oxidase test가 확인하는 효소는?",
+   "choices": [
+    "cytochrome c oxidase",
+    "catalase",
+    "DNA polymerase",
+    "β-galactosidase"
+   ],
+   "answer": "cytochrome c oxidase",
+   "explanation": "개념 카드 · Oxidase test\n- cytochrome c oxidase: 전자전달계 마지막 단계에서 전자를 산소에 넘겨 물을 만듦\n- 양성균 = 산소를 최종 전자수용체로 쓰는 호기성·통성혐기성\n- 시약: TMPD(tetramethyl-p-phenylenediamine), 환원성 색소\n- 10초 이내 자주색/남보라색 → 양성 / 변색 없거나 늦음 → 음성\n[[img:foodmicro/images/oxidase.jpg|Oxidase test 양성(왼쪽)·음성(오른쪽)]]\n\n핵심: Oxidase = TMPD 시약이 10초 안에 보라색이면 양성 — cytochrome c oxidase(전자전달계 마지막 단계)."
+  },
+  {
+   "id": 11,
+   "question": "[5강 · Oxidase test] Oxidase test의 시약과 양성 판정이 바르게 짝지어진 것은?",
+   "choices": [
+    "TMPD · 10초 이내 보라색",
+    "TMPD · 기포 발생",
+    "3% KOH · 10초 이내 보라색",
+    "3% H₂O₂ · 점성 발생"
+   ],
+   "answer": "TMPD · 10초 이내 보라색",
+   "explanation": "[[img:foodmicro/images/oxidase.jpg|Oxidase test 양성(왼쪽)·음성(오른쪽)]]\n시약이 산화되어 보라색으로 변한다. 늦게 변하면 음성.\n\n핵심: Oxidase = TMPD 시약이 10초 안에 보라색이면 양성 — cytochrome c oxidase(전자전달계 마지막 단계)."
+  },
+  {
+   "id": 12,
+   "question": "[6강 · PCR 단계] PCR의 세 단계를 순서대로 나열한 것은?",
+   "choices": [
+    "변성 → 결합 → 신장",
+    "결합 → 변성 → 신장",
+    "신장 → 결합 → 변성",
+    "변성 → 신장 → 결합"
+   ],
+   "answer": "변성 → 결합 → 신장",
+   "explanation": "개념 카드 · PCR 단계\n- 변성(Denaturation) 92–95℃: 열로 두 가닥 DNA를 단일가닥으로\n- 결합(Annealing) 약 55–65℃: primer가 상보적 서열에 결합\n- 신장(Elongation) 72℃: DNA 중합효소가 상보적 염기를 합성\n- 이것을 반복(보통 5–35 cycle)\n- 실험 프로그램: 95℃ 600 s → [95℃ 30 s / 54℃ 45 s / 72℃ 60 s] × 30 → 72℃ 600 s → 10℃ 유지\n\n핵심: PCR = 변성(92–95℃) → 결합(55–65℃, primer 결합) → 신장(72℃, DNA 중합효소)."
+  },
+  {
+   "id": 13,
+   "question": "[6강 · PCR 단계] PCR에서 primer가 단일가닥 DNA의 상보적 서열에 붙는 단계와 온도는?",
+   "choices": [
+    "결합(Annealing) · 약 55–65℃",
+    "변성(Denaturation) · 92–95℃",
+    "신장(Elongation) · 72℃",
+    "결합(Annealing) · 92–95℃"
+   ],
+   "answer": "결합(Annealing) · 약 55–65℃",
+   "explanation": "온도를 낮춰야 primer가 붙는다 → 결합 55–65℃(실험에서는 54℃).\n\n핵심: PCR = 변성(92–95℃) → 결합(55–65℃, primer 결합) → 신장(72℃, DNA 중합효소)."
+  },
+  {
+   "id": 14,
+   "question": "[6강 · PCR 재료·증폭] Colony PCR이 일반 PCR과 다른 점은?",
+   "choices": [
+    "DNA 추출 없이 콜로니를 바로 넣는다",
+    "DNA 중합효소를 넣지 않는다",
+    "primer 없이 증폭한다",
+    "전기영동이 필요 없다"
+   ],
+   "answer": "DNA 추출 없이 콜로니를 바로 넣는다",
+   "explanation": "개념 카드 · PCR 재료·증폭\n- Colony PCR: DNA 추출 없이 콜로니를 반응액에 직접 넣어 빠르게 증폭\n- 재료: 주형(콜로니), primer(27F·1492R), 내열성 DNA 중합효소, 완충용액, dNTP(dATP·dTTP·dGTP·dCTP)\n- 1회에 2배 → n회 반복하면 이론상 2ⁿ배\n- 16S rRNA gene을 증폭 → 계통학적으로 어떤 세균인지 확인(약 1억 배 이상 증폭)\n\n핵심: PCR n회 → 이론상 2ⁿ배; 재료 = 주형(콜로니)·primer(27F/1492R)·내열성 DNA 중합효소·완충액·dNTP 4종."
+  },
+  {
+   "id": 15,
+   "question": "[6강 · PCR 재료·증폭] PCR에 쓰는 DNA 중합효소가 열에 강해야(내열성) 하는 이유는?",
+   "choices": [
+    "가열과 냉각이 반복되기 때문",
+    "DNA를 녹이지 않기 위해",
+    "primer를 분해해야 하기 때문",
+    "121℃에서 멸균해야 하기 때문"
+   ],
+   "answer": "가열과 냉각이 반복되기 때문",
+   "explanation": "변성 때 92–95℃까지 계속 올라가므로, 열에 변성되지 않는 효소가 필요하다.\n\n핵심: PCR n회 → 이론상 2ⁿ배; 재료 = 주형(콜로니)·primer(27F/1492R)·내열성 DNA 중합효소·완충액·dNTP 4종."
+  },
+  {
+   "id": 16,
+   "question": "[6강 · PCR 재료·증폭] PCR을 n회 반복하면 이론상 유전자는 몇 배가 되는가?",
+   "choices": [
+    "2ⁿ배",
+    "2n배",
+    "n²배",
+    "10ⁿ배"
+   ],
+   "answer": "2ⁿ배",
+   "explanation": "1회에 2배 → 2×2×…(n번) = 2ⁿ. 예: 5회 → 2⁵ = 32배.\n\n핵심: PCR n회 → 이론상 2ⁿ배; 재료 = 주형(콜로니)·primer(27F/1492R)·내열성 DNA 중합효소·완충액·dNTP 4종."
+  },
+  {
+   "id": 17,
+   "question": "[6강 · 전기영동] agarose gel 전기영동에서 DNA가 이동하는 속도로 옳은 것은?",
+   "choices": [
+    "크기가 작을수록 빨리 움직인다",
+    "크기가 클수록 빨리 움직인다",
+    "크기와 상관없이 같다",
+    "농도가 높을수록 빨리 움직인다"
+   ],
+   "answer": "크기가 작을수록 빨리 움직인다",
+   "explanation": "개념 카드 · 전기영동\n- DNA는 전하를 띠어 전기를 걸면 gel 안에서 이동\n- 큰 DNA는 gel 구멍(pore)을 지나기 어려워 느림 → 작은 DNA가 빠름\n- 이동 거리로 DNA 크기 계산(DNA size marker와 비교)\n- 속도 요인: DNA 크기, agarose 농도, DNA 형태, 전압, buffer 조성\n- 방법: 1% agarose(1 g + 1X TAE 100 mL) 가열 → 60℃로 식혀 염색시약 5 µL → 기포 없이 casting tray에 붓고 comb → 20분 굳힘 → buffer에 잠기게 → 첫 well에 size marker, 다음 well부터 PCR product → 100 V 15분 → UV-transilluminator로 관찰\n\n핵심: 전기영동 = DNA를 크기로 분리, 작은 DNA가 빨리 감; 속도 요인 = DNA 크기·agarose 농도·DNA 형태·전압·buffer 조성."
+  },
+  {
+   "id": 18,
+   "question": "[6강 · BLAST] NCBI BLAST에서 분석할 16S rRNA gene 서열을 입력하는 곳은?",
+   "choices": [
+    "Enter Query Sequence",
+    "Choose Search Set",
+    "Program Selection",
+    "Algorithm parameters"
+   ],
+   "answer": "Enter Query Sequence",
+   "explanation": "개념 카드 · BLAST\n- BLAST = Basic Local Alignment Search Tool, 내 서열(Query)을 데이터베이스와 비교해 비슷한 것을 찾음\n- NCBI(미국 국립생물공학정보센터): PubMed, GenBank 등, Entrez로 검색\n- 순서: BLAST 홈페이지 → 'Nucleotide BLAST' → 'Enter Query Sequence'에 16S rRNA gene 서열(약 1,500 bp) → 'Choose Search Set'에서 rRNA/ITS databases → '16S ribosomal RNA sequences (Bacteria and Archaea)' → BLAST 클릭\n- 결과에서 가장 유사도가 높은 균주일 가능성이 크다\n\n핵심: BLAST = NCBI → Nucleotide BLAST → Enter Query Sequence에 16S rRNA gene 서열(약 1,500 bp) → 16S ribosomal RNA DB."
+  }
+ ]
+}
