@@ -50,8 +50,37 @@ export function renderResult(container, data, callbacks) {
     container.appendChild(list);
   }
 
+  // 버튼 줄: 홈으로 / 다시 풀기 / 틀린 문제만 다시 풀기(틀린 문제가 있을 때만)
+  const actions = document.createElement("div");
+  actions.className = "result-actions";
+
   const homeBtn = document.createElement("button");
   homeBtn.textContent = "홈으로";
   homeBtn.addEventListener("click", callbacks.onHome);
-  container.appendChild(homeBtn);
+  actions.appendChild(homeBtn);
+
+  if (total > 0 && callbacks.onRetryAll) {
+    const retryBtn = document.createElement("button");
+    retryBtn.textContent = data.wrongOnly ? "이 문제들 다시 풀기" : "다시 풀기";
+    retryBtn.addEventListener("click", callbacks.onRetryAll);
+    actions.appendChild(retryBtn);
+  }
+
+  const wrongCount = total - correct;
+  if (wrongCount > 0 && callbacks.onRetryWrong) {
+    const wrongBtn = document.createElement("button");
+    wrongBtn.textContent = `틀린 문제만 다시 풀기 (${wrongCount})`;
+    wrongBtn.addEventListener("click", callbacks.onRetryWrong);
+    actions.appendChild(wrongBtn);
+  }
+
+  // 결과 목록이 길어도 휴대폰에서 바로 누를 수 있게, 버튼 줄은 점수 문장 바로 아래에 둔다.
+  summary.after(actions);
+
+  if (data.wrongOnly) {
+    const note = document.createElement("p");
+    note.className = "result-note";
+    note.textContent = "틀린 문제만 다시 푼 결과예요. 문제별 정답률에는 반영되고, 덱 점수(최근·최고)에는 넣지 않아요.";
+    actions.after(note);
+  }
 }

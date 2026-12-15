@@ -80,10 +80,13 @@ window.addEventListener("hashchange", () => {
   if (deckEntries.length > 0) showHome();
 });
 
-function showQuiz(entry) {
+// wrongOnly: "틀린 문제만 다시 풀기"로 들어온 경우.
+// 이때도 문제별 기록(정답률·로그)은 엔진이 그대로 남기지만, 덱 세션은 저장하지 않는다.
+// (틀린 5문제만 다시 풀어 5/5가 되면 덱 '최고 점수 100%'로 잘못 남기 때문)
+function showQuiz(entry, wrongOnly = false) {
   renderQuiz(app, entry, (results, deck, playedTotal) => {
     // 문제를 하나라도 풀었으면 세션(한 번 끝까지 푼 기록)을 저장한다.
-    if (results.length > 0) {
+    if (results.length > 0 && !wrongOnly) {
       saveSession({
         source: deck.deckId,
         finishedAt: new Date().toISOString(),
@@ -92,12 +95,23 @@ function showQuiz(entry) {
         results: results.map((r) => ({ qid: r.qid, correct: r.correct })),
       });
     }
-    showResult({ deck, results, playedTotal });
+    showResult({ deck, results, playedTotal, wrongOnly }, entry);
   });
 }
 
-function showResult(data) {
-  renderResult(app, data, { onHome: showHome });
+// entry: 방금 푼 덱(또는 틀린 문제만 모은 덱). 결과 화면의 다시 풀기 버튼이 쓴다.
+function showResult(data, entry) {
+  renderResult(app, data, {
+    onHome: showHome,
+    // 다시 풀기: 방금 푼 문제 목록 그대로(틀린 문제만 다시 푼 경우엔 그 문제들) 다시 섞어서 푼다.
+    onRetryAll: () => showQuiz(entry, data.wrongOnly),
+    // 틀린 문제만: 결과에서 틀린 전역 ID만 골라 같은 덱의 문제 배열을 만들어 엔진에 넘긴다.
+    onRetryWrong: () => {
+      const wrong = new Set(data.results.filter((r) => !r.correct).map((r) => r.qid));
+      const questions = entry.validQuestions.filter((q) => wrong.has(`${entry.deck.deckId}/${q.id}`));
+      showQuiz({ ...entry, validQuestions: questions }, true);
+    },
+  });
 }
 
 // 정상 문제들이 쓰는 그림 파일([[img:...]])이 실제로 있는지 확인하고,
