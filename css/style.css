@@ -349,3 +349,16 @@ h2 {
   color: #a35b00;
   font-size: 0.85rem;
 }
+
+/* 결과 화면 버튼 줄(홈으로 / 다시 풀기 / 틀린 문제만 다시 풀기) — 좁은 화면에서는 줄바꿈 */
+.result-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.result-note {
+  color: #666;
+  font-size: 0.9em;
+}
