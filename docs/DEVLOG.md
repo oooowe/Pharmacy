@@ -752,3 +752,9 @@ SMILES로 표현할 수 없는 전자 이동(굽은) 화살표, 반응 메커니
 - 사용자 요청: 채팅으로 정리해 준 "단답형으로 나올 만한 것" 표로 덱. `foodmicro/short-1`(2·3·4강 30문항), `short-2`(5·6강 + API ZYM 30문항), 묶음 "F · 단답 총정리"(전부 주관식).
 - 문제마다 답 형식 예시(예: 00-00℃)를 붙이고, 표기가 다른 정답(한글/영어, ~/–/-, ℃/도)을 여러 개 인정. 그래도 표기 차이로 틀리면 "맞은 걸로 처리" 버튼을 쓰면 됨.
 - 확인: `check_decks.py` 통과.
+
+## 식품미생물학실험 F-3 안 외워지는 단어만 (2026-12-16)
+
+- 사용자 요청: 안 외워지는 8개(sodium acetate, Petrifilm AC, tetrazolium, Staphylococcus/Streptococcus, TMPD, cytochrome c oxidase, Gram 염색 순서)만 모은 덱. `foodmicro/short-3`(26문항: 단답 9 + 객관식 17), 묶음 F.
+- 단어마다 3~4번: 단답(영어 쓰기) → 반대 방향 객관식 → 헷갈리는 짝 구별(tetrazolium↔TMPD, Staph↔Strep, catalase↔oxidase). 해설에 단어마다 같은 '외우는 법'(예: TMPD = Ten seconds → Make Purple → Done, Gram = 크·아·알·사).
+- 확인: `check_decks.py` 통과, 보기 길이 경고 0.
