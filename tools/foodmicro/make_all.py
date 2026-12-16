@@ -11,11 +11,13 @@ from b_round1 import B1, B2, B3
 from c_round2 import C1, C2, C3
 from d_jokbo import D1, D2, D3
 from e_mock import E1
+from f_short import F1, F2
 
 OUT = "decks/foodmicro"
 os.makedirs(OUT, exist_ok=True)
 
 GA, GB, GC, GD, GE = "A · 기본 개념", "B · 1회전 외우기", "C · 2회전 구별", "D · 족보 대비", "E · 실전 모의"
+GF = "F · 단답 총정리"
 SPEC = [
     ("basic-1.json", "foodmicro-basic-1", GA, "A-1 · 2·3강 멸균·배지·도말", A1),
     ("basic-2.json", "foodmicro-basic-2", GA, "A-2 · 4강 계대배양·관찰·세균수", A2),
@@ -30,6 +32,8 @@ SPEC = [
     ("jokbo-zym.json", "foodmicro-jokbo-zym", GD, "D-2 · API ZYM ⚠노트 밖", D2),
     ("jokbo-2.json", "foodmicro-jokbo-2", GD, "D-3 · 족보 스타일 2탄", D3),
     ("mock-1.json", "foodmicro-mock-1", GE, "실전 모의 · 전 범위", E1),
+    ("short-1.json", "foodmicro-short-1", GF, "단답 총정리 1 · 2·3·4강", F1),
+    ("short-2.json", "foodmicro-short-2", GF, "단답 총정리 2 · 5·6강·API ZYM", F2),
 ]
 
 paths = [common.deck(OUT, f, did, g, t, items) for f, did, g, t, items in SPEC]

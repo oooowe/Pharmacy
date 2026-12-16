@@ -1,0 +1,338 @@
+{
+ "deckId": "foodmicro-short-2",
+ "subject": "식품미생물학실험",
+ "group": "F · 단답 총정리",
+ "title": "단답 총정리 2 · 5·6강·API ZYM (30문항)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[5강 · Gram 염색 · 단답] Gram 염색 시약 순서는? (영어, → 로 이어서)",
+   "answer": [
+    "Crystal violet → Iodine → 알코올 → Safranin",
+    "crystalviolet→iodine→알코올→safranin",
+    "crystalviolet→iodine→ethanol→safranin",
+    "crystalviolet→iodine→에탄올→safranin",
+    "cv→iodine→알코올→safranin"
+   ],
+   "explanation": "정답: Crystal violet → Iodine → 알코올 → Safranin\n\n핵심: Gram 염색 = Crystal violet → Iodine → 알코올 탈색 → Safranin; 양성은 보라(두꺼운 펩티도글리칸), 음성은 붉은색."
+  },
+  {
+   "id": 2,
+   "question": "[5강 · Gram 염색 · 단답] Gram 염색에서 그람양성균의 색은?",
+   "answer": [
+    "보라색",
+    "보라",
+    "자주색",
+    "purple",
+    "violet"
+   ],
+   "explanation": "정답: 보라색\n\n핵심: Gram 염색 = Crystal violet → Iodine → 알코올 탈색 → Safranin; 양성은 보라(두꺼운 펩티도글리칸), 음성은 붉은색."
+  },
+  {
+   "id": 3,
+   "question": "[5강 · Gram 염색 · 단답] Gram 염색에서 그람음성균의 색은?",
+   "answer": [
+    "붉은색",
+    "빨간색",
+    "분홍색",
+    "적색",
+    "red",
+    "pink"
+   ],
+   "explanation": "정답: 붉은색\n\n핵심: Gram 염색 = Crystal violet → Iodine → 알코올 탈색 → Safranin; 양성은 보라(두꺼운 펩티도글리칸), 음성은 붉은색."
+  },
+  {
+   "id": 4,
+   "question": "[5강 · Gram 염색 · 단답] Gram 염색에서 Iodine의 역할은? (두 글자)",
+   "answer": [
+    "매염",
+    "매염제"
+   ],
+   "explanation": "정답: 매염\n\n핵심: Gram 염색 = Crystal violet → Iodine → 알코올 탈색 → Safranin; 양성은 보라(두꺼운 펩티도글리칸), 음성은 붉은색."
+  },
+  {
+   "id": 5,
+   "question": "[5강 · Gram 염색 · 단답] Gram 염색에서 Safranin의 역할은? (네 글자)",
+   "answer": [
+    "대조염색",
+    "대조 염색",
+    "counterstain",
+    "대조염색제"
+   ],
+   "explanation": "정답: 대조염색\n\n핵심: Gram 염색 = Crystal violet → Iodine → 알코올 탈색 → Safranin; 양성은 보라(두꺼운 펩티도글리칸), 음성은 붉은색."
+  },
+  {
+   "id": 6,
+   "question": "[5강 · Gram 염색 · 단답] Gram 염색에서 탈색에 쓰는 것은?",
+   "answer": [
+    "95% 에탄올",
+    "에탄올",
+    "ethanol",
+    "알코올",
+    "95% ethanol",
+    "아세톤"
+   ],
+   "explanation": "정답: 95% 에탄올\n\n핵심: Gram 염색 = Crystal violet → Iodine → 알코올 탈색 → Safranin; 양성은 보라(두꺼운 펩티도글리칸), 음성은 붉은색."
+  },
+  {
+   "id": 7,
+   "question": "[5강 · KOH test · 단답] KOH test에서 점성을 띠면?",
+   "answer": [
+    "그람음성균",
+    "그람음성",
+    "gram negative",
+    "gram-negative"
+   ],
+   "explanation": "정답: 그람음성균\n\n핵심: 3% KOH에 섞어 끈적(점성)하면 그람음성 — 얇은 세포벽이 녹아 DNA가 흘러나온다."
+  },
+  {
+   "id": 8,
+   "question": "[5강 · KOH test · 단답] KOH test에서 점성이 없으면?",
+   "answer": [
+    "그람양성균",
+    "그람양성",
+    "gram positive",
+    "gram-positive"
+   ],
+   "explanation": "정답: 그람양성균\n\n핵심: 3% KOH에 섞어 끈적(점성)하면 그람음성 — 얇은 세포벽이 녹아 DNA가 흘러나온다."
+  },
+  {
+   "id": 9,
+   "question": "[5강 · KOH test · 단답] KOH test에 쓰는 KOH 농도는? (%)",
+   "answer": [
+    "3",
+    "3%"
+   ],
+   "explanation": "정답: 3\n\n핵심: 3% KOH에 섞어 끈적(점성)하면 그람음성 — 얇은 세포벽이 녹아 DNA가 흘러나온다."
+  },
+  {
+   "id": 10,
+   "question": "[5강 · Catalase test · 단답] Catalase test에서 기포가 발생하면?",
+   "answer": [
+    "양성",
+    "catalase 양성",
+    "positive",
+    "+"
+   ],
+   "explanation": "정답: 양성\n\n핵심: Catalase = 3% H₂O₂를 물과 산소로 분해 → 즉시 기포면 양성(Staphylococcus +, Streptococcus −)."
+  },
+  {
+   "id": 11,
+   "question": "[5강 · Catalase test · 단답] Catalase test 시약은? (농도 포함)",
+   "answer": [
+    "3% H2O2",
+    "3%H2O2",
+    "3% H₂O₂",
+    "3% 과산화수소",
+    "3% 과산화수소수"
+   ],
+   "explanation": "정답: 3% H2O2\n\n핵심: Catalase = 3% H₂O₂를 물과 산소로 분해 → 즉시 기포면 양성(Staphylococcus +, Streptococcus −)."
+  },
+  {
+   "id": 12,
+   "question": "[5강 · Catalase test · 단답] Catalase test에서 생기는 기포의 정체는?",
+   "answer": [
+    "산소",
+    "O2",
+    "O₂",
+    "산소기체"
+   ],
+   "explanation": "정답: 산소\n\n핵심: Catalase = 3% H₂O₂를 물과 산소로 분해 → 즉시 기포면 양성(Staphylococcus +, Streptococcus −)."
+  },
+  {
+   "id": 13,
+   "question": "[5강 · Catalase test · 단답] Catalase 양성인 균 속(genus)은? (영어)",
+   "answer": [
+    "Staphylococcus",
+    "스타필로코커스",
+    "포도상구균"
+   ],
+   "explanation": "정답: Staphylococcus\n\n핵심: Catalase = 3% H₂O₂를 물과 산소로 분해 → 즉시 기포면 양성(Staphylococcus +, Streptococcus −)."
+  },
+  {
+   "id": 14,
+   "question": "[5강 · Catalase test · 단답] Catalase 음성인 균 속(genus)은? (영어)",
+   "answer": [
+    "Streptococcus",
+    "스트렙토코커스",
+    "연쇄상구균"
+   ],
+   "explanation": "정답: Streptococcus\n\n핵심: Catalase = 3% H₂O₂를 물과 산소로 분해 → 즉시 기포면 양성(Staphylococcus +, Streptococcus −)."
+  },
+  {
+   "id": 15,
+   "question": "[5강 · Oxidase test · 단답] Oxidase test 시약은? (영어 약자)",
+   "answer": [
+    "TMPD",
+    "TMPD 시약"
+   ],
+   "explanation": "정답: TMPD\n\n핵심: Oxidase = TMPD 시약이 10초 안에 보라색이면 양성 — cytochrome c oxidase(전자전달계 마지막 단계)."
+  },
+  {
+   "id": 16,
+   "question": "[5강 · Oxidase test · 단답] Oxidase test의 양성 판정은? (예: 00초 이내 00색)",
+   "answer": [
+    "10초 이내 보라색",
+    "10초이내보라색",
+    "10초 이내 자주색",
+    "10초 보라색",
+    "10초 이내 남보라색"
+   ],
+   "explanation": "정답: 10초 이내 보라색\n\n핵심: Oxidase = TMPD 시약이 10초 안에 보라색이면 양성 — cytochrome c oxidase(전자전달계 마지막 단계)."
+  },
+  {
+   "id": 17,
+   "question": "[5강 · Oxidase test · 단답] Oxidase test가 확인하는 효소 이름은? (영어)",
+   "answer": [
+    "cytochrome c oxidase",
+    "cytochromecoxidase",
+    "시토크롬c산화효소"
+   ],
+   "explanation": "정답: cytochrome c oxidase\n\n핵심: Oxidase = TMPD 시약이 10초 안에 보라색이면 양성 — cytochrome c oxidase(전자전달계 마지막 단계)."
+  },
+  {
+   "id": 18,
+   "question": "[6강 · PCR 재료·증폭 · 단답] PCR을 5회 반복하면 이론상 몇 배? (숫자만)",
+   "answer": [
+    "32",
+    "32배",
+    "2^5"
+   ],
+   "explanation": "정답: 32\n\n핵심: PCR n회 → 이론상 2ⁿ배; 재료 = 주형(콜로니)·primer(27F/1492R)·내열성 DNA 중합효소·완충액·dNTP 4종."
+  },
+  {
+   "id": 19,
+   "question": "[6강 · PCR 재료·증폭 · 단답] PCR을 n회 반복하면 이론상 몇 배? (식)",
+   "answer": [
+    "2^n",
+    "2ⁿ",
+    "2^n배",
+    "2ⁿ배",
+    "2의n승"
+   ],
+   "explanation": "정답: 2^n\n\n핵심: PCR n회 → 이론상 2ⁿ배; 재료 = 주형(콜로니)·primer(27F/1492R)·내열성 DNA 중합효소·완충액·dNTP 4종."
+  },
+  {
+   "id": 20,
+   "question": "[6강 · PCR 단계 · 단답] PCR 3단계를 순서대로? (한글, → 로 이어서)",
+   "answer": [
+    "변성 → 결합 → 신장",
+    "변성→결합→신장",
+    "변성,결합,신장",
+    "변성-결합-신장"
+   ],
+   "explanation": "정답: 변성 → 결합 → 신장\n\n핵심: PCR = 변성(92–95℃) → 결합(55–65℃, primer 결합) → 신장(72℃, DNA 중합효소)."
+  },
+  {
+   "id": 21,
+   "question": "[6강 · PCR 단계 · 단답] PCR 변성·결합·신장의 온도는? (예: 00-00℃ / 00-00℃ / 00℃)",
+   "answer": [
+    "92-95℃ / 55-65℃ / 72℃",
+    "92-95/55-65/72",
+    "92~95/55~65/72",
+    "92–95℃ / 55–65℃ / 72℃",
+    "92-95℃/55-65℃/72℃"
+   ],
+   "explanation": "정답: 92-95℃ / 55-65℃ / 72℃\n\n핵심: PCR = 변성(92–95℃) → 결합(55–65℃, primer 결합) → 신장(72℃, DNA 중합효소)."
+  },
+  {
+   "id": 22,
+   "question": "[6강 · PCR 재료·증폭 · 단답] Colony PCR로 증폭하는 유전자는? (영어)",
+   "answer": [
+    "16S rRNA gene",
+    "16srrnagene",
+    "16S rRNA",
+    "16srrna"
+   ],
+   "explanation": "정답: 16S rRNA gene\n\n핵심: PCR n회 → 이론상 2ⁿ배; 재료 = 주형(콜로니)·primer(27F/1492R)·내열성 DNA 중합효소·완충액·dNTP 4종."
+  },
+  {
+   "id": 23,
+   "question": "[6강 · PCR 재료·증폭 · 단답] 실험에서 쓴 forward·reverse primer 이름은? (예: 00F, 0000R)",
+   "answer": [
+    "27F, 1492R",
+    "27F,1492R",
+    "27F 1492R",
+    "27f,1492r",
+    "27F/1492R"
+   ],
+   "explanation": "정답: 27F, 1492R\n\n핵심: PCR n회 → 이론상 2ⁿ배; 재료 = 주형(콜로니)·primer(27F/1492R)·내열성 DNA 중합효소·완충액·dNTP 4종."
+  },
+  {
+   "id": 24,
+   "question": "[6강 · PCR 재료·증폭 · 단답] PCR에 필요한 dNTP 4종은? (예: dATP, ...)",
+   "answer": [
+    "dATP, dTTP, dGTP, dCTP",
+    "datp,dttp,dgtp,dctp",
+    "dATP dTTP dGTP dCTP"
+   ],
+   "explanation": "정답: dATP, dTTP, dGTP, dCTP\n\n핵심: PCR n회 → 이론상 2ⁿ배; 재료 = 주형(콜로니)·primer(27F/1492R)·내열성 DNA 중합효소·완충액·dNTP 4종."
+  },
+  {
+   "id": 25,
+   "question": "[6강 · 전기영동 · 단답] 전기영동에서 더 빨리 이동하는 DNA는? (크기)",
+   "answer": [
+    "작은 DNA",
+    "작은것",
+    "작은 것",
+    "크기가 작은 DNA",
+    "작을수록",
+    "작은"
+   ],
+   "explanation": "정답: 작은 DNA\n\n핵심: 전기영동 = DNA를 크기로 분리, 작은 DNA가 빨리 감; 속도 요인 = DNA 크기·agarose 농도·DNA 형태·전압·buffer 조성."
+  },
+  {
+   "id": 26,
+   "question": "[6강 · 전기영동 · 단답] 크기 비교를 위해 첫 번째 well에 넣는 것은? (영어)",
+   "answer": [
+    "DNA size marker",
+    "size marker",
+    "DNA ladder",
+    "ladder",
+    "marker"
+   ],
+   "explanation": "정답: DNA size marker\n\n핵심: 전기영동 = DNA를 크기로 분리, 작은 DNA가 빨리 감; 속도 요인 = DNA 크기·agarose 농도·DNA 형태·전압·buffer 조성."
+  },
+  {
+   "id": 27,
+   "question": "[6강 · 전기영동 · 단답] 전기영동 밴드를 관찰하는 장비는? (영어)",
+   "answer": [
+    "UV-transilluminator",
+    "uvtransilluminator",
+    "UV transilluminator",
+    "transilluminator"
+   ],
+   "explanation": "정답: UV-transilluminator\n\n핵심: 전기영동 = DNA를 크기로 분리, 작은 DNA가 빨리 감; 속도 요인 = DNA 크기·agarose 농도·DNA 형태·전압·buffer 조성."
+  },
+  {
+   "id": 28,
+   "question": "[6강 · BLAST · 단답] BLAST에서 분석할 서열을 입력하는 섹션은? (영어)",
+   "answer": [
+    "Enter Query Sequence",
+    "enterquerysequence",
+    "query sequence"
+   ],
+   "explanation": "정답: Enter Query Sequence\n\n핵심: BLAST = NCBI → Nucleotide BLAST → Enter Query Sequence에 16S rRNA gene 서열(약 1,500 bp) → 16S ribosomal RNA DB."
+  },
+  {
+   "id": 29,
+   "question": "[6강 · BLAST · 단답] DNA 서열 검색을 위해 고르는 BLAST 유형은? (영어)",
+   "answer": [
+    "Nucleotide BLAST",
+    "nucleotideblast",
+    "blastn"
+   ],
+   "explanation": "정답: Nucleotide BLAST\n\n핵심: BLAST = NCBI → Nucleotide BLAST → Enter Query Sequence에 16S rRNA gene 서열(약 1,500 bp) → 16S ribosomal RNA DB."
+  },
+  {
+   "id": 30,
+   "question": "[⚠ 노트 밖 · API ZYM · 단답] API ZYM kit는 몇 가지 효소를 검사하는가? (숫자만)",
+   "answer": [
+    "19",
+    "19가지",
+    "19개"
+   ],
+   "explanation": "정답: 19\n⚠ 노트에 없는 내용(제조사 공개 설명 기준). 1번 칸은 대조(control).\n\n핵심: API ZYM = 19가지 효소 활성을 한 번에 보는 키트; 1번 칸은 기질 없는 대조, 반응 뒤 ZYM A·ZYM B를 떨어뜨려 색으로 판정."
+  }
+ ]
+}

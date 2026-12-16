@@ -143,6 +143,8 @@
     "foodmicro/jokbo-1.json",
     "foodmicro/jokbo-zym.json",
     "foodmicro/jokbo-2.json",
-    "foodmicro/mock-1.json"
+    "foodmicro/mock-1.json",
+    "foodmicro/short-1.json",
+    "foodmicro/short-2.json"
   ]
 }
