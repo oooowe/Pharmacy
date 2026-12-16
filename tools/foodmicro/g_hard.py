@@ -1,46 +1,50 @@
-# F-3 · 안 외워지는 단어만(2026-12-16 사용자 요청): 8개 단어를 방향·형식만 바꿔 3~4번씩 반복. 해설에 외우는 법.
-from common import M, S
+# F-3 · 영어 단어 쓰기(2026-12-16 사용자 요청 수정): 객관식 없이, 단어 자체를 영어로 써서 외우는 단답만.
+# 정답은 영어 철자만 인정(대소문자·띄어쓰기는 앱이 무시). 단어마다 단서를 바꿔 3번씩.
+from common import S
 
-SA_ = "외우는 법: 소다(sodium) + 식초(acetate = 아세트산) → 시큼하게 해서 경쟁균을 쫓아낸다. MRS = 유산균 배지."
-PF = "외우는 법: Petri(패트리디쉬 접시) + film(필름) = 접시를 얇은 필름으로 만든 건조필름배지. AC = Aerobic Count(호기성 세균 수 세기)."
-TZ = "외우는 법: 'Tetrazolium은 Total count(균 수 세기)' — 둘 다 T. Petrifilm 안에 들어 있어 콜로니를 붉게 물들여 세기 쉽게 한다."
-ST = "외우는 법: Staph = 포도송이(포도상구균) → 포도 탄산처럼 거품 뽀글 = 양성 / Strep = 사슬(연쇄상구균) → 사슬에 묶여 조용 = 음성."
-TM = "외우는 법: T-M-P-D = 'Ten seconds → Make Purple → Done' → 10초 안에 보라색이면 양성. (tetrazolium과 헷갈리지 말기: tetrazolium은 Petrifilm·균 수)"
-CY = "외우는 법: Oxidase test는 이름 그대로 cytochrome c 'oxidase'를 찾는 시험. 시토크롬 c(전자전달계 마지막 단계)가 전자를 산소에 넘긴다."
-GR = "외우는 법: '크·아·알·사' = 크리스탈 바이올렛 → 아이오딘 → 알코올 → 사프라닌. 보라로 칠하고(크) → 아이(아)가 꽉 잡고 → 알코올로 씻고 → 사프라닌으로 붉게."
+def W(concept, q, ans, extra=""):
+    return S(concept, q + " (영어로)", ans, extra, "단어 쓰기")
 
 G = [
     # sodium acetate
-    S("배지 종류", "MRS 배지에서 다른 경쟁 세균을 저해하는 성분은? (영어)", ["sodium acetate", "sodiumacetate", "아세트산나트륨"], SA_),
-    M("배지 종류", "Sodium acetate가 들어 있어 경쟁 세균을 저해하는 배지는?", "MRS 배지", ["Nutrient 배지", "Petrifilm AC", "1% agarose gel"], SA_),
-    M("배지 종류", "MRS 배지의 경쟁균 저해 성분으로 옳은 것은?", "Sodium acetate", ["Tetrazolium", "TMPD", "Safranin"], SA_),
+    W("배지 종류", "MRS 배지에서 다른 경쟁 세균을 저해하는 성분은?", ["sodium acetate"], "소다(sodium) + 식초(acetate)."),
+    W("배지 종류", "유산균 배지 MRS에 들어 있는 '아세트산나트륨'을 영어로 쓰면?", ["sodium acetate"]),
+    W("배지 종류", "S로 시작하는 MRS의 경쟁균 저해 성분 두 단어는?", ["sodium acetate"]),
     # Petrifilm AC
-    S("일반세균수", "일반세균수 측정에 쓰는 건조필름배지 이름은? (영어)", ["Petrifilm AC", "petrifilm", "petrifilmac", "Petrifilm AC plate", "페트리필름"], PF),
-    M("일반세균수", "Petrifilm AC는 어떤 실험에 쓰는가?", "일반세균수 측정", ["계대배양", "Oxidase test", "전기영동"], PF),
-    M("일반세균수", "Petrifilm AC에서 AC의 뜻은?", "Aerobic Count(호기성 세균 수)", ["Acid Culture(산성 배양)", "Agar Colony(한천 콜로니)", "Anaerobic Check(혐기 확인)"], PF),
+    W("일반세균수", "일반세균수 측정에 쓰는 건조필름배지 이름은? (AC 포함)", ["Petrifilm AC", "Petrifilm AC plate"], "Petri(접시) + film, AC = Aerobic Count."),
+    W("일반세균수", "영양원·한천 대체 겔·지시제가 든 sample-ready 배지 'Petrifilm ○○ plate'의 전체 이름은?", ["Petrifilm AC", "Petrifilm AC plate"]),
+    W("일반세균수", "10⁻¹~10⁻⁷ 희석액을 1 mL씩 분주하는 필름 배지는?", ["Petrifilm AC", "Petrifilm AC plate"]),
     # tetrazolium
-    S("일반세균수", "Petrifilm에서 콜로니를 발색시키는 지시제는? (영어)", ["tetrazolium", "테트라졸륨"], TZ),
-    M("일반세균수", "Tetrazolium이 하는 일은?", "Petrifilm에서 콜로니를 발색시켜 세기 쉽게 함", ["Oxidase test에서 10초 안에 보라색으로 변함", "MRS에서 경쟁 세균을 저해함", "Gram 염색에서 붉게 대조염색함"], TZ),
-    M("일반세균수", "건조필름배지(Petrifilm)에 들어 있는 지시제는?", "Tetrazolium", ["TMPD", "Sodium acetate", "Methylene blue"], TZ),
-    # Staph / Strep
-    S("Catalase test", "Catalase test 양성인 균 속(genus)은? (영어)", ["Staphylococcus", "스타필로코커스", "스타필로 코커스", "포도상구균"], ST),
-    S("Catalase test", "Catalase test 음성인 균 속(genus)은? (영어)", ["Streptococcus", "스트렙토코커스", "스트렙토 코커스", "연쇄상구균"], ST),
-    M("Catalase test", "3% H₂O₂를 떨어뜨렸더니 즉시 거품이 났다. 이 균일 가능성이 큰 것은?", "Staphylococcus", ["Streptococcus", "둘 다 아님", "알 수 없음"], ST),
-    M("Catalase test", "3% H₂O₂를 떨어뜨렸는데 기포가 거의 없었다. 이 균일 가능성이 큰 것은?", "Streptococcus", ["Staphylococcus", "둘 다 양성이라 판단 불가", "그람음성균"], ST),
-    M("Catalase test", "Catalase test 결과가 바르게 짝지어진 것은?", "Staphylococcus + / Streptococcus −", ["Staphylococcus − / Streptococcus +", "Staphylococcus + / Streptococcus +", "Staphylococcus − / Streptococcus −"], ST),
+    W("일반세균수", "Petrifilm에서 콜로니를 발색시키는 지시제는?", ["tetrazolium"], "Tetrazolium = Total count(균 수) — 둘 다 T."),
+    W("일반세균수", "35℃ 24–48시간 배양 후 콜로니를 색으로 보이게 하는 지시제는?", ["tetrazolium"]),
+    W("일반세균수", "건조필름배지에 들어 있는 'T'로 시작하는 지시제는?", ["tetrazolium"]),
+    # Staphylococcus
+    W("Catalase test", "Catalase test 양성인 균 속(genus)은?", ["Staphylococcus"], "Staph = 포도송이 → 거품 뽀글 = 양성."),
+    W("Catalase test", "3% H₂O₂에 즉시 기포가 나는 포도상구균의 속 이름은?", ["Staphylococcus"]),
+    W("Catalase test", "Catalase test에서 Streptococcus와 반대 결과(양성)를 보이는 속은?", ["Staphylococcus"]),
+    # Streptococcus
+    W("Catalase test", "Catalase test 음성인 균 속(genus)은?", ["Streptococcus"], "Strep = 사슬 → 묶여서 조용 = 음성."),
+    W("Catalase test", "3% H₂O₂에 기포가 없는 연쇄상구균의 속 이름은?", ["Streptococcus"]),
+    W("Catalase test", "Catalase test에서 Staphylococcus와 반대 결과(음성)를 보이는 속은?", ["Streptococcus"]),
     # TMPD
-    S("Oxidase test", "Oxidase test에 쓰는 시약은? (영어 약자 4글자)", ["TMPD", "TMPD 시약", "TMPD시약"], TM),
-    M("Oxidase test", "TMPD 시약을 쓰는 시험은?", "Oxidase test", ["Catalase test", "KOH test", "일반세균수 측정"], TM),
-    M("Oxidase test", "TMPD 시약으로 양성 판정하는 기준은?", "10초 이내 보라색", ["즉시 기포 발생", "끈적한 점성", "붉은색 콜로니"], TM),
-    M("Oxidase test", "시험과 시약이 바르게 짝지어진 것은?", "Oxidase — TMPD / 세균수 — tetrazolium", ["Oxidase — tetrazolium / 세균수 — TMPD", "Oxidase — 3% H₂O₂ / 세균수 — TMPD", "Oxidase — TMPD / 세균수 — 3% KOH"], TM),
+    W("Oxidase test", "Oxidase test에 쓰는 시약의 약자(4글자)는?", ["TMPD"], "Ten seconds → Make Purple → Done."),
+    W("Oxidase test", "10초 이내 보라색으로 변하면 양성인 시약은? (약자)", ["TMPD"]),
+    W("Oxidase test", "tetramethyl-p-phenylenediamine의 약자는?", ["TMPD"]),
     # cytochrome c oxidase
-    S("Oxidase test", "Oxidase test가 확인하는 효소는? (영어)", ["cytochrome c oxidase", "cytochromecoxidase", "시토크롬c산화효소", "시토크롬c옥시데이스"], CY),
-    M("Oxidase test", "cytochrome c oxidase가 하는 일은?", "전자를 산소에 넘겨 물을 만듦", ["과산화수소를 물과 산소로 분해함", "콜로니를 붉게 발색시킴", "DNA를 상보적으로 합성함"], CY),
-    M("Oxidase test", "효소와 시험이 바르게 짝지어진 것은?", "cytochrome c oxidase — Oxidase test", ["cytochrome c oxidase — Catalase test", "catalase — Oxidase test", "DNA polymerase — Oxidase test"], CY),
-    # Gram 순서
-    S("Gram 염색", "Gram 염색 순서는? (→ 로 이어서, 탈색은 '알코올')", ["Crystal violet → Iodine → 알코올 → Safranin", "crystalviolet→iodine→알코올→safranin", "crystalviolet→iodine→ethanol→safranin", "crystalviolet→iodine→에탄올→safranin", "크리스탈바이올렛→아이오딘→알코올→사프라닌"], GR),
-    M("Gram 염색", "Gram 염색에서 두 번째로 쓰는 시약은?", "Iodine", ["Crystal violet", "알코올", "Safranin"], GR),
-    M("Gram 염색", "Gram 염색에서 마지막(네 번째)으로 쓰는 시약은?", "Safranin", ["Crystal violet", "Iodine", "알코올"], GR),
-    M("Gram 염색", "Gram 염색 순서로 옳은 것은?", "Crystal violet → Iodine → 알코올 → Safranin", ["Iodine → Crystal violet → 알코올 → Safranin", "Crystal violet → 알코올 → Iodine → Safranin", "Safranin → Iodine → 알코올 → Crystal violet"], GR),
-    S("Gram 염색", "Crystal violet → Iodine → ( ) → Safranin. 빈칸은?", ["알코올", "에탄올", "95% 에탄올", "ethanol", "alcohol", "아세톤"], GR),
+    W("Oxidase test", "Oxidase test가 확인하는 효소는?", ["cytochrome c oxidase"]),
+    W("Oxidase test", "전자전달계 마지막 단계에서 전자를 산소에 넘겨 물을 만드는 효소는?", ["cytochrome c oxidase"]),
+    W("Oxidase test", "TMPD 시약을 산화시켜 보라색을 내는 효소는?", ["cytochrome c oxidase"]),
+    # Gram 염색 시약 (각각 + 전체)
+    W("Gram 염색", "Gram 염색에서 첫 번째로 쓰는 보라색 염료는?", ["Crystal violet"], "크·아·알·사."),
+    W("Gram 염색", "Gram 염색에서 두 번째로 쓰는 매염제는?", ["Iodine"], "크·아·알·사."),
+    W("Gram 염색", "Gram 염색에서 마지막에 쓰는 붉은 대조염색 염료는?", ["Safranin", "Safranin O"], "크·아·알·사."),
+    S("Gram 염색", "Gram 염색 순서를 쓰시오. (→ 로 이어서, 탈색은 '알코올')",
+      ["Crystal violet → Iodine → 알코올 → Safranin", "Crystal violet → Iodine → alcohol → Safranin", "Crystal violet → Iodine → ethanol → Safranin"],
+      "크·아·알·사 = Crystal violet → Iodine → 알코올 → Safranin.", "단어 쓰기"),
+    S("Gram 염색", "Crystal violet → ( ) → 알코올 → Safranin. 빈칸은? (영어로)", ["Iodine"], "", "단어 쓰기"),
+    # NCBI
+    W("BLAST", "BLAST 홈페이지를 운영하는 미국 국립생물공학정보센터의 약자는?", ["NCBI"], "National Center for Biotechnology Information."),
+    W("BLAST", "PubMed·GenBank를 가지고 있고 BLAST 검색을 하는 기관의 약자는?", ["NCBI"]),
+    W("BLAST", "16S rRNA gene 서열을 검색하려고 접속하는 사이트(기관) 약자는?", ["NCBI"]),
+    W("BLAST", "NCBI의 full name은?", ["National Center for Biotechnology Information"]),
 ]

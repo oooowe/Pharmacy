@@ -758,3 +758,8 @@ SMILES로 표현할 수 없는 전자 이동(굽은) 화살표, 반응 메커니
 - 사용자 요청: 안 외워지는 8개(sodium acetate, Petrifilm AC, tetrazolium, Staphylococcus/Streptococcus, TMPD, cytochrome c oxidase, Gram 염색 순서)만 모은 덱. `foodmicro/short-3`(26문항: 단답 9 + 객관식 17), 묶음 F.
 - 단어마다 3~4번: 단답(영어 쓰기) → 반대 방향 객관식 → 헷갈리는 짝 구별(tetrazolium↔TMPD, Staph↔Strep, catalase↔oxidase). 해설에 단어마다 같은 '외우는 법'(예: TMPD = Ten seconds → Make Purple → Done, Gram = 크·아·알·사).
 - 확인: `check_decks.py` 통과, 보기 길이 경고 0.
+
+## F-3을 "영어 단어 쓰기" 단답 전용으로 교체 (2026-12-16)
+
+- 사용자 요청: 객관식 없이 단어 자체를 쓰게, NCBI 추가. 기존 `short-3`(객관식 섞임)을 지우고 새 `foodmicro/short-4`(30문항, 전부 단답)로 교체. 내용이 완전히 달라 문제 ID·기록이 섞이지 않게 deckId를 새로 붙임.
+- 단어 10개(sodium acetate, Petrifilm AC, tetrazolium, Staphylococcus, Streptococcus, TMPD, cytochrome c oxidase, Gram 시약, Gram 순서, NCBI)마다 단서를 바꿔 3번씩. 정답은 영어 철자만 인정(한글 읽기는 정답 아님).
