@@ -45,7 +45,7 @@ for k, exam in enumerate(EXAMS, 1):
         c = CONCEPTS[name]
         item["question"] = item["question"].replace(f"[{c['unit']} · {c['name']}]", f"[실전 {k}회]", 1)
         qs.append(item)
-    deck = write_deck(f"decks/foodeng/exam-{k}.json", f"foodeng-exam-{k}", f"실전 모의고사 {k}회 (13~24강, {len(qs)}문항)", qs)
+    deck = write_deck(f"decks/foodeng/exam-{k}.json", f"foodeng-exam-{k}", (f"실전 모의고사 {k}회 (중간고사 유형, {len(qs)}문항)" if k == 4 else f"실전 모의고사 {k}회 (13~24강, {len(qs)}문항)"), qs)
     total_e += len(deck["questions"])
 
 save_cache()
