@@ -100,3 +100,57 @@ D2 = [  # API ZYM (⚠ 노트 밖)
     S("API ZYM", "API ZYM에서 ZYM B와 함께 배양 후 넣는 검출 시약의 이름은? (영어+알파벳)",
       ["ZYM A", "zyma", "zym a"], ZYM_NOTE, "단답"),
 ]
+
+# D-3 · 족보 스타일 2탄(2026-12-16 사용자 요청): 족보와 같은 형식(객관식 → 단답), 같은 축을 새 문장으로.
+K = "족보형"
+D3 = [
+    M("배지 만들기", "멸균 후 agar 배지를 패트리디쉬에 분주하기 알맞은 온도는?",
+      "45–50℃", ["121℃", "80–90℃", "20–25℃", "0–4℃"], "너무 식히면 굳어 버린다.", K),
+    M("배지 종류", "MRS 배지에서 다른 경쟁 세균을 저해하는 성분은?",
+      "Sodium acetate", ["Agar", "Tetrazolium", "Methylene blue", "Crystal violet"], "", K),
+    M("평판도말", "평판도말법에 사용되는 도구와 시료 양은?",
+      "유리도말봉 · 약 0.1 mL", ["백금이 · 약 0.1 mL", "유리도말봉 · 약 1 mL", "백금이 · 약 9 mL", "마이크로 피펫 · 약 25 mL"], "", K),
+    M("콜로니·세포 형태", "그림에서 쉼표처럼 휜 막대 모양의 세포 형태는?\n" + IMG["cells"],
+      "Vibrio", ["Bacillus", "Spirillum", "Spirochete", "Coccobacillus"], "", K),
+    M("단순염색", "단순염색(현미경 관찰)에서 사용되는 염색 용액은?",
+      "0.5% methylene blue", ["Safranin O", "3% KOH", "TMPD 시약", "Crystal violet + Iodine"], "", K),
+    M("일반세균수", "건조필름배지(Petrifilm AC)에서 콜로니를 발색시키는 지시제는?",
+      "Tetrazolium", ["TMPD", "Methylene blue", "Midori green", "Sodium acetate"],
+      "tetrazolium(세균 수, 4강) ↔ TMPD(oxidase, 5강)를 헷갈리지 말자.", K),
+    M("일반세균수", "일반세균수 측정에서 CFU 계산에 사용하는 건조필름배지는?",
+      "콜로니가 25–250개인 판", ["콜로니가 1–10개인 판", "콜로니가 300개 이상인 판", "콜로니가 가장 많은 판", "희석배수가 가장 낮은 판"], "", K),
+    M("Gram 염색", "Gram 염색에서 사용되는 시약이 아닌 것은?",
+      "3% 과산화수소수", ["Crystal violet", "Iodine", "95% Ethanol", "Safranin O"],
+      "3% H₂O₂는 catalase test 시약.", K),
+    M("Oxidase test", "Oxidase test에서 사용되는 시약은?",
+      "TMPD(tetramethyl-p-phenylenediamine)", ["Tetrazolium", "3% H₂O₂(hydrogen peroxide)", "3% KOH(potassium hydroxide)", "Safranin O(counter stain)"], "", K),
+    M("PCR 단계", "PCR의 신장 반응에 대한 설명으로 옳은 것은?",
+      "약 72℃에서 DNA 중합효소가 상보적인 염기를 합성한다",
+      ["약 92–95℃에서 두 가닥 DNA를 단일가닥으로 분리한다", "약 55–65℃에서 primer가 상보적 서열에 결합한다",
+       "약 72℃에서 primer가 DNA에서 떨어져 나간다", "약 4℃에서 DNA 중합효소가 활성을 잃는다"], "", K),
+    M("PCR 재료·증폭", "PCR에 필요한 재료가 아닌 것은?",
+      "Gel loading dye", ["primer", "내열성 DNA 중합효소", "dNTP", "DNA 중합효소용 완충용액"],
+      "loading dye는 전기영동 때 쓴다.", K),
+    M("전기영동",
+      "전기영동에 대한 설명으로 옳은 것 두 가지는?\n"
+      "ㄱ. 크기가 작은 DNA일수록 빨리 이동한다\n"
+      "ㄴ. 첫 번째 well에 DNA size marker를 넣는다\n"
+      "ㄷ. agarose 용액이 끓을 때 바로 DNA 염색시약을 넣는다\n"
+      "ㄹ. 결과는 광학현미경으로 관찰한다",
+      "ㄱ, ㄴ", ["ㄱ, ㄷ", "ㄴ, ㄹ", "ㄷ, ㄹ", "ㄱ, ㄹ"],
+      "ㄷ: 60℃ 정도로 식힌 뒤 넣는다. ㄹ: UV-transilluminator로 관찰.", K),
+    M("BLAST", "16S rRNA gene 서열로 BLAST 검색을 할 때 선택하는 검색 유형은?",
+      "Nucleotide BLAST", ["Protein BLAST", "blastx (translated)", "PubMed search", "Entrez Gene"], "", K),
+    M("API ZYM", "API ZYM kit로 검사하는 것은?",
+      "여러 효소의 활성", ["16S rRNA 염기서열", "세균 수(CFU)", "세포벽 두께", "세포 형태"], ZYM_NOTE, K),
+    S("평판도말", "시료를 고체배지 전체에 균일하게 퍼뜨리는 도말법은?",
+      ["평판도말", "평판도말법", "spreading", "평판 도말"], "", "족보형 단답"),
+    S("PCR 재료·증폭", "PCR을 6회 반복하면 이론상 몇 배의 유전자가 증폭되는가? (숫자만)",
+      ["64", "64배", "2^6", "2⁶"], "2⁶ = 64.", "족보형 단답"),
+    S("Oxidase test", "Oxidase test에서 변색이 없거나 늦게 일어나면 양성인가, 음성인가?",
+      ["음성", "oxidase 음성", "negative", "-"], "", "족보형 단답"),
+    S("Gram 염색", "Gram 염색에서 그람양성균은 무슨 색을 띠는가?",
+      ["보라색", "보라", "자주색", "purple", "violet"], "", "족보형 단답"),
+    S("일반세균수", "CFU는 무엇의 약자인가? (영어)",
+      ["colony forming unit", "colony-forming unit", "colony forming units"], "", "족보형 단답"),
+]

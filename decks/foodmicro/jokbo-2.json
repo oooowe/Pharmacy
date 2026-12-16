@@ -1,0 +1,245 @@
+{
+ "deckId": "foodmicro-jokbo-2",
+ "subject": "식품미생물학실험",
+ "group": "D · 족보 대비",
+ "title": "D-3 · 족보 스타일 2탄 (19문항)",
+ "questions": [
+  {
+   "id": 1,
+   "question": "[2강 · 배지 만들기 · 족보형] 멸균 후 agar 배지를 패트리디쉬에 분주하기 알맞은 온도는?",
+   "choices": [
+    "45–50℃",
+    "121℃",
+    "80–90℃",
+    "20–25℃",
+    "0–4℃"
+   ],
+   "answer": "45–50℃",
+   "explanation": "너무 식히면 굳어 버린다.\n\n핵심: agar는 상온에서 안 녹음 → 121℃ 15분 멸균 → 80℃ 이하에서 열고 → 45–50℃로 식혀 약 25 mL 분주 → 굳으면 뒤집어 보관."
+  },
+  {
+   "id": 2,
+   "question": "[2강 · 배지 종류 · 족보형] MRS 배지에서 다른 경쟁 세균을 저해하는 성분은?",
+   "choices": [
+    "Sodium acetate",
+    "Agar",
+    "Tetrazolium",
+    "Methylene blue",
+    "Crystal violet"
+   ],
+   "answer": "Sodium acetate",
+   "explanation": "핵심: Nutrient는 범용 배지, MRS는 유산균 배지(sodium acetate로 경쟁균 억제, pH 6.2–6.5)."
+  },
+  {
+   "id": 3,
+   "question": "[3강 · 평판도말 · 족보형] 평판도말법에 사용되는 도구와 시료 양은?",
+   "choices": [
+    "유리도말봉 · 약 0.1 mL",
+    "백금이 · 약 0.1 mL",
+    "유리도말봉 · 약 1 mL",
+    "백금이 · 약 9 mL",
+    "마이크로 피펫 · 약 25 mL"
+   ],
+   "answer": "유리도말봉 · 약 0.1 mL",
+   "explanation": "핵심: 평판도말(spreading) = 시료 약 0.1 mL를 유리도말봉으로 배지 전체에 고르게 펴 바름 → 총 개체수·성장 패턴 관찰."
+  },
+  {
+   "id": 4,
+   "question": "[4강 · 콜로니·세포 형태 · 족보형] 그림에서 쉼표처럼 휜 막대 모양의 세포 형태는?\n[[img:foodmicro/images/cell-shapes.jpg|세균 세포 형태]]",
+   "choices": [
+    "Vibrio",
+    "Bacillus",
+    "Spirillum",
+    "Spirochete",
+    "Coccobacillus"
+   ],
+   "answer": "Vibrio",
+   "explanation": "핵심: 콜로니는 모양·크기·색상·질감으로, 세포는 형태·크기·배열로 미생물을 구별한다."
+  },
+  {
+   "id": 5,
+   "question": "[4강 · 단순염색 · 족보형] 단순염색(현미경 관찰)에서 사용되는 염색 용액은?",
+   "choices": [
+    "0.5% methylene blue",
+    "Safranin O",
+    "3% KOH",
+    "TMPD 시약",
+    "Crystal violet + Iodine"
+   ],
+   "answer": "0.5% methylene blue",
+   "explanation": "핵심: 단순염색 = 음전하(핵산·산성 다당류)에 양전하 염료(0.5% methylene blue)가 붙음 — 뒷면 화염 열고정, 1–2분 염색."
+  },
+  {
+   "id": 6,
+   "question": "[4강 · 일반세균수 · 족보형] 건조필름배지(Petrifilm AC)에서 콜로니를 발색시키는 지시제는?",
+   "choices": [
+    "Tetrazolium",
+    "TMPD",
+    "Methylene blue",
+    "Midori green",
+    "Sodium acetate"
+   ],
+   "answer": "Tetrazolium",
+   "explanation": "tetrazolium(세균 수, 4강) ↔ TMPD(oxidase, 5강)를 헷갈리지 말자.\n\n핵심: 일반세균수 = 10배 연속 희석 → Petrifilm AC에 1 mL → 35℃ 24–48시간 → 25–250개 판 계수, CFU/g = 콜로니 수 ÷ 접종 g × 희석배수."
+  },
+  {
+   "id": 7,
+   "question": "[4강 · 일반세균수 · 족보형] 일반세균수 측정에서 CFU 계산에 사용하는 건조필름배지는?",
+   "choices": [
+    "콜로니가 25–250개인 판",
+    "콜로니가 1–10개인 판",
+    "콜로니가 300개 이상인 판",
+    "콜로니가 가장 많은 판",
+    "희석배수가 가장 낮은 판"
+   ],
+   "answer": "콜로니가 25–250개인 판",
+   "explanation": "핵심: 일반세균수 = 10배 연속 희석 → Petrifilm AC에 1 mL → 35℃ 24–48시간 → 25–250개 판 계수, CFU/g = 콜로니 수 ÷ 접종 g × 희석배수."
+  },
+  {
+   "id": 8,
+   "question": "[5강 · Gram 염색 · 족보형] Gram 염색에서 사용되는 시약이 아닌 것은?",
+   "choices": [
+    "3% 과산화수소수",
+    "Crystal violet",
+    "Iodine",
+    "95% Ethanol",
+    "Safranin O"
+   ],
+   "answer": "3% 과산화수소수",
+   "explanation": "3% H₂O₂는 catalase test 시약.\n\n핵심: Gram 염색 = Crystal violet → Iodine → 알코올 탈색 → Safranin; 양성은 보라(두꺼운 펩티도글리칸), 음성은 붉은색."
+  },
+  {
+   "id": 9,
+   "question": "[5강 · Oxidase test · 족보형] Oxidase test에서 사용되는 시약은?",
+   "choices": [
+    "TMPD(tetramethyl-p-phenylenediamine)",
+    "Tetrazolium",
+    "3% H₂O₂(hydrogen peroxide)",
+    "3% KOH(potassium hydroxide)",
+    "Safranin O(counter stain)"
+   ],
+   "answer": "TMPD(tetramethyl-p-phenylenediamine)",
+   "explanation": "핵심: Oxidase = TMPD 시약이 10초 안에 보라색이면 양성 — cytochrome c oxidase(전자전달계 마지막 단계)."
+  },
+  {
+   "id": 10,
+   "question": "[6강 · PCR 단계 · 족보형] PCR의 신장 반응에 대한 설명으로 옳은 것은?",
+   "choices": [
+    "약 72℃에서 DNA 중합효소가 상보적인 염기를 합성한다",
+    "약 92–95℃에서 두 가닥 DNA를 단일가닥으로 분리한다",
+    "약 55–65℃에서 primer가 상보적 서열에 결합한다",
+    "약 72℃에서 primer가 DNA에서 떨어져 나간다",
+    "약 4℃에서 DNA 중합효소가 활성을 잃는다"
+   ],
+   "answer": "약 72℃에서 DNA 중합효소가 상보적인 염기를 합성한다",
+   "explanation": "핵심: PCR = 변성(92–95℃) → 결합(55–65℃, primer 결합) → 신장(72℃, DNA 중합효소)."
+  },
+  {
+   "id": 11,
+   "question": "[6강 · PCR 재료·증폭 · 족보형] PCR에 필요한 재료가 아닌 것은?",
+   "choices": [
+    "Gel loading dye",
+    "primer",
+    "내열성 DNA 중합효소",
+    "dNTP",
+    "DNA 중합효소용 완충용액"
+   ],
+   "answer": "Gel loading dye",
+   "explanation": "loading dye는 전기영동 때 쓴다.\n\n핵심: PCR n회 → 이론상 2ⁿ배; 재료 = 주형(콜로니)·primer(27F/1492R)·내열성 DNA 중합효소·완충액·dNTP 4종."
+  },
+  {
+   "id": 12,
+   "question": "[6강 · 전기영동 · 족보형] 전기영동에 대한 설명으로 옳은 것 두 가지는?\nㄱ. 크기가 작은 DNA일수록 빨리 이동한다\nㄴ. 첫 번째 well에 DNA size marker를 넣는다\nㄷ. agarose 용액이 끓을 때 바로 DNA 염색시약을 넣는다\nㄹ. 결과는 광학현미경으로 관찰한다",
+   "choices": [
+    "ㄱ, ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄹ",
+    "ㄷ, ㄹ",
+    "ㄱ, ㄹ"
+   ],
+   "answer": "ㄱ, ㄴ",
+   "explanation": "ㄷ: 60℃ 정도로 식힌 뒤 넣는다. ㄹ: UV-transilluminator로 관찰.\n\n핵심: 전기영동 = DNA를 크기로 분리, 작은 DNA가 빨리 감; 속도 요인 = DNA 크기·agarose 농도·DNA 형태·전압·buffer 조성."
+  },
+  {
+   "id": 13,
+   "question": "[6강 · BLAST · 족보형] 16S rRNA gene 서열로 BLAST 검색을 할 때 선택하는 검색 유형은?",
+   "choices": [
+    "Nucleotide BLAST",
+    "Protein BLAST",
+    "blastx (translated)",
+    "PubMed search",
+    "Entrez Gene"
+   ],
+   "answer": "Nucleotide BLAST",
+   "explanation": "핵심: BLAST = NCBI → Nucleotide BLAST → Enter Query Sequence에 16S rRNA gene 서열(약 1,500 bp) → 16S ribosomal RNA DB."
+  },
+  {
+   "id": 14,
+   "question": "[⚠ 노트 밖 · API ZYM · 족보형] API ZYM kit로 검사하는 것은?",
+   "choices": [
+    "여러 효소의 활성",
+    "16S rRNA 염기서열",
+    "세균 수(CFU)",
+    "세포벽 두께",
+    "세포 형태"
+   ],
+   "answer": "여러 효소의 활성",
+   "explanation": "⚠ 노트에 없는 내용이에요. API ZYM 키트 제조사(bioMérieux)의 공개 설명을 바탕으로 만들었어요. 수업에서 다르게 들었다면 수업 내용을 따르세요.\n\n핵심: API ZYM = 19가지 효소 활성을 한 번에 보는 키트; 1번 칸은 기질 없는 대조, 반응 뒤 ZYM A·ZYM B를 떨어뜨려 색으로 판정."
+  },
+  {
+   "id": 15,
+   "question": "[3강 · 평판도말 · 족보형 단답] 시료를 고체배지 전체에 균일하게 퍼뜨리는 도말법은?",
+   "answer": [
+    "평판도말",
+    "평판도말법",
+    "spreading",
+    "평판 도말"
+   ],
+   "explanation": "정답: 평판도말\n\n핵심: 평판도말(spreading) = 시료 약 0.1 mL를 유리도말봉으로 배지 전체에 고르게 펴 바름 → 총 개체수·성장 패턴 관찰."
+  },
+  {
+   "id": 16,
+   "question": "[6강 · PCR 재료·증폭 · 족보형 단답] PCR을 6회 반복하면 이론상 몇 배의 유전자가 증폭되는가? (숫자만)",
+   "answer": [
+    "64",
+    "64배",
+    "2^6",
+    "2⁶"
+   ],
+   "explanation": "정답: 64\n2⁶ = 64.\n\n핵심: PCR n회 → 이론상 2ⁿ배; 재료 = 주형(콜로니)·primer(27F/1492R)·내열성 DNA 중합효소·완충액·dNTP 4종."
+  },
+  {
+   "id": 17,
+   "question": "[5강 · Oxidase test · 족보형 단답] Oxidase test에서 변색이 없거나 늦게 일어나면 양성인가, 음성인가?",
+   "answer": [
+    "음성",
+    "oxidase 음성",
+    "negative",
+    "-"
+   ],
+   "explanation": "정답: 음성\n\n핵심: Oxidase = TMPD 시약이 10초 안에 보라색이면 양성 — cytochrome c oxidase(전자전달계 마지막 단계)."
+  },
+  {
+   "id": 18,
+   "question": "[5강 · Gram 염색 · 족보형 단답] Gram 염색에서 그람양성균은 무슨 색을 띠는가?",
+   "answer": [
+    "보라색",
+    "보라",
+    "자주색",
+    "purple",
+    "violet"
+   ],
+   "explanation": "정답: 보라색\n\n핵심: Gram 염색 = Crystal violet → Iodine → 알코올 탈색 → Safranin; 양성은 보라(두꺼운 펩티도글리칸), 음성은 붉은색."
+  },
+  {
+   "id": 19,
+   "question": "[4강 · 일반세균수 · 족보형 단답] CFU는 무엇의 약자인가? (영어)",
+   "answer": [
+    "colony forming unit",
+    "colony-forming unit",
+    "colony forming units"
+   ],
+   "explanation": "정답: colony forming unit\n\n핵심: 일반세균수 = 10배 연속 희석 → Petrifilm AC에 1 mL → 35℃ 24–48시간 → 25–250개 판 계수, CFU/g = 콜로니 수 ÷ 접종 g × 희석배수."
+  }
+ ]
+}

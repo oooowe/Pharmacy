@@ -9,7 +9,7 @@ import common
 from a_basic import A1, A2, A3
 from b_round1 import B1, B2, B3
 from c_round2 import C1, C2, C3
-from d_jokbo import D1, D2
+from d_jokbo import D1, D2, D3
 from e_mock import E1
 
 OUT = "decks/foodmicro"
@@ -28,6 +28,7 @@ SPEC = [
     ("r2-3.json", "foodmicro-r2-3", GC, "2회전 · 5·6강", C3),
     ("jokbo-1.json", "foodmicro-jokbo-1", GD, "D-1 · 기말 족보 + 변형", D1),
     ("jokbo-zym.json", "foodmicro-jokbo-zym", GD, "D-2 · API ZYM ⚠노트 밖", D2),
+    ("jokbo-2.json", "foodmicro-jokbo-2", GD, "D-3 · 족보 스타일 2탄", D3),
     ("mock-1.json", "foodmicro-mock-1", GE, "실전 모의 · 전 범위", E1),
 ]
 
